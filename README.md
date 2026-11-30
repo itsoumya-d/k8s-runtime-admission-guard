@@ -14,3 +14,49 @@ A lightweight, production-grade Kubernetes Validating Admission Controller that 
 python3 -m pip install -e ".[test]"
 pytest -v
 ```
+
+## Secure Transfer DLP Guard
+
+`DlpTransferGuard` (`admission_guard/dlp_guard.py`) enforces Data Loss Prevention (DLP) and secure transfer policies on Kubernetes workload manifests before deployment to high-security clusters.
+
+### Enforced Protections
+- **Host Data Exfiltration Prevention**: Rejects pods mounting `hostPath` volumes (`DLP-VOL-001`) with critical severity.
+- **Plaintext Secret Injection Defense**: Detects hardcoded sensitive environment variables (passwords, tokens, keys) and mandates `secretKeyRef` or KMS volume mounts (`DLP-ENV-001`).
+- **Inspection Buffer Bounds**: Enforces memory limit ceilings and floors so inline streaming transfer scanners have predictable memory allocation without risking OOMKills (`DLP-RES-001`, `DLP-RES-002`).
+- **Deterministic Risk Scoring**: Generates monotonic aggregate risk scores for security telemetry and policy audit logging.
+
+### Runnable Example
+
+```python
+from admission_guard import DlpTransferGuard, DlpPolicyConfig
+
+guard = DlpTransferGuard()
+
+workload_spec = {
+    "volumes": [{"name": "buffer", "emptyDir": {}}],
+    "containers": [
+        {
+            "name": "secure-vault-service",
+            "image": "vault/transfer:v1.0",
+            "resources": {"limits": {"memory": "1024Mi"}},
+            "env": [
+                {
+                    "name": "VAULT_TOKEN",
+                    "valueFrom": {"secretKeyRef": {"name": "vault-creds", "key": "token"}},
+                }
+            ],
+        }
+    ],
+}
+
+result = guard.validate_workload(workload_spec, namespace="secure-transfer")
+if not result.allowed:
+    print(f"Rejected: {result.message}")
+    for violation in result.violations:
+        print(f" - [{violation.severity}] {violation.rule_id}: {violation.message}")
+else:
+    print("Workload passed DLP secure transfer admission checks.")
+```
+
+### Limits
+- Manifest-level admission policy engine; runtime network packet egress filtering should be paired with Kubernetes NetworkPolicies or an eBPF service mesh.

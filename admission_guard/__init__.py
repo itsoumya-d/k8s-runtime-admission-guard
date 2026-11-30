@@ -9,6 +9,13 @@ from .models import (
     AdmissionReviewResponse,
 )
 from .validator import AdmissionValidator
+from .dlp_guard import (
+    DlpSeverity,
+    DlpViolation,
+    DlpPolicyConfig,
+    DlpValidationResult,
+    DlpTransferGuard,
+)
 
 __all__ = [
     "Capabilities",
@@ -18,4 +25,9 @@ __all__ = [
     "AdmissionReviewRequest",
     "AdmissionReviewResponse",
     "AdmissionValidator",
+    "DlpSeverity",
+    "DlpViolation",
+    "DlpPolicyConfig",
+    "DlpValidationResult",
+    "DlpTransferGuard",
 ]
