@@ -1,0 +1,31 @@
+{
+  "country": "default",
+  "name": "Kubernetes Restricted Pod Security Standards",
+  "checked_on": "2026-12-01",
+  "rules": [
+    {
+      "id": "PSS-RESTRICTED-001",
+      "what_it_decides": "Disallow privileged containers and host namespaces (hostNetwork, hostPID, hostIPC)",
+      "values": {
+        "allow_privileged": false,
+        "allow_host_network": false,
+        "allow_host_pid": false,
+        "allow_host_ipc": false
+      },
+      "source_url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "PSS-RESTRICTED-002",
+      "what_it_decides": "Enforce allowPrivilegeEscalation=false, runAsNonRoot=true, readOnlyRootFilesystem=true, and drop ALL capabilities",
+      "values": {
+        "require_allow_privilege_escalation_false": true,
+        "require_run_as_non_root": true,
+        "require_read_only_root_filesystem": true,
+        "required_dropped_capabilities": ["ALL"]
+      },
+      "source_url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+      "checked_on": "2026-12-01"
+    }
+  ]
+}

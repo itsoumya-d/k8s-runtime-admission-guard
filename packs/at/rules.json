@@ -1,0 +1,47 @@
+{
+  "country": "at",
+  "name": "Austria (DSG / GDPR & NISG 2026 / NIS2)",
+  "checked_on": "2026-12-01",
+  "rules": [
+    {
+      "id": "AT-DSG-SEC-001",
+      "what_it_decides": "Enforce technical measures for encryption at rest and confidentiality/integrity controls under DSG & GDPR Article 32",
+      "values": {
+        "annotation_key": "at.dsg/encryption-at-rest",
+        "required_value": "true"
+      },
+      "source_url": "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "AT-DSG-REP-72H",
+      "what_it_decides": "Enforce maximum 72-hour personal data breach notification SLA under GDPR Article 33(1) supervised in Austria by the DSB",
+      "values": {
+        "annotation_key": "at.dsg/breach-notify-hours",
+        "max_hours": 72
+      },
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "AT-NIS2-REP-24H",
+      "what_it_decides": "Enforce maximum 24-hour early-warning incident reporting SLA under NISG 2026 / NIS2 Directive Article 23(4)(a)",
+      "values": {
+        "annotation_key": "at.nisg/incident-warning-hours",
+        "max_hours": 24
+      },
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "AT-NIS2-RISK-001",
+      "what_it_decides": "Enforce business continuity backup/disaster recovery verification under NISG 2026 and NIS2 Article 21(2)(c)",
+      "values": {
+        "annotation_key": "at.nisg/backup-policy",
+        "allowed_values": ["verified", "enforced"]
+      },
+      "source_url": "https://www.nis.gv.at/",
+      "checked_on": "2026-12-01"
+    }
+  ]
+}

@@ -33,6 +33,7 @@ class PodSpec(BaseModel):
     host_network: bool = Field(default=False, alias="hostNetwork")
     host_pid: bool = Field(default=False, alias="hostPID")
     host_ipc: bool = Field(default=False, alias="hostIPC")
+    annotations: Dict[str, str] = Field(default_factory=dict)
 
 
 class AdmissionReviewRequest(BaseModel):

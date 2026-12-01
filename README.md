@@ -60,3 +60,20 @@ else:
 
 ### Limits
 - Manifest-level admission policy engine; runtime network packet egress filtering should be paired with Kubernetes NetworkPolicies or an eBPF service mesh.
+
+## Country Compliance Packs
+
+Rules as of 2026-12-01.
+
+| Country | Pack Path | Governing Frameworks |
+|---|---|---|
+| `default` | `packs/default/rules.json` | Kubernetes Pod Security Standards (Restricted) |
+| `at` (Austria) | `packs/at/rules.json` | DSG / GDPR Art. 32 & 33 (DSB), NISG 2026 / NIS2 Art. 21 & 23 (BCS) |
+
+Pass `country` explicitly to `AdmissionValidator(country="at")`. Unknown country codes raise a `ValueError` rather than falling back silently. All verified official source URLs and check dates are pinned in `sources.lock.json`.
+
+### Not covered yet
+- Sector-specific Austrian NISG entity size/revenue qualification thresholds (consolidated RIS statutory text unavailable due to automated traffic gating at verification time).
+- Financial-sector DORA/FMA technical sub-ordinances for Austrian credit institutions.
+
+Not legal or tax advice - check the official source.
