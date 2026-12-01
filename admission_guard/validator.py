@@ -1,4 +1,5 @@
 from typing import List, Dict, Any, Set, Optional
+from .country_packs import load_country_pack
 from .models import (
     PodSpec,
     ContainerSpec,
@@ -10,12 +11,14 @@ from .models import (
 class AdmissionValidator:
     """Validating Admission Controller for Kubernetes Pod Security Standards (Restricted)."""
 
-    def __init__(self, exempt_namespaces: Optional[Set[str]] = None):
+    def __init__(self, exempt_namespaces: Optional[Set[str]] = None, country: str = "default"):
         self.exempt_namespaces: Set[str] = exempt_namespaces or {
             "kube-system",
             "kube-public",
             "kube-node-lease",
         }
+        self.country = country.strip().lower() if isinstance(country, str) else ""
+        self.pack = load_country_pack(country)
 
     def evaluate_container_security(self, container: ContainerSpec) -> List[str]:
         violations: List[str] = []
@@ -66,6 +69,43 @@ class AdmissionValidator:
         for c in spec.init_containers:
             violations.extend(self.evaluate_container_security(c))
 
+        if self.country == "at":
+            violations.extend(self._evaluate_country_rules(spec))
+
+        return violations
+
+    def _evaluate_country_rules(self, spec: PodSpec) -> List[str]:
+        violations: List[str] = []
+        annotations = spec.annotations or {}
+        for rule in self.pack.get("rules", []):
+            rid = rule.get("id", "UNKNOWN")
+            vals = rule.get("values") or {}
+            key = vals.get("annotation_key")
+            if not key:
+                continue
+            raw = annotations.get(key)
+            if "required_value" in vals:
+                if raw != vals["required_value"]:
+                    violations.append(
+                        f"[{rid}] annotation '{key}' must equal '{vals['required_value']}' ({rule.get('source_url')})"
+                    )
+            elif "allowed_values" in vals:
+                if raw not in vals["allowed_values"]:
+                    violations.append(
+                        f"[{rid}] annotation '{key}' must be one of {vals['allowed_values']} ({rule.get('source_url')})"
+                    )
+            elif "max_hours" in vals:
+                try:
+                    hours = int(str(raw))
+                except (TypeError, ValueError):
+                    violations.append(
+                        f"[{rid}] annotation '{key}' must be an integer <= {vals['max_hours']} hours ({rule.get('source_url')})"
+                    )
+                    continue
+                if hours <= 0 or hours > int(vals["max_hours"]):
+                    violations.append(
+                        f"[{rid}] annotation '{key}'={hours}h exceeds maximum {vals['max_hours']}h ({rule.get('source_url')})"
+                    )
         return violations
 
     def handle_admission_review(self, review_dict: Dict[str, Any]) -> Dict[str, Any]:
@@ -82,7 +122,10 @@ class AdmissionValidator:
         if req.namespace in self.exempt_namespaces:
             return self._build_response(req.uid, allowed=True, message="Exempt system namespace")
 
-        spec_raw = req.object.get("spec", {})
+        spec_raw = dict(req.object.get("spec", {}))
+        metadata = req.object.get("metadata") or {}
+        if isinstance(metadata, dict) and "annotations" in metadata and "annotations" not in spec_raw:
+            spec_raw["annotations"] = metadata.get("annotations") or {}
         try:
             pod_spec = PodSpec.model_validate(spec_raw)
         except Exception as e:

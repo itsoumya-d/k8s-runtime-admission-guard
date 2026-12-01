@@ -1,0 +1,35 @@
+{
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+      "authority": "Kubernetes Official Documentation",
+      "scope": "Baseline Restricted Pod Security Standards",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "url": "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws",
+      "authority": "Austrian Data Protection Authority (Datenschutzbehoerde - DSB)",
+      "scope": "GDPR and Austrian Data Protection Act (DSG) legal applicability",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+      "authority": "Official Journal of the European Union (EUR-Lex)",
+      "scope": "GDPR Article 32 (Security of processing) and Article 33 (72-hour breach notification)",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "url": "https://www.nis.gv.at/",
+      "authority": "Austrian Federal Office for Cybersecurity (Bundesamt fuer Cybersicherheit - BCS)",
+      "scope": "NISG 2026 supervision and organisational/technical obligations in Austria",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555",
+      "authority": "Official Journal of the European Union (EUR-Lex)",
+      "scope": "NIS2 Directive Article 21 (Risk-management measures) and Article 23 (24h early warning / 72h notification)",
+      "checked_on": "2026-12-01"
+    }
+  ]
+}
