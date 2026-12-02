@@ -69,7 +69,7 @@ class AdmissionValidator:
         for c in spec.init_containers:
             violations.extend(self.evaluate_container_security(c))
 
-        if self.country == "at":
+        if self.country != "default":
             violations.extend(self._evaluate_country_rules(spec))
 
         return violations
