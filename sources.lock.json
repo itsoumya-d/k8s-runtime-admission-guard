@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-01",
+  "checked_on": "2026-12-02",
   "sources": [
     {
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
@@ -30,6 +30,24 @@
       "authority": "Official Journal of the European Union (EUR-Lex)",
       "scope": "NIS2 Directive Article 21 (Risk-management measures) and Article 23 (24h early warning / 72h notification)",
       "checked_on": "2026-12-01"
+    },
+    {
+      "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P16-",
+      "authority": "Singapore Statutes Online (Attorney-General's Chambers)",
+      "scope": "Personal Data Protection Act 2012 Part 6 (Section 24 protection, Section 26 cross-border transfer)",
+      "checked_on": "2026-12-02"
+    },
+    {
+      "url": "https://www.pdpc.gov.sg/required-to-notify-the-pdpc",
+      "authority": "Personal Data Protection Commission Singapore (PDPC)",
+      "scope": "PDPA Part 6A mandatory 3-calendar-day (72h) data breach notification SLA",
+      "checked_on": "2026-12-02"
+    },
+    {
+      "url": "https://www.csa.gov.sg/legislation/forms/",
+      "authority": "Cyber Security Agency of Singapore (CSA)",
+      "scope": "Cybersecurity Act 2018 Section 14(1) CII incident reporting (2h initial, 72h supplementary)",
+      "checked_on": "2026-12-02"
     }
   ]
 }

@@ -63,17 +63,20 @@ else:
 
 ## Country Compliance Packs
 
-Rules as of 2026-12-01.
+Rules as of 2026-12-02.
 
 | Country | Pack Path | Governing Frameworks |
 |---|---|---|
 | `default` | `packs/default/rules.json` | Kubernetes Pod Security Standards (Restricted) |
 | `at` (Austria) | `packs/at/rules.json` | DSG / GDPR Art. 32 & 33 (DSB), NISG 2026 / NIS2 Art. 21 & 23 (BCS) |
+| `sg` (Singapore) | `packs/sg/rules.json` | PDPA 2012 Part 6 & Part 6A (PDPC), Cybersecurity Act 2018 s.14(1) (CSA) |
 
-Pass `country` explicitly to `AdmissionValidator(country="at")`. Unknown country codes raise a `ValueError` rather than falling back silently. All verified official source URLs and check dates are pinned in `sources.lock.json`.
+Pass `country` explicitly to `AdmissionValidator(country="at")` or `AdmissionValidator(country="sg")`. Unknown country codes raise a `ValueError` rather than falling back silently. All verified official source URLs and check dates are pinned in `sources.lock.json`.
 
 ### Not covered yet
 - Sector-specific Austrian NISG entity size/revenue qualification thresholds (consolidated RIS statutory text unavailable due to automated traffic gating at verification time).
 - Financial-sector DORA/FMA technical sub-ordinances for Austrian credit institutions.
+- MAS Technology Risk Management (TRM) 1-hour financial institution notification rules (MAS incident portal page did not resolve directly during verification).
+- PDPA First/Second Schedule consent exceptions and Cybersecurity (Amendment) Act 2024 Part 3A sector schedules beyond CII incident reporting.
 
 Not legal or tax advice - check the official source.
