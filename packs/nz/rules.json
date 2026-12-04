@@ -1,0 +1,51 @@
+{
+  "country": "nz",
+  "name": "New Zealand (Privacy Act 2020 IPP 5, IPP 9, IPP 12)",
+  "checked_on": "2026-12-04",
+  "rules": [
+    {
+      "id": "NZ-PRIVACY-IPP5-SAFE",
+      "what_it_decides": "Enforce reasonable storage and security safeguards to protect personal information against loss, unauthorised access, use, modification, or disclosure under Privacy Act 2020 Information Privacy Principle 5",
+      "values": {
+        "annotation_key": "nz.privacy/storage-safeguards",
+        "required_value": "true"
+      },
+      "source_url": "https://www.privacy.org.nz/privacy-principles/5/",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "NZ-PRIVACY-IPP5-72H",
+      "what_it_decides": "Enforce notification of a serious privacy breach to the Office of the Privacy Commissioner as soon as possible (within 72 hours) under Privacy Act 2020 Information Privacy Principle 5 guidance",
+      "values": {
+        "annotation_key": "nz.privacy/breach-notify-hours",
+        "max_hours": 72
+      },
+      "source_url": "https://www.privacy.org.nz/privacy-principles/5/",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "NZ-PRIVACY-IPP9-RET",
+      "what_it_decides": "Enforce bounded retention so organisations do not keep personal information longer than required for the purpose it may lawfully be used under Privacy Act 2020 Information Privacy Principle 9",
+      "values": {
+        "annotation_key": "nz.privacy/retention-bounded",
+        "required_value": "true"
+      },
+      "source_url": "https://www.privacy.org.nz/privacy-principles/9/",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "NZ-PRIVACY-IPP12-TRF",
+      "what_it_decides": "Enforce statutory safeguards before disclosing personal information to an organisation outside New Zealand under Privacy Act 2020 Information Privacy Principle 12",
+      "values": {
+        "annotation_key": "nz.privacy/cross-border-disclosure",
+        "allowed_values": [
+          "comparable-safeguards",
+          "prescribed-scheme",
+          "informed-consent"
+        ]
+      },
+      "source_url": "https://www.privacy.org.nz/privacy-principles/12/",
+      "checked_on": "2026-12-04"
+    }
+  ]
+}

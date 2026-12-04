@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-02",
+  "checked_on": "2026-12-04",
   "sources": [
     {
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
@@ -48,6 +48,24 @@
       "authority": "Cyber Security Agency of Singapore (CSA)",
       "scope": "Cybersecurity Act 2018 Section 14(1) CII incident reporting (2h initial, 72h supplementary)",
       "checked_on": "2026-12-02"
+    },
+    {
+      "url": "https://www.privacy.org.nz/privacy-principles/5/",
+      "authority": "Office of the Privacy Commissioner (New Zealand)",
+      "scope": "Privacy Act 2020 IPP 5 security safeguards and 72-hour serious privacy breach notification",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.privacy.org.nz/privacy-principles/9/",
+      "authority": "Office of the Privacy Commissioner (New Zealand)",
+      "scope": "Privacy Act 2020 IPP 9 retention limit on personal information",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.privacy.org.nz/privacy-principles/12/",
+      "authority": "Office of the Privacy Commissioner (New Zealand)",
+      "scope": "Privacy Act 2020 IPP 12 cross-border disclosure safeguards",
+      "checked_on": "2026-12-04"
     }
   ]
 }
