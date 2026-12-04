@@ -1,0 +1,47 @@
+{
+  "country": "gb",
+  "name": "United Kingdom (UK GDPR & DPA 2018)",
+  "checked_on": "2026-12-04",
+  "rules": [
+    {
+      "id": "GB-UKGDPR-SEC-001",
+      "what_it_decides": "Enforce appropriate technical and organisational security measures ensuring confidentiality, integrity, availability, and timely resilience under UK GDPR security principle",
+      "values": {
+        "annotation_key": "gb.ukgdpr/security-measures",
+        "required_value": "true"
+      },
+      "source_url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/a-guide-to-data-security/",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "GB-UKGDPR-DBN-72H",
+      "what_it_decides": "Enforce mandatory ICO personal data breach notification without undue delay and where feasible within 72 hours where risk to individuals is likely",
+      "values": {
+        "annotation_key": "gb.ukgdpr/breach-notify-hours",
+        "max_hours": 72
+      },
+      "source_url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "GB-UKGDPR-SUBJ-001",
+      "what_it_decides": "Enforce prompt notification to affected individuals when a personal data breach is likely to result in a high risk to their rights and freedoms",
+      "values": {
+        "annotation_key": "gb.ukgdpr/high-risk-subject-notify",
+        "required_value": "true"
+      },
+      "source_url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breach-examples/",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "GB-UKGDPR-TRF-001",
+      "what_it_decides": "Enforce a valid UK GDPR restricted transfer mechanism (UK adequacy regulations, appropriate safeguards such as IDTA/Addendum/BCRs, or an applicable exception)",
+      "values": {
+        "annotation_key": "gb.ukgdpr/restricted-transfer-mechanism",
+        "allowed_values": ["adequacy", "safeguards", "exception"]
+      },
+      "source_url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/a-brief-guide-to-international-transfers/",
+      "checked_on": "2026-12-04"
+    }
+  ]
+}

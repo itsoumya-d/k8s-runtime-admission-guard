@@ -66,6 +66,30 @@
       "authority": "Office of the Privacy Commissioner (New Zealand)",
       "scope": "Privacy Act 2020 IPP 12 cross-border disclosure safeguards",
       "checked_on": "2026-12-04"
+    },
+    {
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/a-guide-to-data-security/",
+      "authority": "Information Commissioner's Office (ICO)",
+      "scope": "UK GDPR security principle: appropriate technical and organisational measures",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/",
+      "authority": "Information Commissioner's Office (ICO)",
+      "scope": "UK GDPR & DPA 2018 72-hour ICO personal data breach notification duty",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breach-examples/",
+      "authority": "Information Commissioner's Office (ICO)",
+      "scope": "Official ICO personal data breach worked case studies (ICO + high-risk data subject reporting)",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/a-brief-guide-to-international-transfers/",
+      "authority": "Information Commissioner's Office (ICO)",
+      "scope": "UK GDPR restricted transfers: UK adequacy regulations, appropriate safeguards (IDTA/Addendum/BCRs), or exception",
+      "checked_on": "2026-12-04"
     }
   ]
 }

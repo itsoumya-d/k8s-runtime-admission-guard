@@ -69,17 +69,20 @@ Rules as of 2026-12-04.
 |---|---|---|
 | `default` | `packs/default/rules.json` | Kubernetes Pod Security Standards (Restricted) |
 | `at` (Austria) | `packs/at/rules.json` | DSG / GDPR Art. 32 & 33 (DSB), NISG 2026 / NIS2 Art. 21 & 23 (BCS) |
+| `gb` (United Kingdom) | `packs/gb/rules.json` | UK GDPR & DPA 2018 Security, 72h Breach Notification, Transfers (ICO) |
 | `nz` (New Zealand) | `packs/nz/rules.json` | Privacy Act 2020 IPP 5, IPP 9 & IPP 12 (OPC NZ) |
 | `sg` (Singapore) | `packs/sg/rules.json` | PDPA 2012 Part 6 & Part 6A (PDPC), Cybersecurity Act 2018 s.14(1) (CSA) |
 
-Pass `country` explicitly to `AdmissionValidator(country="nz")`, `AdmissionValidator(country="at")`, or `AdmissionValidator(country="sg")`. Unknown country codes raise a `ValueError` rather than falling back silently. All verified official source URLs and check dates are pinned in `sources.lock.json`.
+Pass `country` explicitly to `AdmissionValidator(country="at")`, `AdmissionValidator(country="gb")`, `AdmissionValidator(country="nz")`, or `AdmissionValidator(country="sg")`. Unknown country codes raise a `ValueError` rather than falling back silently. All verified official source URLs and check dates are pinned in `sources.lock.json`.
 
 Measured NZ control coverage (`pytest tests/test_country_pack_nz.py -v`): `0/4` NZ controls before -> `4/4` NZ controls (`6/6` tests passing in ~0.2 s) after.
+Measured GB control coverage (`pytest tests/test_country_pack_gb.py -v`): `0/3` UK worked-example checks before -> `3/3` UK worked-example checks (`5/5` tests passing in ~0.2 s) after.
 
 ### Not covered yet
 - New Zealand Information Security Manual (NZISM) cryptographic key-derivation floors and Health Information Privacy Code sector rules beyond Privacy Act 2020 IPP 5, 9, and 12.
 - Sector-specific Austrian NISG entity size/revenue qualification thresholds (consolidated RIS statutory text unavailable due to automated traffic gating at verification time).
 - Financial-sector DORA/FMA technical sub-ordinances for Austrian credit institutions.
+- UK NIS Regulations 2018 (SI 2018/506) essential-service operator thresholds and FCA/PRA operational resilience incident rules (source pages did not return full static text at verification time).
 - MAS Technology Risk Management (TRM) 1-hour financial institution notification rules (MAS incident portal page did not resolve directly during verification).
 - PDPA First/Second Schedule consent exceptions and Cybersecurity (Amendment) Act 2024 Part 3A sector schedules beyond CII incident reporting.
 
