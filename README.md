@@ -87,3 +87,11 @@ Measured GB control coverage (`pytest tests/test_country_pack_gb.py -v`): `0/3` 
 - PDPA First/Second Schedule consent exceptions and Cybersecurity (Amendment) Act 2024 Part 3A sector schedules beyond CII incident reporting.
 
 Not legal or tax advice - check the official source.
+
+## How it stays current
+
+- **What is watched**: All 15 official Kubernetes, Austrian, UK, NZ, and Singapore statutory URLs listed in `sources.lock.json`.
+- **When it runs**: Daily at `06:00 UTC` via `.github/workflows/watch.yml` (`schedule` + `workflow_dispatch`), always exiting `0` even if an upstream site is down or rate-limited (logging failed URLs in the workflow summary for retry the next day).
+- **Human approval**: `scripts/watch.py` never edits `packs/*/rules.json`; when stripped source text changes, it writes `watch/<country>/<YYYY-MM-DD>.json`, updates `watch/latest.json`, and opens a `Source changed: <what>` issue for human review. At runtime `AdmissionValidator(country="nz", timezone="Pacific/Auckland")` checks `watch/latest.json` and emits a staleness warning when a pack's `checked_on` date is older than the latest source change.
+
+Measured offline watch run (`pytest -v tests/test_daily_watch.py`): `0/15` automated source checks before -> `7/7` offline verification tests green (`checked == unchanged + changed + failed`) and `python scripts/watch.py` completes cleanly without modifying `packs/`.

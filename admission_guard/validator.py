@@ -1,5 +1,7 @@
+from pathlib import Path
 from typing import List, Dict, Any, Set, Optional
 from .country_packs import load_country_pack
+from .watch_status import check_pack_freshness
 from .models import (
     PodSpec,
     ContainerSpec,
@@ -11,7 +13,13 @@ from .models import (
 class AdmissionValidator:
     """Validating Admission Controller for Kubernetes Pod Security Standards (Restricted)."""
 
-    def __init__(self, exempt_namespaces: Optional[Set[str]] = None, country: str = "default"):
+    def __init__(
+        self,
+        exempt_namespaces: Optional[Set[str]] = None,
+        country: str = "default",
+        timezone: Optional[str] = None,
+        watch_latest_path: Optional[Path] = None,
+    ):
         self.exempt_namespaces: Set[str] = exempt_namespaces or {
             "kube-system",
             "kube-public",
@@ -19,6 +27,13 @@ class AdmissionValidator:
         }
         self.country = country.strip().lower() if isinstance(country, str) else ""
         self.pack = load_country_pack(country)
+        self.timezone = timezone
+        self.freshness_warnings = check_pack_freshness(
+            self.country,
+            str(self.pack.get("checked_on", "")),
+            watch_latest_path=watch_latest_path,
+            tz_name=timezone,
+        )
 
     def evaluate_container_security(self, container: ContainerSpec) -> List[str]:
         violations: List[str] = []
