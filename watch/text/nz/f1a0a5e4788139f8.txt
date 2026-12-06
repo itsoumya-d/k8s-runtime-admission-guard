@@ -1,0 +1,200 @@
+Office of the Privacy Commissioner | Principle 12 - Disclosure outside New Zealand
+Our website uses cookies so we can
+analyse our site usage and
+give you the best experience. Click "Accept" if you’re happy with this, or click "More" for information about cookies on our site, how to opt out, and how to disable cookies altogether.
+More
+Accept ×
+We respect your Do Not Track preference.
+Close ×
+There is a very high demand for our services. We’re working hard but experiencing significant delays. If your complaint requires investigation, it will likely take more than 12 months to assign an investigator although we will try to get to you sooner if we can. Thank you for your patience.
+2 = Site map
+3 = New on the website
+4 = About OPC
+5 = The Privacy Act 1993
+6 = Your privacy rights
+7 = Privacy for agencies
+8 = Data breaches
+Privacy Act 2020
+Principle 1 - Purpose for collection of personal information
+Principle 2 - Source of personal information - collect it from the individual
+Principle 3 - Collection of information directly from subject - what to tell the individual
+Principle 3A - Collection of information from another source - what to tell the individual
+Principle 4 - Manner of collection
+Principle 5 - Storage and security of information
+Principle 6 - Access to personal information
+Principle 7 - Correction of personal information
+Principle 8 - Accuracy of personal information
+Principle 9 - Retention of personal information
+Principle 10 - Limits on use of personal information
+Principle 11 - Disclosure of personal information
+Principle 12 - Disclosure outside New Zealand
+Principle 13 - Unique identifiers
+Secondary legislation: codes of practice
+New Zealand - EU data protection adequacy
+Section 30 authorisations
+Comparing the Privacy Acts - 1993 and 2020
+Your privacy rights
+Protect your personal information
+What are your privacy rights?
+Ask for your information
+AboutMe (Request My Info Tool)
+Correct your information
+Sorting out privacy problems
+Complain to another agency
+Complain to the Privacy Commissioner
+How we settle complaints
+Complaint or privacy breach?
+How we'll work together
+Other complaint options
+The Human Rights Review Tribunal
+Reasons we won't investigate
+Privacy for agencies
+Complying with the Privacy Act
+Collecting personal information
+Holding personal information
+Working with sensitive personal information
+Charging for access to personal information
+Using and disposing of personal information
+Sharing personal information
+Releasing information to Police and law enforcement agencies
+Sending information overseas
+Responding to access requests for CCTV footage
+Responding to requests for a child or young person’s personal information
+Privacy tools for agencies
+Poupou Matatapu: doing privacy well
+Privacy Statement Generator
+Privacy Impact Assessments
+Handling privacy complaints: a step-by-step guide
+Information for Privacy officers
+Privacy support and networks
+Sorting out privacy breaches
+Resources and learning
+E-learning
+AskUs knowledge base
+A - Z guidance topics
+Case notes
+Tribunal decisions
+Court decisions
+Public inquiries
+Decision notes
+Advisory opinions
+Brochures and posters
+Insights reports
+Tūhono│Connect
+News and media releases
+Our newsletter
+Rangitaki│blog
+Have your say
+Surveys
+Events
+Contact us
+About OPC
+Who we are
+Work at OPC
+We are regulators
+International privacy networks
+Information sharing
+Access directions
+Our privacy statement
+OPC policies
+Corporate reports
+Briefings to the Incoming Minister
+Our submissions
+Microsoft Azure Privacy Impact Assessment
+Copyright and disclaimer
+Focus areas
+Children's Privacy Project
+Manage My Health Inquiry
+Remove
+Ask
+Knowledge Base
+Ask us a question
+Search
+Close
+Home
+/
+Privacy Act 2020
+/
+Principle 12 - Disclosure outside New Zealand
+Privacy Act 2020
+Print
+|
+Email this page
+Principle 12 - Disclosure outside New Zealand
+Principle 12
+sets rules around sending personal information to organisations or people outside New Zealand.
+Principle 12 was a new principle in the Privacy Act 2020.
+A business or organisation may only disclose personal information to another organisation outside New Zealand if they check that the receiving organisation:
+is subject to the Privacy Act because they do business in New Zealand
+will adequately protect the information, e.g. by using
+model contract clauses
+, or
+is subject to privacy laws that provide comparable safeguards to the Privacy Act
+If none of the above criteria apply, a business or organisation may only make a cross-border disclosure with the permission of the person concerned. The person must be expressly informed that their information may not be given the same protection as provided by the New Zealand Privacy Act.
+Sending information overseas
+Read more about sending information overseas
+. You can use
+our decision tree
+to help you work out if principle 12 applies to the information you are disclosing and how to comply with it.
+The goal is to make sure that the privacy protections that individuals can reasonably expect under New Zealand’s Privacy Act continue to apply when their information is disclosed and used in a different country.
+Privacy Act 2020 reference
+Information privacy principle 12
+Disclosure of personal information outside New Zealand
+(1)
+An agency (
+A
+) may disclose personal information to a foreign person or entity (
+B
+) in reliance on IPP 11(1)(a), (c), (e), (f), (h), or (i) only if—
+(a)
+the individual concerned authorises the disclosure to B after being expressly informed by A that B may not be required to protect the information in a way that, overall, provides comparable safeguards to those in this Act; or
+(b)
+B is carrying on business in New Zealand and, in relation to the information, A believes on reasonable grounds that B is subject to this Act; or
+(c)
+A believes on reasonable grounds that B is subject to privacy laws that, overall, provide comparable safeguards to those in this Act; or
+(d)
+A believes on reasonable grounds that B is a participant in a prescribed binding scheme; or
+(e)
+A believes on reasonable grounds that B is subject to privacy laws of a prescribed country; or
+(f)
+A otherwise believes on reasonable grounds that B is required to protect the information in a way that, overall, provides comparable safeguards to those in this Act (for example, pursuant to an agreement entered into between A and B).
+(2)
+However, subclause (1) does not apply if the personal information is to be disclosed to B in reliance on IPP 11(1)(e) or (f) and it is not reasonably practicable in the circumstances for A to comply with the requirements of subclause (1).
+(3)
+In this IPP,—
+prescribed binding scheme
+means a binding scheme specified in regulations made under
+section 213
+prescribed country
+means a country specified in regulations made under
+section 214
+.
+Privacy Act 2020
+Principle 1 - Purpose for collection of personal information
+Principle 2 - Source of personal information - collect it from the individual
+Principle 3 - Collection of information directly from subject - what to tell the individual
+Principle 3A - Collection of information from another source - what to tell the individual
+Principle 4 - Manner of collection
+Principle 5 - Storage and security of information
+Principle 6 - Access to personal information
+Principle 7 - Correction of personal information
+Principle 8 - Accuracy of personal information
+Principle 9 - Retention of personal information
+Principle 10 - Limits on use of personal information
+Principle 11 - Disclosure of personal information
+Principle 12 - Disclosure outside New Zealand
+Principle 13 - Unique identifiers
+Secondary legislation: codes of practice
+New Zealand - EU data protection adequacy
+Section 30 authorisations
+Comparing the Privacy Acts - 1993 and 2020
+Back to top
+About us
+AskUs
+Contact us
+RSS
+Site Map
+Privacy statement
+Copyright
+Govt.nz
+Office of the Privacy Commissioner © 2013

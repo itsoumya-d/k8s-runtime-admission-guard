@@ -1,4 +1,86 @@
 {
-  "generated_on": null,
-  "packs": {}
+  "generated_on": "2026-12-06",
+  "packs": {
+    "default": {
+      "latest_change_date": null,
+      "sources": {
+        "https://kubernetes.io/docs/concepts/security/pod-security-standards/": {
+          "hash": "489488bfe74b183a30a4b16818376d36f63f31a1dc83d0103e521f4ce3e10caf",
+          "last_changed": null
+        }
+      }
+    },
+    "at": {
+      "latest_change_date": null,
+      "sources": {
+        "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws": {
+          "hash": "7bf54993bc7c9b9e80c83c07865bb40b6eb1f900d0d82a678e10a4590e77f021",
+          "last_changed": null
+        },
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679": {
+          "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "last_changed": null
+        },
+        "https://www.nis.gv.at/": {
+          "hash": "40459b869f2b8ec5bef7824f3d14cf4f193ffa1caf52f232d8c86c16d72378a5",
+          "last_changed": null
+        },
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555": {
+          "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "last_changed": null
+        }
+      }
+    },
+    "sg": {
+      "latest_change_date": null,
+      "sources": {
+        "https://www.pdpc.gov.sg/required-to-notify-the-pdpc": {
+          "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "last_changed": null
+        },
+        "https://www.csa.gov.sg/legislation/forms/": {
+          "hash": "9e4e6355acb6ef51787fb634d56221133121bdfc478bd6da40e70f28f5ff59ee",
+          "last_changed": null
+        }
+      }
+    },
+    "nz": {
+      "latest_change_date": null,
+      "sources": {
+        "https://www.privacy.org.nz/privacy-principles/5/": {
+          "hash": "6a72a0d1f3c2bae64611d5314d65eff7351aeb01a4a4f46d19433e16943c7639",
+          "last_changed": null
+        },
+        "https://www.privacy.org.nz/privacy-principles/9/": {
+          "hash": "959b6733b5204c83e6181875bddb4210f16464ead9403a3c5511605a38f04da2",
+          "last_changed": null
+        },
+        "https://www.privacy.org.nz/privacy-principles/12/": {
+          "hash": "a109ef2b539f501ae6abecca6c7cea50333b5c38b8d6f72c51f44ca16ef4ba1e",
+          "last_changed": null
+        }
+      }
+    },
+    "gb": {
+      "latest_change_date": null,
+      "sources": {
+        "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/a-guide-to-data-security/": {
+          "hash": "e9632396fe0456d0b973051f0d2dc44a59502d234cf728f637e9c5b988420d24",
+          "last_changed": null
+        },
+        "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/": {
+          "hash": "a9dff2a131823db784e2fee7070bba0586640a6cdd4317068169eed39214ebae",
+          "last_changed": null
+        },
+        "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breach-examples/": {
+          "hash": "1fb21d81a71b0e480d511380d4633f25b8bb32efcf88bdcd9408e37a3fdb48e5",
+          "last_changed": null
+        },
+        "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/a-brief-guide-to-international-transfers/": {
+          "hash": "0f78d319ccb3641fa83a0c520c1daa0852a0fbdf7ce757cc21723d07768a1ba3",
+          "last_changed": null
+        }
+      }
+    }
+  }
 }

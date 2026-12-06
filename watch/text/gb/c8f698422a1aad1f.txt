@@ -1,0 +1,156 @@
+UK GDPR data breach reporting (DPA 2018) | ICO
+Skip to main content
+Home
+The ICO exists to empower you through information.
+Search
+Search
+Search
+Menu
+Home
+For the public
+For organisations
+Make a complaint
+Action we've taken
+About the ICO
+For organisations
+Report a breach
+UK GDPR data breach reporting (DPA 2018)
+UK GDPR data breach reporting (DPA 2018)
+Due to the
+Data (Use and Access) Act
+coming into law on 19 June 2025, this guidance is under review and may be subject to change. The
+Plans for new and updated guidance page
+will tell you about which guidance will be updated and when this will happen.
+Click to toggle details
+Latest updates - last updated 28 May 2025
+28 May 2025
+- Updated guidance to reflect more emphasis on the need for organisation's to 'report early' 'update later' and more specific content on how best to work with the ICO following a breach.
+Do I need to report a breach?
+If you are unsure whether your organisation needs to report a breach to the ICO, use our self-assessment tool or
+read our examples.
+Self-assessment
+We have a
+simple guide about how to respond to a breach in the first 72 hours
+to help small companies and sole traders.
+We also have a
+detailed guide about how to manage a breach
+, including risk assessments and informing individuals.
+How do I report a breach?
+You can report a breach online. The online form should take approximately 30 minutes to complete. Please ensure you have all the details regarding the breach ready before you start – you can't save the form and return at a later date.
+Start reporting a data breach online now
+What information will I need to provide?
+We'll ask you questions about:
+what has happened;
+when and how you found out about the breach;
+the people that have been or may be affected by the breach;
+what you are doing as a result of the breach; and
+who we should contact if we need more information and who else you have told.
+You
+should
+ensure the information provided is accurate and supply us with as much detail as possible. We'll send you a copy of the information you give us.
+What happens when we report a breach to the ICO?
+We recognise that a detailed understanding of what happened may take time, however it is important that we receive a factually accurate account as soon as possible.
+We understand that it may not be possible for you to provide a full and complete picture of what has happened within the 72-hour reporting requirement, especially if the breach is complex and possibly ongoing. However, you’re legally required to meet this timeframe and you
+should
+provide whatever relevant information you have to us at this stage. You can provide any additional details to us at a later stage, as long as you do this without undue delay.
+Following a breach, you
+should
+always reflect and consider any lessons learned. In particular, whether your risk assessment process is comprehensive enough, as well as how effective your mitigations and controls are.
+Further reading
+Learning from the mistakes of others - a retrospective review
+Personal data breaches: a guide
+How do we work with the ICO?
+When you’ve had a personal data breach, you
+must
+assess the likely risk to people’s rights and freedoms.
+If a risk is likely, you
+must
+notify us, as soon as possible, and where feasible within 72 hours. Being open and transparent with us at an early stage allows us to deal with the breach efficiently and ensures that we can help you protect personal information.
+If the risk to people is high, you
+must
+also notify those people without undue delay.
+Our role is to uphold information rights and help to protect people’s personal information. By working with organisations to comply with the law and providing appropriate support when breaches occur, we can help to ensure that organisations get it right in future.
+Further reading
+Personal data breaches: a guide
+What's next?
+When reporting a breach, you
+should
+give as much detail as possible and be as accurate as you can, even if information is likely to change.
+We will use the information you provide to:
+decide what should happen next;
+better understand the cause of any breach;
+understand the mitigations you had in place; and
+understand the potential failure or lack of any controls or processes.
+Depending on the impact of the breach, we may decide to use our investigative or enforcement powers, or both, under data protection laws. The information you provide may also help us to identify
+data security incident trends
+.
+Where appropriate, we may share the information you provide with law and cybercrime agencies or other regulators, such as the Financial Conduct Authority. If an incident is relevant to another country, we may also share the information with appropriate regulatory representatives in that country. Let us know if you’d like more information about this.
+You
+should
+also consider notifying other relevant parties about the breach, such as:
+your insurer;
+law enforcement agencies; and
+the National Cyber Security Centre (NCSC), if the breach was caused by a malicious actor.
+Further reading
+Regulatory action policy
+Data protection fining guidance
+How do we respond to a cyber incident?
+Unless you can’t access your system, you
+should
+report cyber incidents online
+.
+If you’ve experienced a cyber incident you can report to the NCSC. The NCSC is the UK’s independent authority on cyber security, providing cyber incident response to the most critical incidents affecting the UK. To help you decide, you
+should
+read the
+NCSC’s guidance about its role and the type of incidents that you should consider reporting to them
+.
+When an incident occurs that you believe may have criminal intent, you
+should
+consider reporting this to
+Report Fraud
+– the UK’s national fraud and cybercrime reporting centre. If your organisation is in Scotland, then you
+should
+make a report to
+Police Scotland
+.
+Where appropriate, we may liaise with the above organisations about the incidents reported to us. However, it is your responsibility to notify all appropriate organisations.
+Further reading
+Responding to a cybersecurity incident
+Back to top
+Print this page
+For the public
+Official information
+Nuisance calls
+For organisations
+UK GDPR guidance and resources
+Freedom of information
+EIR and access to information
+Direct marketing
+Advice and services
+Action we've taken
+Enforcement action
+Decision notices
+Audits and overview reports
+About the ICO
+Download registration certificate
+Who we are
+What we do
+Media centre
+Careers
+Modern slavery statement
+Follow us
+LinkedIn
+Facebook
+X
+YouTube
+The ICO exists to empower you through information.
+Contact us
+Privacy notice
+Cookies
+Accessibility
+Cymraeg
+Disclaimer
+© Copyright
+All text content is available under the
+Open Government Licence v3.0
+, except where otherwise stated.
