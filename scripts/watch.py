@@ -41,11 +41,11 @@ class _TextExtractor(HTMLParser):
         self._skip_depth = 0
 
     def handle_starttag(self, tag, attrs):
-        if tag in ("script", "style"):
+        if tag in ("script", "style", "noscript", "svg"):
             self._skip_depth += 1
 
     def handle_endtag(self, tag):
-        if tag in ("script", "style") and self._skip_depth > 0:
+        if tag in ("script", "style", "noscript", "svg") and self._skip_depth > 0:
             self._skip_depth -= 1
 
     def handle_data(self, data):
@@ -228,6 +228,26 @@ def _fixture_fetch(fixture_dir: Path, today: str, changed_from: str) -> Callable
     return fetch
 
 
+def find_dated_reports(watch_dir: Path, today: str) -> List[Path]:
+    """Return sorted watch/<pack>/<today>.json files (excluding watch/text/)."""
+    watch_dir = Path(watch_dir)
+    if not watch_dir.is_dir():
+        return []
+    return sorted(
+        p for p in watch_dir.glob(f"*/{today}.json") if p.is_file() and p.parent.name != "text"
+    )
+
+
+def write_github_output(output_path: Path, watch_dir: Path, today: str) -> None:
+    """Append changed_today and changed_packs outputs for GitHub Actions."""
+    reports = find_dated_reports(watch_dir, today)
+    packs = sorted({p.parent.name for p in reports})
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    with output_path.open("a", encoding="utf-8") as fh:
+        fh.write(f"changed_today={len(reports)}\n")
+        fh.write(f"changed_packs={','.join(packs)}\n")
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         prog="watch",
@@ -239,6 +259,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument("--timeout", type=float, default=15.0)
     parser.add_argument("--fixture-dir", type=Path, default=None, help="Offline fixture pages directory")
     parser.add_argument("--changed-from", default="2026-12-06", help="Fixture mode: serve .changed.html from this date")
+    parser.add_argument("--github-output", type=Path, default=None, help="Write changed_today and changed_packs to $GITHUB_OUTPUT")
+    parser.add_argument("--fail-on-error", action="store_true", help="Exit non-zero when any source fetch fails")
     args = parser.parse_args(argv)
 
     today = args.today or datetime.now(timezone.utc).date().isoformat()
@@ -278,13 +300,16 @@ def main(argv: Optional[List[str]] = None) -> int:
     if summary["baselined"] + summary["changed"] > 0:
         args.lock.write_text(json.dumps(lock, indent=2) + "\n", encoding="utf-8")
 
+    if args.github_output is not None:
+        write_github_output(args.github_output, args.root / "watch", today)
+
     print(
         f"checked={summary['checked']} baselined={summary['baselined']} "
         f"changed={summary['changed']} failed={len(summary['failed'])}"
     )
     for failure in summary["failed"]:
         print(f"FAILED {failure['url']}: {failure['error']}")
-    return 0
+    return 1 if (args.fail_on_error and summary["failed"]) else 0
 
 
 if __name__ == "__main__":

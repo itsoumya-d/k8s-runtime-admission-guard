@@ -19,23 +19,25 @@ jobs:
           python-version: "3.12"
       - id: watchrun
         run: |
-          python3 scripts/watch.py | tee watch-run.txt
-          changed=$(find watch -mindepth 3 -maxdepth 3 -name "$(date -u +%F).json" | wc -l)
-          echo "changed_today=$changed" >> "$GITHUB_OUTPUT"
+          python3 scripts/watch.py --github-output "$GITHUB_OUTPUT" | tee watch-run.txt
       - name: Commit watch updates
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add watch sources.lock.json
+          if [ -d watch ]; then
+            git add watch sources.lock.json
+          else
+            git add sources.lock.json
+          fi
           if ! git diff --cached --quiet; then
             git commit -m "watch: update source hashes and reports for $(date -u +%F)"
             git push
           fi
       - name: Open issue for human review
-        if: steps.watchrun.outputs.changed_today != '0'
+        if: steps.watchrun.outputs.changed_today != '0' && steps.watchrun.outputs.changed_today != ''
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh issue create \
             --title "Source changed: watch reports for $(date -u +%F)" \
-            --body "The daily watch found changed official sources. Review the dated reports under watch/<pack>/$(date -u +%F).json and update packs/*/rules.json yourself if needed. The watcher never edits rules."
+            --body "The daily watch found changed official sources (packs: ${{ steps.watchrun.outputs.changed_packs }}). Review the dated reports under watch/<pack>/$(date -u +%F).json and update packs/*/rules.json yourself if needed. The watcher never edits rules."
