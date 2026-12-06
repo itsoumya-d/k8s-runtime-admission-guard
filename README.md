@@ -78,6 +78,14 @@ Pass `country` explicitly to `AdmissionValidator(country="at")`, `AdmissionValid
 Measured NZ control coverage (`pytest tests/test_country_pack_nz.py -v`): `0/4` NZ controls before -> `4/4` NZ controls (`6/6` tests passing in ~0.2 s) after.
 Measured GB control coverage (`pytest tests/test_country_pack_gb.py -v`): `0/3` UK worked-example checks before -> `3/3` UK worked-example checks (`5/5` tests passing in ~0.2 s) after.
 
+### How it stays current
+
+`scripts/watch.py` watches every source in `sources.lock.json`, one per pack (`pack` field: `default`, `at`, `gb`, `nz`, `sg`). A GitHub Actions workflow runs it daily at 06:00 UTC (and on manual dispatch): it fetches each official page, strips the markup, and hashes the normalized text. The first run baselines each source — hash pinned in `sources.lock.json`, stripped text snapshot under `watch/text/<pack>/`, no report. When a hash changes, it writes one dated report `watch/<pack>/<YYYY-MM-DD>.json` (url, authority, old/new hash, changed lines), updates that snapshot and `watch/latest.json`, and the workflow commits only those watch files plus lock hashes and opens a `Source changed: ...` issue for a human to review. A page that is down, slow or blocked is caught per source, listed as `FAILED <url>: <error>`, and retried tomorrow — the watch run itself exits 0 and never turns red for a dead page. **The watcher never edits a rule**: `packs/*/rules.json` changes only when a human approves them after reviewing the dated report.
+
+At runtime, `get_pack_freshness(country, tz_name=...)` loads the chosen pack and `watch/latest.json`; when the latest source change for that country is newer than the pack's `checked_on` date it returns `stale=True` with a warning naming both dates and the next step (today is resolved in the named IANA time zone, defaulting to the system zone; missing watch data warns instead of raising).
+
+Measured offline first result (`python3 scripts/watch.py --fixture-dir tests/fixtures/watch/pages` baseline + one-line-change runs): **0.17 s total, exactly one dated report written**; unchanged pages write nothing. See `tests/test_daily_watch.py`.
+
 ### Not covered yet
 - New Zealand Information Security Manual (NZISM) cryptographic key-derivation floors and Health Information Privacy Code sector rules beyond Privacy Act 2020 IPP 5, 9, and 12.
 - Sector-specific Austrian NISG entity size/revenue qualification thresholds (consolidated RIS statutory text unavailable due to automated traffic gating at verification time).

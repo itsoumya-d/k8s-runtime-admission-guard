@@ -8,7 +8,7 @@ from .models import (
     AdmissionReviewRequest,
     AdmissionReviewResponse,
 )
-from .country_packs import list_countries, load_country_pack
+from .country_packs import PackFreshness, get_pack_freshness, list_countries, load_country_pack
 from .validator import AdmissionValidator
 from .dlp_guard import (
     DlpSeverity,
@@ -28,6 +28,8 @@ __all__ = [
     "AdmissionValidator",
     "list_countries",
     "load_country_pack",
+    "PackFreshness",
+    "get_pack_freshness",
     "DlpSeverity",
     "DlpViolation",
     "DlpPolicyConfig",

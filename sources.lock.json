@@ -5,91 +5,121 @@
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
       "authority": "Kubernetes Official Documentation",
       "scope": "Baseline Restricted Pod Security Standards",
-      "checked_on": "2026-12-01"
+      "checked_on": "2026-12-01",
+      "pack": "default",
+      "hash": null
     },
     {
       "url": "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws",
       "authority": "Austrian Data Protection Authority (Datenschutzbehoerde - DSB)",
       "scope": "GDPR and Austrian Data Protection Act (DSG) legal applicability",
-      "checked_on": "2026-12-01"
+      "checked_on": "2026-12-01",
+      "pack": "at",
+      "hash": null
     },
     {
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
       "authority": "Official Journal of the European Union (EUR-Lex)",
       "scope": "GDPR Article 32 (Security of processing) and Article 33 (72-hour breach notification)",
-      "checked_on": "2026-12-01"
+      "checked_on": "2026-12-01",
+      "pack": "at",
+      "hash": null
     },
     {
       "url": "https://www.nis.gv.at/",
       "authority": "Austrian Federal Office for Cybersecurity (Bundesamt fuer Cybersicherheit - BCS)",
       "scope": "NISG 2026 supervision and organisational/technical obligations in Austria",
-      "checked_on": "2026-12-01"
+      "checked_on": "2026-12-01",
+      "pack": "at",
+      "hash": null
     },
     {
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555",
       "authority": "Official Journal of the European Union (EUR-Lex)",
       "scope": "NIS2 Directive Article 21 (Risk-management measures) and Article 23 (24h early warning / 72h notification)",
-      "checked_on": "2026-12-01"
+      "checked_on": "2026-12-01",
+      "pack": "at",
+      "hash": null
     },
     {
       "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P16-",
       "authority": "Singapore Statutes Online (Attorney-General's Chambers)",
       "scope": "Personal Data Protection Act 2012 Part 6 (Section 24 protection, Section 26 cross-border transfer)",
-      "checked_on": "2026-12-02"
+      "checked_on": "2026-12-02",
+      "pack": "sg",
+      "hash": null
     },
     {
       "url": "https://www.pdpc.gov.sg/required-to-notify-the-pdpc",
       "authority": "Personal Data Protection Commission Singapore (PDPC)",
       "scope": "PDPA Part 6A mandatory 3-calendar-day (72h) data breach notification SLA",
-      "checked_on": "2026-12-02"
+      "checked_on": "2026-12-02",
+      "pack": "sg",
+      "hash": null
     },
     {
       "url": "https://www.csa.gov.sg/legislation/forms/",
       "authority": "Cyber Security Agency of Singapore (CSA)",
       "scope": "Cybersecurity Act 2018 Section 14(1) CII incident reporting (2h initial, 72h supplementary)",
-      "checked_on": "2026-12-02"
+      "checked_on": "2026-12-02",
+      "pack": "sg",
+      "hash": null
     },
     {
       "url": "https://www.privacy.org.nz/privacy-principles/5/",
       "authority": "Office of the Privacy Commissioner (New Zealand)",
       "scope": "Privacy Act 2020 IPP 5 security safeguards and 72-hour serious privacy breach notification",
-      "checked_on": "2026-12-04"
+      "checked_on": "2026-12-04",
+      "pack": "nz",
+      "hash": null
     },
     {
       "url": "https://www.privacy.org.nz/privacy-principles/9/",
       "authority": "Office of the Privacy Commissioner (New Zealand)",
       "scope": "Privacy Act 2020 IPP 9 retention limit on personal information",
-      "checked_on": "2026-12-04"
+      "checked_on": "2026-12-04",
+      "pack": "nz",
+      "hash": null
     },
     {
       "url": "https://www.privacy.org.nz/privacy-principles/12/",
       "authority": "Office of the Privacy Commissioner (New Zealand)",
       "scope": "Privacy Act 2020 IPP 12 cross-border disclosure safeguards",
-      "checked_on": "2026-12-04"
+      "checked_on": "2026-12-04",
+      "pack": "nz",
+      "hash": null
     },
     {
       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/a-guide-to-data-security/",
       "authority": "Information Commissioner's Office (ICO)",
       "scope": "UK GDPR security principle: appropriate technical and organisational measures",
-      "checked_on": "2026-12-04"
+      "checked_on": "2026-12-04",
+      "pack": "gb",
+      "hash": null
     },
     {
       "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/",
       "authority": "Information Commissioner's Office (ICO)",
       "scope": "UK GDPR & DPA 2018 72-hour ICO personal data breach notification duty",
-      "checked_on": "2026-12-04"
+      "checked_on": "2026-12-04",
+      "pack": "gb",
+      "hash": null
     },
     {
       "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breach-examples/",
       "authority": "Information Commissioner's Office (ICO)",
       "scope": "Official ICO personal data breach worked case studies (ICO + high-risk data subject reporting)",
-      "checked_on": "2026-12-04"
+      "checked_on": "2026-12-04",
+      "pack": "gb",
+      "hash": null
     },
     {
       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/a-brief-guide-to-international-transfers/",
       "authority": "Information Commissioner's Office (ICO)",
       "scope": "UK GDPR restricted transfers: UK adequacy regulations, appropriate safeguards (IDTA/Addendum/BCRs), or exception",
-      "checked_on": "2026-12-04"
+      "checked_on": "2026-12-04",
+      "pack": "gb",
+      "hash": null
     }
   ]
 }
