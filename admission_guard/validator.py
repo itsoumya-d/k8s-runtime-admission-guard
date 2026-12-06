@@ -1,5 +1,8 @@
+import os
+import warnings
+from pathlib import Path
 from typing import List, Dict, Any, Set, Optional
-from .country_packs import load_country_pack
+from .country_packs import get_pack_freshness, load_country_pack
 from .models import (
     PodSpec,
     ContainerSpec,
@@ -11,14 +14,31 @@ from .models import (
 class AdmissionValidator:
     """Validating Admission Controller for Kubernetes Pod Security Standards (Restricted)."""
 
-    def __init__(self, exempt_namespaces: Optional[Set[str]] = None, country: str = "default"):
+    def __init__(
+        self,
+        exempt_namespaces: Optional[Set[str]] = None,
+        country: Optional[str] = None,
+        timezone: Optional[str] = None,
+        watch_path: Optional[Path] = None,
+    ):
         self.exempt_namespaces: Set[str] = exempt_namespaces or {
             "kube-system",
             "kube-public",
             "kube-node-lease",
         }
-        self.country = country.strip().lower() if isinstance(country, str) else ""
-        self.pack = load_country_pack(country)
+        chosen_country = country if country is not None else os.environ.get("ADMISSION_GUARD_COUNTRY", "default")
+        self.country = chosen_country.strip().lower() if isinstance(chosen_country, str) else ""
+        self.timezone = timezone if timezone is not None else (
+            os.environ.get("ADMISSION_GUARD_TIMEZONE") or os.environ.get("TZ") or None
+        )
+        self.pack = load_country_pack(self.country)
+        self.pack_freshness = get_pack_freshness(
+            self.country,
+            tz_name=self.timezone,
+            watch_path=watch_path,
+        )
+        if self.pack_freshness.warning:
+            warnings.warn(self.pack_freshness.warning, UserWarning, stacklevel=2)
 
     def evaluate_container_security(self, container: ContainerSpec) -> List[str]:
         violations: List[str] = []
