@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-06",
+  "generated_on": "2026-12-07",
   "packs": {
     "default": {
       "latest_change_date": null,
@@ -32,32 +32,32 @@
       }
     },
     "sg": {
-      "latest_change_date": null,
+      "latest_change_date": "2026-12-07",
       "sources": {
         "https://www.pdpc.gov.sg/required-to-notify-the-pdpc": {
           "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
           "last_changed": null
         },
         "https://www.csa.gov.sg/legislation/forms/": {
-          "hash": "9e4e6355acb6ef51787fb634d56221133121bdfc478bd6da40e70f28f5ff59ee",
-          "last_changed": null
+          "hash": "902351d0d25491d19ae3d0002a7768acb16f3ee0541458604e6c7513cde5d580",
+          "last_changed": "2026-12-07"
         }
       }
     },
     "nz": {
-      "latest_change_date": null,
+      "latest_change_date": "2026-12-07",
       "sources": {
         "https://www.privacy.org.nz/privacy-principles/5/": {
-          "hash": "6a72a0d1f3c2bae64611d5314d65eff7351aeb01a4a4f46d19433e16943c7639",
-          "last_changed": null
+          "hash": "19db6f26baa5a0d8954520701c916cecf42ca8cb72652fcf3a3c52ae64ae43da",
+          "last_changed": "2026-12-07"
         },
         "https://www.privacy.org.nz/privacy-principles/9/": {
-          "hash": "959b6733b5204c83e6181875bddb4210f16464ead9403a3c5511605a38f04da2",
-          "last_changed": null
+          "hash": "fe4dffa49ec0b0f222ad7da509a267e36737f3650d0d65686ab1a4b124e8cfbc",
+          "last_changed": "2026-12-07"
         },
         "https://www.privacy.org.nz/privacy-principles/12/": {
-          "hash": "a109ef2b539f501ae6abecca6c7cea50333b5c38b8d6f72c51f44ca16ef4ba1e",
-          "last_changed": null
+          "hash": "79f8981425e3a63996633db89472107c8d9829cc566683a712bd882ad24550ba",
+          "last_changed": "2026-12-07"
         }
       }
     },
