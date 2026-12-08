@@ -17,6 +17,18 @@ from .dlp_guard import (
     DlpValidationResult,
     DlpTransferGuard,
 )
+from .verify_repair import (
+    RubricCheck,
+    VerificationRubric,
+    VerificationResult,
+    VerifyRepairReport,
+    VerifyRepairEvalSummary,
+    load_rubric,
+    verify_admission_output,
+    repair_admission_output,
+    run_verify_repair_loop,
+    run_verify_repair_eval,
+)
 
 __all__ = [
     "Capabilities",
@@ -35,4 +47,14 @@ __all__ = [
     "DlpPolicyConfig",
     "DlpValidationResult",
     "DlpTransferGuard",
+    "RubricCheck",
+    "VerificationRubric",
+    "VerificationResult",
+    "VerifyRepairReport",
+    "VerifyRepairEvalSummary",
+    "load_rubric",
+    "verify_admission_output",
+    "repair_admission_output",
+    "run_verify_repair_loop",
+    "run_verify_repair_eval",
 ]

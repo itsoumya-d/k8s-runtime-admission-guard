@@ -95,3 +95,29 @@ Measured offline first result (`python3 scripts/watch.py --fixture-dir tests/fix
 - PDPA First/Second Schedule consent exceptions and Cybersecurity (Amendment) Act 2024 Part 3A sector schedules beyond CII incident reporting.
 
 Not legal or tax advice - check the official source.
+
+## Output Verification & Repair Loop
+
+`admission_guard/verify_repair.py` scores every `AdmissionReview` output from `0` to `100` against `admission_guard/rubric.json` (pass threshold: `90`, `max_rounds: 3`), repairs only mechanical schema/format/range defects while writing one JSONL line per round to a caller ledger, and escalates non-mechanical policy conflicts (`decision_integrity`) for human review without guessing `response.allowed`.
+
+### Rubric (`admission_guard/rubric.json`)
+
+| Check ID | Field | Weight | Repairable Mechanically |
+|---|---|---|---|
+| `api_version_v1` | `apiVersion` | 15 | Yes |
+| `kind_admission_review` | `kind` | 15 | Yes |
+| `response_uid_format` | `response.uid` | 15 | Yes |
+| `status_code_range` | `response.status.code` | 20 | Yes |
+| `status_message_present` | `response.status.message` | 15 | Yes |
+| `decision_integrity` | `response.allowed` | 20 | No (human review) |
+
+### Before / After Example & Benchmark
+
+```bash
+python3 -c 'from admission_guard import run_verify_repair_eval, run_verify_repair_loop; rep = run_verify_repair_loop({"apiVersion": "v1alpha1", "kind": "WrongKind", "response": {"uid": "", "allowed": True, "status": {"code": 999, "message": ""}}}, fallback_uid="uid-demo"); print(f"before={rep.initial_verification.score}/100 after={rep.final_verification.score}/100 rounds={rep.rounds_executed}"); print(run_verify_repair_eval())'
+# before=20/100 after=100/100 rounds=1
+# VerifyRepairEvalSummary(total_cases=12, verify_only_passed=4, loop_passed=12)
+```
+
+### Limits (Not Covered Yet)
+- Evaluates `AdmissionReview` response contracts only; semantic policy decisions (`allowed: bool` vs violation text) are never synthesized automatically and always require human inspection.

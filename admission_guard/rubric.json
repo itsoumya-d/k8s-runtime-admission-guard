@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "threshold": 90,
+  "max_rounds": 3,
+  "checks": [
+    {
+      "id": "api_version_v1",
+      "description": "Top-level apiVersion must equal admission.k8s.io/v1",
+      "weight": 15,
+      "mechanical": true,
+      "field": "apiVersion"
+    },
+    {
+      "id": "kind_admission_review",
+      "description": "Top-level kind must equal AdmissionReview",
+      "weight": 15,
+      "mechanical": true,
+      "field": "kind"
+    },
+    {
+      "id": "response_uid_format",
+      "description": "response.uid must be a non-empty string",
+      "weight": 15,
+      "mechanical": true,
+      "field": "response.uid"
+    },
+    {
+      "id": "status_code_range",
+      "description": "response.status.code must be an integer in [200, 599]",
+      "weight": 20,
+      "mechanical": true,
+      "field": "response.status.code"
+    },
+    {
+      "id": "status_message_present",
+      "description": "response.status.message must be a non-empty string",
+      "weight": 15,
+      "mechanical": true,
+      "field": "response.status.message"
+    },
+    {
+      "id": "decision_integrity",
+      "description": "response.allowed must be a boolean consistent with failure/pass messaging (human escalation if conflicted)",
+      "weight": 20,
+      "mechanical": false,
+      "field": "response.allowed"
+    }
+  ]
+}
