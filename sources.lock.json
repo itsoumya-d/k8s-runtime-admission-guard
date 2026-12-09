@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "sources": [
     {
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
@@ -53,17 +53,17 @@
       "url": "https://www.pdpc.gov.sg/required-to-notify-the-pdpc",
       "authority": "Personal Data Protection Commission Singapore (PDPC)",
       "scope": "PDPA Part 6A mandatory 3-calendar-day (72h) data breach notification SLA",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-09",
       "pack": "sg",
-      "hash": "9369a966d4e7ca57ad6de175470491234b4b3ce3e48dd29514a91631008e4dc3"
+      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
     },
     {
       "url": "https://www.csa.gov.sg/legislation/forms/",
       "authority": "Cyber Security Agency of Singapore (CSA)",
       "scope": "Cybersecurity Act 2018 Section 14(1) CII incident reporting (2h initial, 72h supplementary)",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-09",
       "pack": "sg",
-      "hash": "461cebd68b5fb39a990d7db7918efb77cfdc10c3e4c94fbed512793764fc8592"
+      "hash": "4ae605687a41315fe248a5bc127f13a422c98d3f34fb104b96a6fe62144d04e0"
     },
     {
       "url": "https://www.privacy.org.nz/privacy-principles/5/",
