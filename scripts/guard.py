@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""Thin CLI wrapper over admission_guard for agent skills and CI runs."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import warnings
+from pathlib import Path
+from typing import Any, Dict, List, Optional
+
+ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from admission_guard import (  # noqa: E402
+    AdmissionValidator,
+    DlpTransferGuard,
+    get_pack_freshness,
+    list_countries,
+    load_country_pack,
+    run_verify_repair_loop,
+)
+
+
+def _fail(msg: str, next_hint: str, code: int = 2) -> int:
+    print(f"{msg} Next: {next_hint}", file=sys.stderr)
+    return code
+
+
+def _load_json(path: Path) -> Dict[str, Any]:
+    if not path.is_file():
+        raise FileNotFoundError(f"JSON file not found: {path}")
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError(f"Expected JSON object in {path}")
+    return data
+
+
+def _extract_pod_spec(payload: Dict[str, Any]) -> tuple[Dict[str, Any], str]:
+    if "request" in payload and isinstance(payload["request"], dict):
+        req = payload["request"]
+        obj = req.get("object") or {}
+        spec = dict(obj.get("spec") or {})
+        ns = str(req.get("namespace") or "default")
+        return spec, ns
+    if "spec" in payload and isinstance(payload["spec"], dict):
+        return dict(payload["spec"]), str(payload.get("namespace") or "default")
+    return dict(payload), "default"
+
+
+def cmd_packs(_args: argparse.Namespace) -> int:
+    """List installed compliance packs and their current watch freshness."""
+    rows: List[Dict[str, Any]] = []
+    for country in list_countries():
+        pack = load_country_pack(country)
+        fresh = get_pack_freshness(country)
+        rows.append(
+            {
+                "country": country,
+                "name": pack.get("name", ""),
+                "checked_on": pack.get("checked_on", ""),
+                "rules": len(pack.get("rules") or []),
+                "stale": fresh.stale,
+            }
+        )
+    print(json.dumps({"packs": rows}, indent=2))
+    return 0
+
+
+def cmd_validate(args: argparse.Namespace) -> int:
+    """Validate an AdmissionReview JSON file against Restricted PSS + country pack."""
+    try:
+        payload = _load_json(args.file)
+    except Exception as exc:
+        return _fail(str(exc), "pass --file pointing to a valid AdmissionReview JSON object.")
+    try:
+        with warnings.catch_warnings(record=True) as caught:
+            warnings.simplefilter("always")
+            validator = AdmissionValidator(country=args.country)
+            response = validator.handle_admission_review(payload)
+    except ValueError as exc:
+        return _fail(str(exc), f"choose --country from {', '.join(list_countries())}.")
+
+    if caught:
+        response["freshness_warnings"] = [str(w.message) for w in caught]
+    print(json.dumps(response, indent=2))
+    allowed = bool((response.get("response") or {}).get("allowed"))
+    return 0 if allowed else 1
+
+
+def cmd_dlp(args: argparse.Namespace) -> int:
+    """Run DlpTransferGuard checks against a PodSpec or AdmissionReview JSON file."""
+    try:
+        payload = _load_json(args.file)
+    except Exception as exc:
+        return _fail(str(exc), "pass --file pointing to a valid PodSpec or AdmissionReview JSON file.")
+
+    pod_spec, ns = _extract_pod_spec(payload)
+    namespace = args.namespace or ns
+    result = DlpTransferGuard().validate_workload(pod_spec, namespace=namespace)
+    out = {
+        "allowed": result.allowed,
+        "namespace": namespace,
+        "risk_score": result.risk_score,
+        "message": result.message,
+        "violations": [
+            {
+                "rule_id": v.rule_id,
+                "target": v.target,
+                "severity": v.severity.value,
+                "message": v.message,
+            }
+            for v in result.violations
+        ],
+    }
+    print(json.dumps(out, indent=2))
+    return 0 if result.allowed else 1
+
+
+def cmd_verify_repair(args: argparse.Namespace) -> int:
+    """Score and mechanically repair an AdmissionReview response JSON file."""
+    try:
+        payload = _load_json(args.file)
+    except Exception as exc:
+        return _fail(str(exc), "pass --file pointing to a valid AdmissionReview response JSON file.")
+
+    report = run_verify_repair_loop(
+        payload,
+        ledger_path=args.ledger_path,
+        fallback_uid=args.fallback_uid,
+    )
+    out = {
+        "initial_score": report.initial_verification.score,
+        "final_score": report.final_verification.score,
+        "passed": report.passed,
+        "rounds_executed": report.rounds_executed,
+        "actions_taken": report.actions_taken,
+        "human_issues": report.human_issues,
+        "final_output": report.final_output,
+    }
+    print(json.dumps(out, indent=2))
+    return 0 if report.passed else 1
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    parser = argparse.ArgumentParser(
+        prog="guard",
+        description="Read-only CLI checks for Kubernetes Runtime Admission Guard.",
+    )
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    p_packs = sub.add_parser("packs", help="List available compliance packs and freshness")
+    p_packs.set_defaults(func=cmd_packs)
+
+    p_val = sub.add_parser("validate", help="Validate an AdmissionReview JSON file")
+    p_val.add_argument("--file", type=Path, required=True, help="Path to AdmissionReview JSON")
+    p_val.add_argument("--country", default="default", help="Compliance pack code (default, at, gb, nz, sg)")
+    p_val.set_defaults(func=cmd_validate)
+
+    p_dlp = sub.add_parser("dlp", help="Check a PodSpec or AdmissionReview for DLP transfer violations")
+    p_dlp.add_argument("--file", type=Path, required=True, help="Path to PodSpec or AdmissionReview JSON")
+    p_dlp.add_argument("--namespace", default=None, help="Override target namespace")
+    p_dlp.set_defaults(func=cmd_dlp)
+
+    p_rep = sub.add_parser("verify-repair", help="Verify and repair an AdmissionReview output JSON")
+    p_rep.add_argument("--file", type=Path, required=True, help="Path to AdmissionReview response JSON")
+    p_rep.add_argument("--fallback-uid", default="guard-repair-uid", help="Fallback UID if missing")
+    p_rep.add_argument(
+        "--ledger-path",
+        type=Path,
+        default=None,
+        help="Optional JSONL ledger path (writes a file; ask approval first)",
+    )
+    p_rep.set_defaults(func=cmd_verify_repair)
+
+    args = parser.parse_args(argv)
+    return int(args.func(args))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

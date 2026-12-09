@@ -121,3 +121,16 @@ python3 -c 'from admission_guard import run_verify_repair_eval, run_verify_repai
 
 ### Limits (Not Covered Yet)
 - Evaluates `AdmissionReview` response contracts only; semantic policy decisions (`allowed: bool` vs violation text) are never synthesized automatically and always require human inspection.
+
+## Use it from an agent
+
+Install the skill (`skills/k8s-runtime-admission-guard/SKILL.md`) for Claude Code, Codex, or Cursor:
+```bash
+git clone https://github.com/itsoumya-d/k8s-runtime-admission-guard.git && cd k8s-runtime-admission-guard
+python3 -m pip install -e ".[test]"
+mkdir -p ~/.claude/skills && ln -sfn "$(pwd)/skills/k8s-runtime-admission-guard" ~/.claude/skills/k8s-runtime-admission-guard
+```
+First prompt to give:
+`Use k8s-runtime-admission-guard to verify packs, validate tests/fixtures/skill/admission_review.json with --country nz, run the DLP check, and stop before any file-modifying command.`
+
+Measured on this laptop: `4` manual README/inline-Python commands before -> `1` CLI command per check after (`0.242 s` `guard.py validate`, `0.112 s` `guard.py dlp`, `0.115 s` `guard.py verify-repair`). Note: `scripts/guard.py` handles AdmissionReview/DLP/pack checks locally; cluster webhook TLS termination and live API-server `ValidatingWebhookConfiguration` deployment remain outside this CLI scope.
