@@ -1,0 +1,62 @@
+{
+  "apiVersion": "admission.k8s.io/v1",
+  "kind": "AdmissionReview",
+  "request": {
+    "uid": "skill-fixture-001",
+    "namespace": "secure-transfer",
+    "operation": "CREATE",
+    "object": {
+      "metadata": {
+        "name": "transfer-worker",
+        "annotations": {
+          "nz.privacy/storage-safeguards": "true",
+          "nz.privacy/breach-notify-hours": "72",
+          "nz.privacy/retention-bounded": "true",
+          "nz.privacy/cross-border-disclosure": "comparable-safeguards"
+        }
+      },
+      "spec": {
+        "hostNetwork": false,
+        "hostPID": false,
+        "hostIPC": false,
+        "volumes": [
+          {
+            "name": "buffer",
+            "emptyDir": {}
+          }
+        ],
+        "containers": [
+          {
+            "name": "transfer-worker",
+            "image": "registry.example.internal/transfer-worker:1.0.0",
+            "resources": {
+              "limits": {
+                "memory": "512Mi"
+              }
+            },
+            "env": [
+              {
+                "name": "VAULT_TOKEN",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "name": "vault-creds",
+                    "key": "token"
+                  }
+                }
+              }
+            ],
+            "securityContext": {
+              "privileged": false,
+              "allowPrivilegeEscalation": false,
+              "runAsNonRoot": true,
+              "readOnlyRootFilesystem": true,
+              "capabilities": {
+                "drop": ["ALL"]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

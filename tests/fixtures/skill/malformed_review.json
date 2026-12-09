@@ -1,0 +1,12 @@
+{
+  "apiVersion": "v1alpha1",
+  "kind": "WrongKind",
+  "response": {
+    "uid": "",
+    "allowed": true,
+    "status": {
+      "code": 999,
+      "message": ""
+    }
+  }
+}
