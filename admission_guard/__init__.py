@@ -29,6 +29,15 @@ from .verify_repair import (
     run_verify_repair_loop,
     run_verify_repair_eval,
 )
+from .lineage_reconcile import (
+    ConnectorError,
+    FileBatchConnector,
+    LineageViolation,
+    ReconciliationReport,
+    SourceConnector,
+    reconcile_from_connector,
+    reconcile_pipeline_batch,
+)
 
 __all__ = [
     "Capabilities",
@@ -57,4 +66,11 @@ __all__ = [
     "repair_admission_output",
     "run_verify_repair_loop",
     "run_verify_repair_eval",
+    "ConnectorError",
+    "FileBatchConnector",
+    "LineageViolation",
+    "ReconciliationReport",
+    "SourceConnector",
+    "reconcile_from_connector",
+    "reconcile_pipeline_batch",
 ]

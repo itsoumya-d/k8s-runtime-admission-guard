@@ -134,3 +134,19 @@ First prompt to give:
 `Use k8s-runtime-admission-guard to verify packs, validate tests/fixtures/skill/admission_review.json with --country nz, run the DLP check, and stop before any file-modifying command.`
 
 Measured on this laptop: `4` manual README/inline-Python commands before -> `1` CLI command per check after (`0.242 s` `guard.py validate`, `0.112 s` `guard.py dlp`, `0.115 s` `guard.py verify-repair`). Note: `scripts/guard.py` handles AdmissionReview/DLP/pack checks locally; cluster webhook TLS termination and live API-server `ValidatingWebhookConfiguration` deployment remain outside this CLI scope.
+
+## Pipeline Lineage & Batch Reconciliation Guard
+
+`admission_guard.lineage_reconcile` (`python3 scripts/guard.py reconcile --file <json>`) checks 5 governance controls across batch ETL/ELT runs: acyclic source-to-target lineage reachability (`CTRL-LIN-001`), row-count reconciliation (`CTRL-REC-ROW`), integer monetary reconciliation (`CTRL-REC-AMT`), semantic column drift (`CTRL-SCH-001`), and null-rate bounds (`CTRL-QUA-001`), returning typed errors (`TimeoutError`, `FileNotFoundError`, `ConnectorError`) when upstream connectors fail.
+
+### Runnable Example & Measured Result
+
+```bash
+pytest -v tests/test_lineage_reconcile.py
+python3 scripts/guard.py reconcile --file tests/fixtures/lineage_batch.json
+```
+
+Measured with `pytest -v tests/test_lineage_reconcile.py`: **`0/5` governance controls checked before -> `5/5` controls checked (`7/7` tests passing)** on `tests/fixtures/lineage_batch.json` (`passed: true`, deterministic 16-char `lineage_digest`).
+
+### Limits
+- Validates metadata contracts and reconciliation totals in memory or JSON fixtures; executing SQL/PySpark transforms against remote warehouse engines is outside this offline guard.

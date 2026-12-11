@@ -1,0 +1,18 @@
+{
+  "batch_id": "batch-2026-12-11-001",
+  "source_system": "booking_api",
+  "target_model": "semantic_trips_mart",
+  "lineage_edges": [
+    ["booking_api", "bronze_trips_raw"],
+    ["bronze_trips_raw", "silver_trips_clean"],
+    ["silver_trips_clean", "semantic_trips_mart"]
+  ],
+  "source_rows": 12400,
+  "target_rows": 12400,
+  "source_amount_cents": 19840050,
+  "target_amount_cents": 19840050,
+  "expected_columns": ["trip_id", "booked_at", "fare_cents", "zone_key"],
+  "actual_columns": ["trip_id", "booked_at", "fare_cents", "zone_key", "ingested_at"],
+  "null_rate": 0.002,
+  "max_null_rate": 0.05
+}

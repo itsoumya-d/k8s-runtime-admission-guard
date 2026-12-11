@@ -17,9 +17,11 @@ if str(ROOT) not in sys.path:
 from admission_guard import (  # noqa: E402
     AdmissionValidator,
     DlpTransferGuard,
+    FileBatchConnector,
     get_pack_freshness,
     list_countries,
     load_country_pack,
+    reconcile_from_connector,
     run_verify_repair_loop,
 )
 
@@ -144,6 +146,33 @@ def cmd_verify_repair(args: argparse.Namespace) -> int:
     return 0 if report.passed else 1
 
 
+def cmd_reconcile(args: argparse.Namespace) -> int:
+    """Audit pipeline lineage, row/amount reconciliation, schema drift, and null rates."""
+    try:
+        rep = reconcile_from_connector(FileBatchConnector(args.file), args.source_id, timeout_ms=args.timeout_ms)
+    except Exception as exc:
+        return _fail(str(exc), "pass --file pointing to a valid batch reconciliation contract JSON.")
+
+    out = {
+        "batch_id": rep.batch_id,
+        "passed": rep.passed,
+        "controls_passed": rep.controls_passed,
+        "controls_total": rep.controls_total,
+        "lineage_digest": rep.lineage_digest,
+        "violations": [
+            {
+                "control_id": v.control_id,
+                "clause": v.clause,
+                "message": v.message,
+                "remediation": v.remediation,
+            }
+            for v in rep.violations
+        ],
+    }
+    print(json.dumps(out, indent=2))
+    return 0 if rep.passed else 1
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         prog="guard",
@@ -174,6 +203,12 @@ def main(argv: Optional[List[str]] = None) -> int:
         help="Optional JSONL ledger path (writes a file; ask approval first)",
     )
     p_rep.set_defaults(func=cmd_verify_repair)
+
+    p_rec = sub.add_parser("reconcile", help="Audit a data-pipeline batch contract for lineage and reconciliation")
+    p_rec.add_argument("--file", type=Path, required=True, help="Path to batch contract JSON")
+    p_rec.add_argument("--source-id", default="booking_api", help="Source system identifier")
+    p_rec.add_argument("--timeout-ms", type=int, default=2000, help="Connector timeout threshold in ms")
+    p_rec.set_defaults(func=cmd_reconcile)
 
     args = parser.parse_args(argv)
     return int(args.func(args))
