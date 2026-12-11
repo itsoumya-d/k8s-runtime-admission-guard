@@ -1,0 +1,32 @@
+{
+  "pack": "default",
+  "date": "2026-12-11",
+  "changes": [
+    {
+      "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+      "authority": "Kubernetes Official Documentation",
+      "old_hash": "489488bfe74b183a30a4b16818376d36f63f31a1dc83d0103e521f4ce3e10caf",
+      "new_hash": "800cb541223d060af39120094f730b2341b4cec7fd51a0a964cc17501a737db3",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -17,6 +17,7 @@",
+        " \u4e2d\u6587 (Chinese)",
+        " \u65e5\u672c\u8a9e (Japanese)",
+        " \ud55c\uad6d\uc5b4 (Korean)",
+        "+\u0420\u0443\u0441\u0441\u043a\u0438\u0439 (Russian)",
+        " \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 (Ukrainian)",
+        " \u09ac\u09be\u0982\u09b2\u09be (Bengali)",
+        " Fran\u00e7ais (French)",
+        "@@ -27,7 +28,6 @@",
+        " \u0641\u0627\u0631\u0633\u06cc (Persian)",
+        " Polski (Polish)",
+        " Portugu\u00eas (Portuguese)",
+        "-\u0420\u0443\u0441\u0441\u043a\u0438\u0439 (Russian)",
+        " Espa\u00f1ol (Spanish)",
+        " Ti\u1ebfng Vi\u1ec7t (Vietnamese)",
+        " Light"
+      ]
+    }
+  ]
+}

@@ -1,46 +1,46 @@
 {
-  "generated_on": "2026-12-10",
+  "generated_on": "2026-12-11",
   "packs": {
     "default": {
-      "latest_change_date": null,
+      "latest_change_date": "2026-12-11",
       "sources": {
         "https://kubernetes.io/docs/concepts/security/pod-security-standards/": {
-          "hash": "489488bfe74b183a30a4b16818376d36f63f31a1dc83d0103e521f4ce3e10caf",
-          "last_changed": null
+          "hash": "800cb541223d060af39120094f730b2341b4cec7fd51a0a964cc17501a737db3",
+          "last_changed": "2026-12-11"
         }
       }
     },
     "at": {
-      "latest_change_date": null,
+      "latest_change_date": "2026-12-11",
       "sources": {
         "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws": {
           "hash": "7bf54993bc7c9b9e80c83c07865bb40b6eb1f900d0d82a678e10a4590e77f021",
           "last_changed": null
         },
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679": {
-          "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-          "last_changed": null
+          "hash": "aad11b6abe05d3c0ccd513aa7d0f855c1c24cd56331b412777dec4a20ed36cc8",
+          "last_changed": "2026-12-11"
         },
         "https://www.nis.gv.at/": {
           "hash": "40459b869f2b8ec5bef7824f3d14cf4f193ffa1caf52f232d8c86c16d72378a5",
           "last_changed": null
         },
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555": {
-          "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-          "last_changed": null
+          "hash": "ceee4be1e5762d2faab72bfa5384e913e4aafe35b4859d2b091406883bf62902",
+          "last_changed": "2026-12-11"
         }
       }
     },
     "sg": {
-      "latest_change_date": "2026-12-10",
+      "latest_change_date": "2026-12-11",
       "sources": {
         "https://www.pdpc.gov.sg/required-to-notify-the-pdpc": {
           "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
           "last_changed": "2026-12-09"
         },
         "https://www.csa.gov.sg/legislation/forms/": {
-          "hash": "baa48217953f8e0f49946fc817e8d4d7136498023c5635a63c2f26ed18c228fa",
-          "last_changed": "2026-12-10"
+          "hash": "571226c3c3fa2568419ed8ed3b53149c74c88395b662b351f35513355edf0d7c",
+          "last_changed": "2026-12-11"
         }
       }
     },
@@ -62,23 +62,23 @@
       }
     },
     "gb": {
-      "latest_change_date": null,
+      "latest_change_date": "2026-12-11",
       "sources": {
         "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/a-guide-to-data-security/": {
-          "hash": "e9632396fe0456d0b973051f0d2dc44a59502d234cf728f637e9c5b988420d24",
-          "last_changed": null
+          "hash": "4a9c66c839166f2423bfa65ff89b2bd7777fe40e0be1163a2acb6c2e035d1d61",
+          "last_changed": "2026-12-11"
         },
         "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/": {
-          "hash": "a9dff2a131823db784e2fee7070bba0586640a6cdd4317068169eed39214ebae",
-          "last_changed": null
+          "hash": "4a9c66c839166f2423bfa65ff89b2bd7777fe40e0be1163a2acb6c2e035d1d61",
+          "last_changed": "2026-12-11"
         },
         "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breach-examples/": {
-          "hash": "1fb21d81a71b0e480d511380d4633f25b8bb32efcf88bdcd9408e37a3fdb48e5",
-          "last_changed": null
+          "hash": "4a9c66c839166f2423bfa65ff89b2bd7777fe40e0be1163a2acb6c2e035d1d61",
+          "last_changed": "2026-12-11"
         },
         "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/a-brief-guide-to-international-transfers/": {
-          "hash": "0f78d319ccb3641fa83a0c520c1daa0852a0fbdf7ce757cc21723d07768a1ba3",
-          "last_changed": null
+          "hash": "4a9c66c839166f2423bfa65ff89b2bd7777fe40e0be1163a2acb6c2e035d1d61",
+          "last_changed": "2026-12-11"
         }
       }
     }

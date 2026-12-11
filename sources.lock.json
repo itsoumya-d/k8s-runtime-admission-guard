@@ -1,13 +1,13 @@
 {
-  "checked_on": "2026-12-10",
+  "checked_on": "2026-12-11",
   "sources": [
     {
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
       "authority": "Kubernetes Official Documentation",
       "scope": "Baseline Restricted Pod Security Standards",
-      "checked_on": "2026-12-06",
+      "checked_on": "2026-12-11",
       "pack": "default",
-      "hash": "489488bfe74b183a30a4b16818376d36f63f31a1dc83d0103e521f4ce3e10caf"
+      "hash": "800cb541223d060af39120094f730b2341b4cec7fd51a0a964cc17501a737db3"
     },
     {
       "url": "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws",
@@ -21,9 +21,9 @@
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
       "authority": "Official Journal of the European Union (EUR-Lex)",
       "scope": "GDPR Article 32 (Security of processing) and Article 33 (72-hour breach notification)",
-      "checked_on": "2026-12-06",
+      "checked_on": "2026-12-11",
       "pack": "at",
-      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      "hash": "aad11b6abe05d3c0ccd513aa7d0f855c1c24cd56331b412777dec4a20ed36cc8"
     },
     {
       "url": "https://www.nis.gv.at/",
@@ -37,9 +37,9 @@
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555",
       "authority": "Official Journal of the European Union (EUR-Lex)",
       "scope": "NIS2 Directive Article 21 (Risk-management measures) and Article 23 (24h early warning / 72h notification)",
-      "checked_on": "2026-12-06",
+      "checked_on": "2026-12-11",
       "pack": "at",
-      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      "hash": "ceee4be1e5762d2faab72bfa5384e913e4aafe35b4859d2b091406883bf62902"
     },
     {
       "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P16-",
@@ -61,9 +61,9 @@
       "url": "https://www.csa.gov.sg/legislation/forms/",
       "authority": "Cyber Security Agency of Singapore (CSA)",
       "scope": "Cybersecurity Act 2018 Section 14(1) CII incident reporting (2h initial, 72h supplementary)",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "pack": "sg",
-      "hash": "baa48217953f8e0f49946fc817e8d4d7136498023c5635a63c2f26ed18c228fa"
+      "hash": "571226c3c3fa2568419ed8ed3b53149c74c88395b662b351f35513355edf0d7c"
     },
     {
       "url": "https://www.privacy.org.nz/privacy-principles/5/",
@@ -93,33 +93,33 @@
       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/a-guide-to-data-security/",
       "authority": "Information Commissioner's Office (ICO)",
       "scope": "UK GDPR security principle: appropriate technical and organisational measures",
-      "checked_on": "2026-12-06",
+      "checked_on": "2026-12-11",
       "pack": "gb",
-      "hash": "e9632396fe0456d0b973051f0d2dc44a59502d234cf728f637e9c5b988420d24"
+      "hash": "4a9c66c839166f2423bfa65ff89b2bd7777fe40e0be1163a2acb6c2e035d1d61"
     },
     {
       "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/",
       "authority": "Information Commissioner's Office (ICO)",
       "scope": "UK GDPR & DPA 2018 72-hour ICO personal data breach notification duty",
-      "checked_on": "2026-12-06",
+      "checked_on": "2026-12-11",
       "pack": "gb",
-      "hash": "a9dff2a131823db784e2fee7070bba0586640a6cdd4317068169eed39214ebae"
+      "hash": "4a9c66c839166f2423bfa65ff89b2bd7777fe40e0be1163a2acb6c2e035d1d61"
     },
     {
       "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breach-examples/",
       "authority": "Information Commissioner's Office (ICO)",
       "scope": "Official ICO personal data breach worked case studies (ICO + high-risk data subject reporting)",
-      "checked_on": "2026-12-06",
+      "checked_on": "2026-12-11",
       "pack": "gb",
-      "hash": "1fb21d81a71b0e480d511380d4633f25b8bb32efcf88bdcd9408e37a3fdb48e5"
+      "hash": "4a9c66c839166f2423bfa65ff89b2bd7777fe40e0be1163a2acb6c2e035d1d61"
     },
     {
       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/a-brief-guide-to-international-transfers/",
       "authority": "Information Commissioner's Office (ICO)",
       "scope": "UK GDPR restricted transfers: UK adequacy regulations, appropriate safeguards (IDTA/Addendum/BCRs), or exception",
-      "checked_on": "2026-12-06",
+      "checked_on": "2026-12-11",
       "pack": "gb",
-      "hash": "0f78d319ccb3641fa83a0c520c1daa0852a0fbdf7ce757cc21723d07768a1ba3"
+      "hash": "4a9c66c839166f2423bfa65ff89b2bd7777fe40e0be1163a2acb6c2e035d1d61"
     }
   ]
 }
