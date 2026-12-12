@@ -1,6 +1,6 @@
 # Kubernetes Runtime Admission Guard
 
-A lightweight, production-grade Kubernetes Validating Admission Controller that inspects Pod specifications against Pod Security Standards (Restricted Profile).
+A small Python library and command-line tool that checks Kubernetes Pod specifications and AdmissionReview requests against core rules of the Pod Security Standards (Restricted profile). It does not include a webhook server.
 
 ## Key Security Policies Enforced
 - **Privilege Escalation Prevention**: Rejects pods running with `allowPrivilegeEscalation: true`.
@@ -21,7 +21,7 @@ pytest -v
 
 ### Enforced Protections
 - **Host Data Exfiltration Prevention**: Rejects pods mounting `hostPath` volumes (`DLP-VOL-001`) with critical severity.
-- **Plaintext Secret Injection Defense**: Detects hardcoded sensitive environment variables (passwords, tokens, keys) and mandates `secretKeyRef` or KMS volume mounts (`DLP-ENV-001`).
+- **Plaintext Secret Injection Defense**: Flags environment variables whose names suggest a secret (password, secret, token, key, auth) when they carry a literal value instead of a `valueFrom` reference such as `secretKeyRef` (`DLP-ENV-001`).
 - **Inspection Buffer Bounds**: Enforces memory limit ceilings and floors so inline streaming transfer scanners have predictable memory allocation without risking OOMKills (`DLP-RES-001`, `DLP-RES-002`).
 - **Deterministic Risk Scoring**: Generates monotonic aggregate risk scores for security telemetry and policy audit logging.
 
