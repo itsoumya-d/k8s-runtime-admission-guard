@@ -1,0 +1,24 @@
+{
+  "pack": "default",
+  "date": "2026-12-13",
+  "changes": [
+    {
+      "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+      "authority": "Kubernetes Official Documentation",
+      "old_hash": "800cb541223d060af39120094f730b2341b4cec7fd51a0a964cc17501a737db3",
+      "new_hash": "8ab4834ceffb6910daa05361d6423985cb15f80faa231c3ab5dd40c10e132729",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -870,6 +870,7 @@",
+        " Scheduler Configuration",
+        " Scheduling Policies",
+        " Other Tools",
+        "+Mapping from dockercli to crictl",
+        " Contribute",
+        " Contribute to Kubernetes Documentation",
+        " Contributing to Kubernetes blogs"
+      ]
+    }
+  ]
+}

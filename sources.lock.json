@@ -1,13 +1,13 @@
 {
-  "checked_on": "2026-12-12",
+  "checked_on": "2026-12-13",
   "sources": [
     {
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
       "authority": "Kubernetes Official Documentation",
       "scope": "Baseline Restricted Pod Security Standards",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-13",
       "pack": "default",
-      "hash": "800cb541223d060af39120094f730b2341b4cec7fd51a0a964cc17501a737db3"
+      "hash": "8ab4834ceffb6910daa05361d6423985cb15f80faa231c3ab5dd40c10e132729"
     },
     {
       "url": "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws",
@@ -21,9 +21,9 @@
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
       "authority": "Official Journal of the European Union (EUR-Lex)",
       "scope": "GDPR Article 32 (Security of processing) and Article 33 (72-hour breach notification)",
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-13",
       "pack": "at",
-      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      "hash": "aad11b6abe05d3c0ccd513aa7d0f855c1c24cd56331b412777dec4a20ed36cc8"
     },
     {
       "url": "https://www.nis.gv.at/",
@@ -37,9 +37,9 @@
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555",
       "authority": "Official Journal of the European Union (EUR-Lex)",
       "scope": "NIS2 Directive Article 21 (Risk-management measures) and Article 23 (24h early warning / 72h notification)",
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-13",
       "pack": "at",
-      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      "hash": "ceee4be1e5762d2faab72bfa5384e913e4aafe35b4859d2b091406883bf62902"
     },
     {
       "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P16-",
