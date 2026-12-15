@@ -1,0 +1,35 @@
+{
+  "workflow_id": "fde-rag-orders-sync",
+  "environment": "production",
+  "owner": "platform-team",
+  "target_platform": "kubernetes",
+  "iac_managed": true,
+  "acceptance_criteria": {
+    "target_metric": "ticket_resolution_latency_ms",
+    "baseline_value": 4200,
+    "target_value": 850,
+    "human_signoff_required": true
+  },
+  "services": [
+    {"name": "orders-api", "kind": "api", "tls_enabled": true, "auth_mode": "oidc_rbac", "latency_budget_ms": 250},
+    {"name": "orders-pg", "kind": "database", "tls_enabled": true, "auth_mode": "iam_token", "latency_budget_ms": 80}
+  ],
+  "ai_pipeline": {
+    "enabled": true,
+    "eval_pass_rate": 0.96,
+    "min_eval_pass_rate": 0.90,
+    "prompt_guard_enabled": true,
+    "high_impact_tools": ["issue_refund"],
+    "human_approval_tools": ["issue_refund"]
+  },
+  "observability": {
+    "structured_logs": true,
+    "otel_traces": true,
+    "healthcheck_path": "/healthz"
+  },
+  "rollback": {
+    "strategy": "canary_auto_revert",
+    "max_recovery_minutes": 5,
+    "verified_backup": true
+  }
+}

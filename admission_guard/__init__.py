@@ -38,6 +38,15 @@ from .lineage_reconcile import (
     reconcile_from_connector,
     reconcile_pipeline_batch,
 )
+from .workflow_discovery_guard import (
+    DiscoveryProbeError,
+    FileDiscoveryProbe,
+    WorkflowDiscoveryReport,
+    WorkflowProbe,
+    WorkflowViolation,
+    evaluate_workflow_discovery,
+    run_workflow_discovery_probe,
+)
 
 __all__ = [
     "Capabilities",
@@ -73,4 +82,11 @@ __all__ = [
     "SourceConnector",
     "reconcile_from_connector",
     "reconcile_pipeline_batch",
+    "DiscoveryProbeError",
+    "FileDiscoveryProbe",
+    "WorkflowDiscoveryReport",
+    "WorkflowProbe",
+    "WorkflowViolation",
+    "evaluate_workflow_discovery",
+    "run_workflow_discovery_probe",
 ]
