@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-13",
+  "generated_on": "2026-12-15",
   "packs": {
     "default": {
       "latest_change_date": "2026-12-13",
@@ -11,36 +11,36 @@
       }
     },
     "at": {
-      "latest_change_date": "2026-12-13",
+      "latest_change_date": "2026-12-15",
       "sources": {
         "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws": {
           "hash": "7bf54993bc7c9b9e80c83c07865bb40b6eb1f900d0d82a678e10a4590e77f021",
           "last_changed": null
         },
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679": {
-          "hash": "aad11b6abe05d3c0ccd513aa7d0f855c1c24cd56331b412777dec4a20ed36cc8",
-          "last_changed": "2026-12-13"
+          "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "last_changed": "2026-12-15"
         },
         "https://www.nis.gv.at/": {
           "hash": "40459b869f2b8ec5bef7824f3d14cf4f193ffa1caf52f232d8c86c16d72378a5",
           "last_changed": null
         },
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555": {
-          "hash": "ceee4be1e5762d2faab72bfa5384e913e4aafe35b4859d2b091406883bf62902",
-          "last_changed": "2026-12-13"
+          "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "last_changed": "2026-12-15"
         }
       }
     },
     "sg": {
-      "latest_change_date": "2026-12-12",
+      "latest_change_date": "2026-12-15",
       "sources": {
         "https://www.pdpc.gov.sg/required-to-notify-the-pdpc": {
           "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
           "last_changed": "2026-12-09"
         },
         "https://www.csa.gov.sg/legislation/forms/": {
-          "hash": "01ffdcc475e1b661ccbd5182c4bb0eeb354eb581fbe675d7e35eaba022f3085b",
-          "last_changed": "2026-12-12"
+          "hash": "ab114fc3b1593f13d79c7b9f292fc28b804ef0c35546e6567973e4e58f8c927e",
+          "last_changed": "2026-12-15"
         }
       }
     },
