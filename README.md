@@ -150,3 +150,19 @@ Measured with `pytest -v tests/test_lineage_reconcile.py`: **`0/5` governance co
 
 ### Limits
 - Validates metadata contracts and reconciliation totals in memory or JSON fixtures; executing SQL/PySpark transforms against remote warehouse engines is outside this offline guard.
+
+## Customer Workflow & Deployment Readiness Guard
+
+`admission_guard.workflow_discovery_guard` (`python3 scripts/guard.py discover --file <json>`) audits five operational readiness controls before deploying a backend, API, database, or AI workflow into production: discovery acceptance metrics and IaC governance (`CTRL-DISC-001`), API/DB TLS, RBAC, latency SLA, and embedded secret redaction (`CTRL-API-001` / `CTRL-SEC-001`), AI eval score floors, prompt-injection guards, and human-in-the-loop write approvals (`CTRL-AI-001`), OTel traces/logs/health probes (`CTRL-OBS-001`), and verified rollback/RTO bounds (`CTRL-REL-001`).
+
+### Runnable Example & Measured Result
+
+```bash
+python3 scripts/guard.py discover --file tests/fixtures/workflow_discovery_ready.json
+pytest -v tests/test_workflow_discovery_guard.py
+```
+
+Measured on `tests/fixtures/workflow_discovery_cases.json`: **`5/12` schema-only baseline -> `12/12` guarded readiness checks (`6/6` tests passing)** (`1` CLI command from clean clone to exit code `0`/`1`/`2`).
+
+### Limits
+- Evaluates declarative workflow, SLA, and eval JSON contracts via `WorkflowProbe` offline; live cluster synthetic traffic probing and remote secret-manager rotation remain external.

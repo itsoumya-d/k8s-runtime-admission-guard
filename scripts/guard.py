@@ -18,11 +18,13 @@ from admission_guard import (  # noqa: E402
     AdmissionValidator,
     DlpTransferGuard,
     FileBatchConnector,
+    FileDiscoveryProbe,
     get_pack_freshness,
     list_countries,
     load_country_pack,
     reconcile_from_connector,
     run_verify_repair_loop,
+    run_workflow_discovery_probe,
 )
 
 
@@ -173,6 +175,28 @@ def cmd_reconcile(args: argparse.Namespace) -> int:
     return 0 if rep.passed else 1
 
 
+def cmd_discover(args: argparse.Namespace) -> int:
+    """Verify FDE discovery metrics, service security, AI evals, observability, and rollback."""
+    try:
+        rep = run_workflow_discovery_probe(FileDiscoveryProbe(args.file), args.target_id, timeout_ms=args.timeout_ms)
+    except Exception as exc:
+        return _fail(str(exc), "pass --file pointing to a valid workflow discovery JSON contract.")
+
+    out = {
+        "workflow_id": rep.workflow_id,
+        "passed": rep.passed,
+        "controls_passed": rep.controls_passed,
+        "controls_total": rep.controls_total,
+        "spec_digest": rep.spec_digest,
+        "violations": [
+            {"control_id": v.control_id, "clause": v.clause, "message": v.message, "remediation": v.remediation}
+            for v in rep.violations
+        ],
+    }
+    print(json.dumps(out, indent=2))
+    return 0 if rep.passed else 1
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         prog="guard",
@@ -209,6 +233,12 @@ def main(argv: Optional[List[str]] = None) -> int:
     p_rec.add_argument("--source-id", default="booking_api", help="Source system identifier")
     p_rec.add_argument("--timeout-ms", type=int, default=2000, help="Connector timeout threshold in ms")
     p_rec.set_defaults(func=cmd_reconcile)
+
+    p_disc = sub.add_parser("discover", help="Validate workflow discovery, security, AI guardrails, and rollback")
+    p_disc.add_argument("--file", type=Path, required=True, help="Path to workflow discovery JSON")
+    p_disc.add_argument("--target-id", default="", help="Fallback workflow_id if omitted in JSON")
+    p_disc.add_argument("--timeout-ms", type=int, default=2000, help="Probe timeout threshold in ms")
+    p_disc.set_defaults(func=cmd_discover)
 
     args = parser.parse_args(argv)
     return int(args.func(args))
