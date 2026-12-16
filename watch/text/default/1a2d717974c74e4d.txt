@@ -8,11 +8,11 @@ Partners
 Community
 Versions
 Release Information
+v1.38
 v1.37
 v1.36
 v1.35
 v1.34
-v1.33
 English
 中文 (Chinese)
 日本語 (Japanese)
@@ -116,6 +116,7 @@ Init Containers
 Termination of Pods
 Sidecar Containers
 Ephemeral Containers
+Dynamic Containers
 Liveness, Readiness, and Startup Probes
 Disruptions
 Pod Hostname
@@ -224,6 +225,7 @@ Topology-Aware Workload Scheduling
 Pod Priority and Preemption
 Node-pressure Eviction
 API-initiated Eviction
+EvictionRequest API
 Node Declared Features
 Resource Management
 Effective Pod requests and limits
@@ -233,6 +235,7 @@ DRA API Objects
 How DRA Works
 Observability of Dynamic Resources
 DRA Features
+Device Capacity Sharing and Partitioning
 Device Taints and Tolerations
 Pod-level resource managers
 Cluster Administration
@@ -252,6 +255,7 @@ System Logs
 Traces For Kubernetes System Components
 Proxies in Kubernetes
 API Priority and Fairness
+Weighted Load Balancing for kube-apiserver
 Installing Addons
 Coordinated Leader Election
 Windows in Kubernetes
@@ -322,6 +326,7 @@ Developing Cloud Controller Manager
 Enable Or Disable A Kubernetes API
 Encrypting Confidential Data at Rest
 Decrypt Confidential Data that is Already Encrypted at Rest
+Compressing API Data at Rest
 Guaranteed Scheduling For Critical Add-On Pods
 IP Masquerade Agent User Guide
 Limit Storage Consumption
@@ -352,11 +357,14 @@ Assign Pod-level CPU and memory resources
 Configure GMSA for Windows Pods and containers
 Resize CPU and Memory Resources assigned to Containers
 Resize CPU and Memory Resources assigned to Pods
+Add and Remove Containers in a Running Pod
+Resize CPU Resources of Pods with Exclusive CPUs
 Configure RunAsUserName for Windows pods and containers
 Create a Windows HostProcess Pod
 Configure Quality of Service for Pods
 Assign Extended Resources to a Container
 Configure a Pod to Use a Volume for Storage
+Assign a PID Limit to a Pod
 Configure a Pod to Use a Projected Volume for Storage
 Configure a Security Context for a Pod or Container
 Configure Service Accounts for Pods
@@ -372,6 +380,7 @@ Use a User Namespace With a Pod
 Use an Image Volume With a Pod
 Set Permissions on an emptyDir Volume
 Set Bind Mount Options on Volume Mounts
+Dynamically Add and Remove Ephemeral Volumes
 Create static Pods
 Translate a Docker Compose File to Kubernetes Resources
 Enforce Pod Security Standards by Configuring the Built-in Admission Controller
@@ -476,6 +485,7 @@ Adding entries to Pod /etc/hosts with HostAliases
 Extend Service IP Ranges
 Kubernetes Default ServiceCIDR Reconfiguration
 Validate IPv4/IPv6 dual-stack
+Configure kubectl with a kuberc file
 Extend kubectl with plugins
 Manage HugePages
 Schedule GPUs
@@ -994,6 +1004,9 @@ Restricted Fields
 spec.hostNetwork
 spec.hostPID
 spec.hostIPC
+spec.containers[*].hostCgroupNamespace
+spec.initContainers[*].hostCgroupNamespace
+spec.ephemeralContainers[*].hostCgroupNamespace
 Allowed Values
 Undefined/nil
 false
@@ -1287,6 +1300,18 @@ spec.ephemeralContainers[*].securityContext.capabilities.add
 Allowed Values
 Undefined/nil
 NET_BIND_SERVICE
+Cgroup Options
+Granting a container write access to its own cgroup subtree must be disallowed.
+Feature state:
+Alpha
+since Kubernetes v1.38
+Restricted Fields
+spec.containers[*].securityContext.cgroupOptions.mountMode
+spec.initContainers[*].securityContext.cgroupOptions.mountMode
+spec.ephemeralContainers[*].securityContext.cgroupOptions.mountMode
+Allowed Values
+Undefined/nil
+ReadOnly
 Policy Instantiation
 Decoupling policy definition from policy instantiation allows for a common understanding and consistent language of policies across clusters, independent of the underlying enforcement mechanism.
 As mechanisms mature, they will be defined below on a per-policy basis. The methods of enforcement of individual policies are not defined here.
@@ -1360,8 +1385,8 @@ report a problem
 or
 suggest an improvement
 .
-Last modified October 16, 2026 at 10:43 AM PST:
-Add missing safe sysctls to Pod Security Standards (4cf2dedc7f)
+Last modified October 06, 2026 at 10:44 PM PST:
+KEP-5714: cgroup namespaces (694d192fa7)
 Items on this page refer to third party products or projects that provide functionality required by Kubernetes. The Kubernetes project authors aren't responsible for those third-party products or projects. See the
 CNCF website guidelines
 for more details.

@@ -5,9 +5,9 @@
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
       "authority": "Kubernetes Official Documentation",
       "scope": "Baseline Restricted Pod Security Standards",
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-16",
       "pack": "default",
-      "hash": "8ab4834ceffb6910daa05361d6423985cb15f80faa231c3ab5dd40c10e132729"
+      "hash": "81d4e6e33ea0b59fda52e59943dbacc2f757aa904f0e8813321652a2617e1da3"
     },
     {
       "url": "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws",
@@ -63,7 +63,7 @@
       "scope": "Cybersecurity Act 2018 Section 14(1) CII incident reporting (2h initial, 72h supplementary)",
       "checked_on": "2026-12-16",
       "pack": "sg",
-      "hash": "a0d4b45d19c969ee98ba4497d65ee3262c85d173833c57cb68abe793b856f856"
+      "hash": "fac6d1aec943eac4cf25b8fc5bae39e0e1671b55920f7188381bb9e5372213b5"
     },
     {
       "url": "https://www.privacy.org.nz/privacy-principles/5/",

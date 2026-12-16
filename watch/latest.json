@@ -2,11 +2,11 @@
   "generated_on": "2026-12-16",
   "packs": {
     "default": {
-      "latest_change_date": "2026-12-13",
+      "latest_change_date": "2026-12-16",
       "sources": {
         "https://kubernetes.io/docs/concepts/security/pod-security-standards/": {
-          "hash": "8ab4834ceffb6910daa05361d6423985cb15f80faa231c3ab5dd40c10e132729",
-          "last_changed": "2026-12-13"
+          "hash": "81d4e6e33ea0b59fda52e59943dbacc2f757aa904f0e8813321652a2617e1da3",
+          "last_changed": "2026-12-16"
         }
       }
     },
@@ -39,7 +39,7 @@
           "last_changed": "2026-12-09"
         },
         "https://www.csa.gov.sg/legislation/forms/": {
-          "hash": "a0d4b45d19c969ee98ba4497d65ee3262c85d173833c57cb68abe793b856f856",
+          "hash": "fac6d1aec943eac4cf25b8fc5bae39e0e1671b55920f7188381bb9e5372213b5",
           "last_changed": "2026-12-16"
         }
       }
