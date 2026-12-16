@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-15",
+  "generated_on": "2026-12-16",
   "packs": {
     "default": {
       "latest_change_date": "2026-12-13",
@@ -32,15 +32,15 @@
       }
     },
     "sg": {
-      "latest_change_date": "2026-12-15",
+      "latest_change_date": "2026-12-16",
       "sources": {
         "https://www.pdpc.gov.sg/required-to-notify-the-pdpc": {
           "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
           "last_changed": "2026-12-09"
         },
         "https://www.csa.gov.sg/legislation/forms/": {
-          "hash": "ab114fc3b1593f13d79c7b9f292fc28b804ef0c35546e6567973e4e58f8c927e",
-          "last_changed": "2026-12-15"
+          "hash": "a0d4b45d19c969ee98ba4497d65ee3262c85d173833c57cb68abe793b856f856",
+          "last_changed": "2026-12-16"
         }
       }
     },
