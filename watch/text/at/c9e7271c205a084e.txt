@@ -45,6 +45,8 @@ Registrieren
 Achtung
 : Registrierungsfrist endet am 4. Jänner 2027
 Zum Registrierungsverfahren
+Selbstdeklaration durchführen
+Zum Selbstdeklarationsverfahren
 Das Bundesamt für Cybersicherheit
 Das Bundesamt für Cybersicherheit (BCS) ist eine neue, nach dem NISG 2026 bundesweit zuständige Behörde in Österreich. Es wurde als nachgeordnete Dienststelle des Bundesministeriums für Inneres eingerichtet.
 Seine Aufgaben reichen deutlich über die reine Bearbeitung von Cyberangriffen hinaus: Es koordiniert die österreichische Cybersicherheitsstrategie, leitet nationale Koordinierungsstrukturen, erstellt Lagebilder, betreibt die zentrale Anlaufstelle und das GovCERT, ermächtigt CSIRTs und lässt unabhängige Prüferinnen und Prüfer zu. Außerdem übt es Aufsichts- und Durchsetzungsmaßnahmen gegenüber wesentlichen und wichtigen Einrichtungen aus.

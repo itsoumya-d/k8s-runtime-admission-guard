@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-16",
+  "checked_on": "2026-12-17",
   "sources": [
     {
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
@@ -29,9 +29,9 @@
       "url": "https://www.nis.gv.at/",
       "authority": "Austrian Federal Office for Cybersecurity (Bundesamt fuer Cybersicherheit - BCS)",
       "scope": "NISG 2026 supervision and organisational/technical obligations in Austria",
-      "checked_on": "2026-12-06",
+      "checked_on": "2026-12-17",
       "pack": "at",
-      "hash": "40459b869f2b8ec5bef7824f3d14cf4f193ffa1caf52f232d8c86c16d72378a5"
+      "hash": "f696365f9a1e311cbb83f9a1b24d9a19c64e72bbe167047412c2fd645fc86493"
     },
     {
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555",
@@ -61,9 +61,9 @@
       "url": "https://www.csa.gov.sg/legislation/forms/",
       "authority": "Cyber Security Agency of Singapore (CSA)",
       "scope": "Cybersecurity Act 2018 Section 14(1) CII incident reporting (2h initial, 72h supplementary)",
-      "checked_on": "2026-12-16",
+      "checked_on": "2026-12-17",
       "pack": "sg",
-      "hash": "fac6d1aec943eac4cf25b8fc5bae39e0e1671b55920f7188381bb9e5372213b5"
+      "hash": "9a195dd815adfe9990f92b51a5cbcc1c6a094cca5f9ac46bae183992615cd3f4"
     },
     {
       "url": "https://www.privacy.org.nz/privacy-principles/5/",

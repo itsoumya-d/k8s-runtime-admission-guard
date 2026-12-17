@@ -1,0 +1,25 @@
+{
+  "pack": "at",
+  "date": "2026-12-17",
+  "changes": [
+    {
+      "url": "https://www.nis.gv.at/",
+      "authority": "Austrian Federal Office for Cybersecurity (Bundesamt fuer Cybersicherheit - BCS)",
+      "old_hash": "40459b869f2b8ec5bef7824f3d14cf4f193ffa1caf52f232d8c86c16d72378a5",
+      "new_hash": "f696365f9a1e311cbb83f9a1b24d9a19c64e72bbe167047412c2fd645fc86493",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -45,6 +45,8 @@",
+        " Achtung",
+        " : Registrierungsfrist endet am 4. J\u00e4nner 2027",
+        " Zum Registrierungsverfahren",
+        "+Selbstdeklaration durchf\u00fchren",
+        "+Zum Selbstdeklarationsverfahren",
+        " Das Bundesamt f\u00fcr Cybersicherheit",
+        " Das Bundesamt f\u00fcr Cybersicherheit (BCS) ist eine neue, nach dem NISG 2026 bundesweit zust\u00e4ndige Beh\u00f6rde in \u00d6sterreich. Es wurde als nachgeordnete Dienststelle des Bundesministeriums f\u00fcr Inneres eingerichtet.",
+        " Seine Aufgaben reichen deutlich \u00fcber die reine Bearbeitung von Cyberangriffen hinaus: Es koordiniert die \u00f6sterreichische Cybersicherheitsstrategie, leitet nationale Koordinierungsstrukturen, erstellt Lagebilder, betreibt die zentrale Anlaufstelle und das GovCERT, erm\u00e4chtigt CSIRTs und l\u00e4sst unabh\u00e4ngige Pr\u00fcferinnen und Pr\u00fcfer zu. Au\u00dferdem \u00fcbt es Aufsichts- und Durchsetzungsma\u00dfnahmen gegen\u00fcber wesentlichen und wichtigen Einrichtungen aus."
+      ]
+    }
+  ]
+}

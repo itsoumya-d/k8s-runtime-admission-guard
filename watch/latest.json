@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-16",
+  "generated_on": "2026-12-17",
   "packs": {
     "default": {
       "latest_change_date": "2026-12-16",
@@ -11,7 +11,7 @@
       }
     },
     "at": {
-      "latest_change_date": "2026-12-15",
+      "latest_change_date": "2026-12-17",
       "sources": {
         "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws": {
           "hash": "7bf54993bc7c9b9e80c83c07865bb40b6eb1f900d0d82a678e10a4590e77f021",
@@ -22,8 +22,8 @@
           "last_changed": "2026-12-15"
         },
         "https://www.nis.gv.at/": {
-          "hash": "40459b869f2b8ec5bef7824f3d14cf4f193ffa1caf52f232d8c86c16d72378a5",
-          "last_changed": null
+          "hash": "f696365f9a1e311cbb83f9a1b24d9a19c64e72bbe167047412c2fd645fc86493",
+          "last_changed": "2026-12-17"
         },
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555": {
           "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
@@ -32,15 +32,15 @@
       }
     },
     "sg": {
-      "latest_change_date": "2026-12-16",
+      "latest_change_date": "2026-12-17",
       "sources": {
         "https://www.pdpc.gov.sg/required-to-notify-the-pdpc": {
           "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
           "last_changed": "2026-12-09"
         },
         "https://www.csa.gov.sg/legislation/forms/": {
-          "hash": "fac6d1aec943eac4cf25b8fc5bae39e0e1671b55920f7188381bb9e5372213b5",
-          "last_changed": "2026-12-16"
+          "hash": "9a195dd815adfe9990f92b51a5cbcc1c6a094cca5f9ac46bae183992615cd3f4",
+          "last_changed": "2026-12-17"
         }
       }
     },
