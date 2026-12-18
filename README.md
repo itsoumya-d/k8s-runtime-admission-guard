@@ -169,3 +169,10 @@ Measured on `tests/fixtures/workflow_discovery_cases.json`: **`5/12` schema-only
 
 ### Limits
 - Evaluates declarative workflow, SLA, and eval JSON contracts via `WorkflowProbe` offline; live cluster synthetic traffic probing and remote secret-manager rotation remain external.
+
+## Intake Commit Gate Integration (govpass)
+
+Together with [`govpass`](https://github.com/itsoumya-d/govpass), `python3 scripts/guard.py validate` gates automated applicant intake determinations behind Kubernetes Pod security and jurisdiction policy checks (`6/12` baseline -> `12/12` combined gate).
+
+Run from `govpass`: `K8S_ADMISSION_GUARD_REPO=/path/to/k8s-runtime-admission-guard node integrations/k8s-runtime-admission-guard/example.mjs`
+
