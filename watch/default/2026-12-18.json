@@ -1,0 +1,24 @@
+{
+  "pack": "default",
+  "date": "2026-12-18",
+  "changes": [
+    {
+      "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+      "authority": "Kubernetes Official Documentation",
+      "old_hash": "81d4e6e33ea0b59fda52e59943dbacc2f757aa904f0e8813321652a2617e1da3",
+      "new_hash": "7d29a7c22de2eb839802ff0cd0bc38c463b7123afebc9ca54829cdce09b3b410",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -866,6 +866,7 @@",
+        " Kubelet Configuration (v1alpha1)",
+        " Kubelet Configuration (v1beta1)",
+        " Kubelet CredentialProvider (v1)",
+        "+kuberc (v1)",
+        " kuberc (v1alpha1)",
+        " kuberc (v1beta1)",
+        " WebhookAdmission Configuration (v1)"
+      ]
+    }
+  ]
+}

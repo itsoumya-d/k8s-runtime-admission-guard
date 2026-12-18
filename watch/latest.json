@@ -1,17 +1,17 @@
 {
-  "generated_on": "2026-12-17",
+  "generated_on": "2026-12-18",
   "packs": {
     "default": {
-      "latest_change_date": "2026-12-16",
+      "latest_change_date": "2026-12-18",
       "sources": {
         "https://kubernetes.io/docs/concepts/security/pod-security-standards/": {
-          "hash": "81d4e6e33ea0b59fda52e59943dbacc2f757aa904f0e8813321652a2617e1da3",
-          "last_changed": "2026-12-16"
+          "hash": "7d29a7c22de2eb839802ff0cd0bc38c463b7123afebc9ca54829cdce09b3b410",
+          "last_changed": "2026-12-18"
         }
       }
     },
     "at": {
-      "latest_change_date": "2026-12-17",
+      "latest_change_date": "2026-12-18",
       "sources": {
         "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws": {
           "hash": "7bf54993bc7c9b9e80c83c07865bb40b6eb1f900d0d82a678e10a4590e77f021",
@@ -22,8 +22,8 @@
           "last_changed": "2026-12-15"
         },
         "https://www.nis.gv.at/": {
-          "hash": "f696365f9a1e311cbb83f9a1b24d9a19c64e72bbe167047412c2fd645fc86493",
-          "last_changed": "2026-12-17"
+          "hash": "0915bd4b62de5443cf341bf2b91b7a1272feda36f84b4cacea63837a790b8bd7",
+          "last_changed": "2026-12-18"
         },
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555": {
           "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
@@ -32,15 +32,15 @@
       }
     },
     "sg": {
-      "latest_change_date": "2026-12-17",
+      "latest_change_date": "2026-12-18",
       "sources": {
         "https://www.pdpc.gov.sg/required-to-notify-the-pdpc": {
           "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
           "last_changed": "2026-12-09"
         },
         "https://www.csa.gov.sg/legislation/forms/": {
-          "hash": "9a195dd815adfe9990f92b51a5cbcc1c6a094cca5f9ac46bae183992615cd3f4",
-          "last_changed": "2026-12-17"
+          "hash": "c1d74b97302a0cca53df6ba320ec811832f6ecf6189532492a32ba5af0e7b28f",
+          "last_changed": "2026-12-18"
         }
       }
     },
@@ -79,6 +79,23 @@
         "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/a-brief-guide-to-international-transfers/": {
           "hash": "0f78d319ccb3641fa83a0c520c1daa0852a0fbdf7ce757cc21723d07768a1ba3",
           "last_changed": "2026-12-12"
+        }
+      }
+    },
+    "in": {
+      "latest_change_date": null,
+      "sources": {
+        "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf": {
+          "hash": "810196cbe7208f2d85af4856b8a75699a837895c18653494053da0a3829854e3",
+          "last_changed": null
+        },
+        "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf": {
+          "hash": "cf19c1af8f0829c5d64e9655b3bba1648149709a27c2f70cacfa37b1478f6a19",
+          "last_changed": null
+        },
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014": {
+          "hash": "18a8a4ebc8d15d6d31b929a0938fd07f69a312adac2e1a9be5c747822be11c3b",
+          "last_changed": null
         }
       }
     }

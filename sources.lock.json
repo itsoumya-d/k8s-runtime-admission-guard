@@ -1,13 +1,13 @@
 {
-  "checked_on": "2026-12-17",
+  "checked_on": "2026-12-18",
   "sources": [
     {
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
       "authority": "Kubernetes Official Documentation",
       "scope": "Baseline Restricted Pod Security Standards",
-      "checked_on": "2026-12-16",
+      "checked_on": "2026-12-18",
       "pack": "default",
-      "hash": "81d4e6e33ea0b59fda52e59943dbacc2f757aa904f0e8813321652a2617e1da3"
+      "hash": "7d29a7c22de2eb839802ff0cd0bc38c463b7123afebc9ca54829cdce09b3b410"
     },
     {
       "url": "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws",
@@ -29,9 +29,9 @@
       "url": "https://www.nis.gv.at/",
       "authority": "Austrian Federal Office for Cybersecurity (Bundesamt fuer Cybersicherheit - BCS)",
       "scope": "NISG 2026 supervision and organisational/technical obligations in Austria",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-18",
       "pack": "at",
-      "hash": "f696365f9a1e311cbb83f9a1b24d9a19c64e72bbe167047412c2fd645fc86493"
+      "hash": "0915bd4b62de5443cf341bf2b91b7a1272feda36f84b4cacea63837a790b8bd7"
     },
     {
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555",
@@ -61,9 +61,9 @@
       "url": "https://www.csa.gov.sg/legislation/forms/",
       "authority": "Cyber Security Agency of Singapore (CSA)",
       "scope": "Cybersecurity Act 2018 Section 14(1) CII incident reporting (2h initial, 72h supplementary)",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-18",
       "pack": "sg",
-      "hash": "9a195dd815adfe9990f92b51a5cbcc1c6a094cca5f9ac46bae183992615cd3f4"
+      "hash": "c1d74b97302a0cca53df6ba320ec811832f6ecf6189532492a32ba5af0e7b28f"
     },
     {
       "url": "https://www.privacy.org.nz/privacy-principles/5/",
@@ -127,7 +127,7 @@
       "scope": "IT Act 2000 Section 70B(6) Directions (28.04.2022): NIC/NPL NTP sync, 6-hour incident reporting, 180-day Indian log retention",
       "checked_on": "2026-12-18",
       "pack": "in",
-      "hash": null
+      "hash": "810196cbe7208f2d85af4856b8a75699a837895c18653494053da0a3829854e3"
     },
     {
       "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
@@ -135,7 +135,7 @@
       "scope": "Digital Personal Data Protection Rules 2025: Rule 6 reasonable security safeguards & Rule 7(2)(b) 72-hour Board breach update",
       "checked_on": "2026-12-18",
       "pack": "in",
-      "hash": null
+      "hash": "cf19c1af8f0829c5d64e9655b3bba1648149709a27c2f70cacfa37b1478f6a19"
     },
     {
       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
@@ -143,7 +143,7 @@
       "scope": "Official DPDP Rules 2025 notification summary: breach notification, Data Principal rights, and localisation compliance",
       "checked_on": "2026-12-18",
       "pack": "in",
-      "hash": null
+      "hash": "18a8a4ebc8d15d6d31b929a0938fd07f69a312adac2e1a9be5c747822be11c3b"
     }
   ]
 }

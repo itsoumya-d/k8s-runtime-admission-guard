@@ -1,0 +1,25 @@
+{
+  "pack": "at",
+  "date": "2026-12-18",
+  "changes": [
+    {
+      "url": "https://www.nis.gv.at/",
+      "authority": "Austrian Federal Office for Cybersecurity (Bundesamt fuer Cybersicherheit - BCS)",
+      "old_hash": "f696365f9a1e311cbb83f9a1b24d9a19c64e72bbe167047412c2fd645fc86493",
+      "new_hash": "0915bd4b62de5443cf341bf2b91b7a1272feda36f84b4cacea63837a790b8bd7",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -4,6 +4,8 @@",
+        " Registrierung",
+        " |",
+        " Vorfall melden",
+        "+|",
+        "+Selbstdeklaration",
+        " |",
+        " Kontakt",
+        " |"
+      ]
+    }
+  ]
+}
