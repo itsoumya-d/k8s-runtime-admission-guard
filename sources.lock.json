@@ -120,6 +120,30 @@
       "checked_on": "2026-12-12",
       "pack": "gb",
       "hash": "0f78d319ccb3641fa83a0c520c1daa0852a0fbdf7ce757cc21723d07768a1ba3"
+    },
+    {
+      "url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf",
+      "authority": "Indian Computer Emergency Response Team (CERT-In, MeitY)",
+      "scope": "IT Act 2000 Section 70B(6) Directions (28.04.2022): NIC/NPL NTP sync, 6-hour incident reporting, 180-day Indian log retention",
+      "checked_on": "2026-12-18",
+      "pack": "in",
+      "hash": null
+    },
+    {
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+      "authority": "Ministry of Electronics and Information Technology (MeitY)",
+      "scope": "Digital Personal Data Protection Rules 2025: Rule 6 reasonable security safeguards & Rule 7(2)(b) 72-hour Board breach update",
+      "checked_on": "2026-12-18",
+      "pack": "in",
+      "hash": null
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
+      "authority": "Press Information Bureau (Government of India)",
+      "scope": "Official DPDP Rules 2025 notification summary: breach notification, Data Principal rights, and localisation compliance",
+      "checked_on": "2026-12-18",
+      "pack": "in",
+      "hash": null
     }
   ]
 }
