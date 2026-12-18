@@ -1,0 +1,57 @@
+{
+  "country": "in",
+  "name": "India (CERT-In Directions 2022 & DPDP Rules 2025)",
+  "checked_on": "2026-12-18",
+  "rules": [
+    {
+      "id": "IN-CERTIN-NTP-001",
+      "what_it_decides": "Synchronize all ICT system clocks to NIC or NPL NTP servers or non-deviating traceable sources under CERT-In Directions No. 20(3)/2022-CERT-In Clause (i)",
+      "values": {
+        "annotation_key": "in.certin/ntp-sync",
+        "allowed_values": ["nic", "npl", "traceable-to-nic-npl"]
+      },
+      "source_url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "IN-CERTIN-INC-6H",
+      "what_it_decides": "Report mandatory cyber incidents to CERT-In within 6 hours of noticing or being brought to notice under Section 70B(6) Directions Clause (ii)",
+      "values": {
+        "annotation_key": "in.certin/incident-notify-hours",
+        "max_hours": 6
+      },
+      "source_url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "IN-CERTIN-LOG-180D",
+      "what_it_decides": "Enable and securely maintain ICT system logs within Indian jurisdiction for a rolling 180-day period under Section 70B(6) Directions Clause (iv)",
+      "values": {
+        "annotation_key": "in.certin/ict-logs-180d-india",
+        "required_value": "true"
+      },
+      "source_url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "IN-DPDP-SEC-001",
+      "what_it_decides": "Enforce reasonable security safeguards including encryption/masking, access controls, backups, and 1-year access log retention under DPDP Rules 2025 Rule 6",
+      "values": {
+        "annotation_key": "in.dpdp/reasonable-safeguards",
+        "required_value": "true"
+      },
+      "source_url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "IN-DPDP-DBN-72H",
+      "what_it_decides": "Intimate personal data breach to affected Data Principals and Data Protection Board of India without delay, with detailed Board update within 72 hours under DPDP Rules 2025 Rule 7(2)(b)",
+      "values": {
+        "annotation_key": "in.dpdp/board-breach-notify-hours",
+        "max_hours": 72
+      },
+      "source_url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+      "checked_on": "2026-12-18"
+    }
+  ]
+}
