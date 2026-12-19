@@ -197,6 +197,41 @@ def cmd_discover(args: argparse.Namespace) -> int:
     return 0 if rep.passed else 1
 
 
+def cmd_guard_llm(args: argparse.Namespace) -> int:
+    try:
+        payload = json.loads(args.file.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(json.dumps({"error": str(exc)}, indent=2))
+        return 2
+    from admission_guard.llm_content_guard import ContentGuardError, guard_llm_content
+
+    try:
+        res = guard_llm_content(
+            payload.get("text", ""),
+            role=payload.get("role", args.role),
+        )
+    except (ContentGuardError, TypeError, ValueError) as exc:
+        print(json.dumps({"error": str(exc)}, indent=2))
+        return 2
+    out = {
+        "allowed": res.allowed,
+        "risk_score": res.risk_score,
+        "summary": res.summary,
+        "sanitized_text": res.sanitized_text,
+        "findings": [
+            {
+                "rule_id": f.rule_id,
+                "category": f.category,
+                "severity": f.severity,
+                "redacted": f.redacted,
+            }
+            for f in res.findings
+        ],
+    }
+    print(json.dumps(out, indent=2))
+    return 0 if res.allowed else 1
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         prog="guard",
@@ -239,6 +274,11 @@ def main(argv: Optional[List[str]] = None) -> int:
     p_disc.add_argument("--target-id", default="", help="Fallback workflow_id if omitted in JSON")
     p_disc.add_argument("--timeout-ms", type=int, default=2000, help="Probe timeout threshold in ms")
     p_disc.set_defaults(func=cmd_discover)
+
+    p_llm = sub.add_parser("guard-llm", help="Screen LLM prompt or response JSON for PII, injection, and leakage")
+    p_llm.add_argument("--file", type=Path, required=True, help="Path to JSON containing text and optional role")
+    p_llm.add_argument("--role", default="user", help="Fallback message role (user, assistant, system, tool)")
+    p_llm.set_defaults(func=cmd_guard_llm)
 
     args = parser.parse_args(argv)
     return int(args.func(args))
