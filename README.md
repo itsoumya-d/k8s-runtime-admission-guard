@@ -176,3 +176,19 @@ Together with [`govpass`](https://github.com/itsoumya-d/govpass), `python3 scrip
 
 Run from `govpass`: `K8S_ADMISSION_GUARD_REPO=/path/to/k8s-runtime-admission-guard node integrations/k8s-runtime-admission-guard/example.mjs`
 
+## LLM Content Guard (PII, Prompt Injection & Data Leakage)
+
+`admission_guard.llm_content_guard` (`python3 scripts/guard.py guard-llm --file <json>`) screens LLM prompts, assistant replies, and tool outputs offline with zero external dependencies: it redacts email, SSN, payment card, and phone PII (`PII-*`), blocks instruction-override, guardrail-bypass, and system-prompt exfiltration attempts (`INJ-*`), and blocks plus masks leaked API keys, AWS keys, Bearer tokens, and private key headers (`LEAK-*`). Custom rules can be loaded via `rules_path` or `policy_loader` with explicit `ContentGuardError` failures.
+
+### Runnable Example & Measured Result
+
+```bash
+python3 -c 'import json; from pathlib import Path; from admission_guard import evaluate_llm_content_cases; print(evaluate_llm_content_cases(json.loads(Path("tests/fixtures/llm_content_eval.json").read_text()))["accuracy"])'
+pytest -v tests/test_llm_content_guard.py
+```
+
+Measured on `tests/fixtures/llm_content_eval.json`: **`0/12` (no LLM content guard) -> `12/12` (`1.0` accuracy, `8/8` tests passing)**.
+
+### Limits
+- Uses deterministic regex rules offline; paraphrased multi-turn prompt injections, non-Latin PII scripts, and context-dependent semantic leakage require model-based evaluation outside this stdlib guard.
+

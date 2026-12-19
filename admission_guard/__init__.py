@@ -47,6 +47,14 @@ from .workflow_discovery_guard import (
     evaluate_workflow_discovery,
     run_workflow_discovery_probe,
 )
+from .llm_content_guard import (
+    ContentFinding,
+    ContentGuardError,
+    ContentGuardPolicy,
+    ContentGuardResult,
+    evaluate_llm_content_cases,
+    guard_llm_content,
+)
 
 __all__ = [
     "Capabilities",
@@ -89,4 +97,10 @@ __all__ = [
     "WorkflowViolation",
     "evaluate_workflow_discovery",
     "run_workflow_discovery_probe",
+    "ContentFinding",
+    "ContentGuardError",
+    "ContentGuardPolicy",
+    "ContentGuardResult",
+    "evaluate_llm_content_cases",
+    "guard_llm_content",
 ]
