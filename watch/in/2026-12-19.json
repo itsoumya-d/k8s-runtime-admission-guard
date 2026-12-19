@@ -1,0 +1,34 @@
+{
+  "pack": "in",
+  "date": "2026-12-19",
+  "changes": [
+    {
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
+      "authority": "Press Information Bureau (Government of India)",
+      "old_hash": "18a8a4ebc8d15d6d31b929a0938fd07f69a312adac2e1a9be5c747822be11c3b",
+      "new_hash": "68870c3ed7e2ce6816aa4f8cb1e8477a7aecc4a2028bc3fec958d5ae6f5071bb",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -120,7 +120,7 @@",
+        " ***",
+        " Dharmendra Tewari\\Navin Sreejith",
+        " (Release ID: 2190014)",
+        "-Visitor Counter : 37314",
+        "+Visitor Counter : 37421",
+        " Read this release in:",
+        " Urdu",
+        " ,",
+        "@@ -218,6 +218,6 @@",
+        " The website belongs to Press Information Bureau, Ministry of Information and Broadcasting, Government of India",
+        " Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau \u201cA\u201d wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi \u2013 110001, Phone: 23389338.",
+        " Visitor Counter:",
+        "-7611",
+        "+56641",
+        " Last Updated On:",
+        "-18 Dec 2026 5:21 PM",
+        "+19 Dec 2026 4:54 PM"
+      ]
+    }
+  ]
+}

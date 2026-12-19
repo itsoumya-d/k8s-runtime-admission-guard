@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-18",
+  "checked_on": "2026-12-19",
   "sources": [
     {
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
@@ -141,9 +141,9 @@
       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
       "authority": "Press Information Bureau (Government of India)",
       "scope": "Official DPDP Rules 2025 notification summary: breach notification, Data Principal rights, and localisation compliance",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "pack": "in",
-      "hash": "18a8a4ebc8d15d6d31b929a0938fd07f69a312adac2e1a9be5c747822be11c3b"
+      "hash": "68870c3ed7e2ce6816aa4f8cb1e8477a7aecc4a2028bc3fec958d5ae6f5071bb"
     }
   ]
 }
