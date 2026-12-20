@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-19",
+  "generated_on": "2026-12-20",
   "packs": {
     "default": {
       "latest_change_date": "2026-12-18",
@@ -83,7 +83,7 @@
       }
     },
     "in": {
-      "latest_change_date": "2026-12-19",
+      "latest_change_date": "2026-12-20",
       "sources": {
         "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf": {
           "hash": "810196cbe7208f2d85af4856b8a75699a837895c18653494053da0a3829854e3",
@@ -94,8 +94,8 @@
           "last_changed": null
         },
         "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014": {
-          "hash": "68870c3ed7e2ce6816aa4f8cb1e8477a7aecc4a2028bc3fec958d5ae6f5071bb",
-          "last_changed": "2026-12-19"
+          "hash": "951059a40aa45067d9ae63ccf407ec618d82b45cca7e02344e5b3d7888c80b8d",
+          "last_changed": "2026-12-20"
         }
       }
     }

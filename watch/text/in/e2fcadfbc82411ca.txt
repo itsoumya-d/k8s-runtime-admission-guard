@@ -120,7 +120,7 @@ https://www.meity.gov.in/
 ***
 Dharmendra Tewari\Navin Sreejith
 (Release ID: 2190014)
-Visitor Counter : 37421
+Visitor Counter : 37489
 Read this release in:
 Urdu
 ,
@@ -218,6 +218,6 @@ Contact Us
 The website belongs to Press Information Bureau, Ministry of Information and Broadcasting, Government of India
 Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.
 Visitor Counter:
-56641
+7611
 Last Updated On:
-19 Dec 2026 4:54 PM
+20 Dec 2026 5:04 PM
