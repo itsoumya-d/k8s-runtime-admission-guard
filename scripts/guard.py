@@ -232,6 +232,26 @@ def cmd_guard_llm(args: argparse.Namespace) -> int:
     return 0 if res.allowed else 1
 
 
+def cmd_contract(args: argparse.Namespace) -> int:
+    try:
+        payload = _load_json(args.file)
+    except Exception as exc:
+        return _fail(str(exc), "pass --file pointing to an API contract JSON object.")
+    from admission_guard import ApiContractError, validate_api_contract
+
+    try:
+        res = validate_api_contract(payload)
+    except (ApiContractError, ValueError) as exc:
+        return _fail(str(exc), "fix contract fields/types or spec loader inputs.")
+    print(json.dumps({
+        "allowed": res.allowed,
+        "risk_score": res.risk_score,
+        "summary": res.summary,
+        "findings": [{"rule_id": f.rule_id, "severity": f.severity, "message": f.message} for f in res.findings],
+    }, indent=2))
+    return 0 if res.allowed else 1
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         prog="guard",
@@ -279,6 +299,10 @@ def main(argv: Optional[List[str]] = None) -> int:
     p_llm.add_argument("--file", type=Path, required=True, help="Path to JSON containing text and optional role")
     p_llm.add_argument("--role", default="user", help="Fallback message role (user, assistant, system, tool)")
     p_llm.set_defaults(func=cmd_guard_llm)
+
+    p_ctr = sub.add_parser("contract", help="Validate frontend-backend API contract, CORS/auth, and latency budgets")
+    p_ctr.add_argument("--file", type=Path, required=True, help="Path to API contract JSON")
+    p_ctr.set_defaults(func=cmd_contract)
 
     args = parser.parse_args(argv)
     return int(args.func(args))
