@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-20",
+  "checked_on": "2026-12-21",
   "sources": [
     {
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
@@ -53,9 +53,9 @@
       "url": "https://www.pdpc.gov.sg/required-to-notify-the-pdpc",
       "authority": "Personal Data Protection Commission Singapore (PDPC)",
       "scope": "PDPA Part 6A mandatory 3-calendar-day (72h) data breach notification SLA",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-21",
       "pack": "sg",
-      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      "hash": "9369a966d4e7ca57ad6de175470491234b4b3ce3e48dd29514a91631008e4dc3"
     },
     {
       "url": "https://www.csa.gov.sg/legislation/forms/",
@@ -141,9 +141,9 @@
       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
       "authority": "Press Information Bureau (Government of India)",
       "scope": "Official DPDP Rules 2025 notification summary: breach notification, Data Principal rights, and localisation compliance",
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-21",
       "pack": "in",
-      "hash": "951059a40aa45067d9ae63ccf407ec618d82b45cca7e02344e5b3d7888c80b8d"
+      "hash": "763b9bb423bedaf696ef2de9fdaa3e3bd33f061090dba227e516688392a1da54"
     }
   ]
 }
