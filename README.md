@@ -192,3 +192,19 @@ Measured on `tests/fixtures/llm_content_eval.json`: **`0/12` (no LLM content gua
 ### Limits
 - Uses deterministic regex rules offline; paraphrased multi-turn prompt injections, non-Latin PII scripts, and context-dependent semantic leakage require model-based evaluation outside this stdlib guard.
 
+## Frontend-Backend API Contract & Scalability Guard
+
+`admission_guard.api_contract_guard` (`python3 scripts/guard.py contract --file <json>`) validates full-stack frontend-to-backend HTTP/schema contracts (`API-CTR-001`, `API-CTR-002`), wildcard CORS-with-credentials / auth / rate-limit controls (`API-SEC-001`, `API-SEC-002`), and p95 latency, payload size, and list pagination budgets (`API-PERF-001`) offline before workload admission.
+
+### Runnable Example & Measured Result
+
+```bash
+python3 -m admission_guard.api_contract_guard
+pytest -v tests/test_api_contract_guard.py
+```
+
+Measured across the 6-case suite in `evaluate_api_contract_cases`: route-presence baseline scores **2 / 6 (0.333)** -> contract/security/latency admission guard scores **6 / 6 (1.000)** (`7 / 7` tests passing).
+
+### Limits
+- Evaluates declared frontend/backend schemas, auth/CORS flags, and latency/payload budgets offline; live HTTP probing and runtime APM tracing remain external.
+

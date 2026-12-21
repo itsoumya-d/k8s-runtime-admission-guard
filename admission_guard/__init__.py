@@ -55,6 +55,14 @@ from .llm_content_guard import (
     evaluate_llm_content_cases,
     guard_llm_content,
 )
+from .api_contract_guard import (
+    ApiContractError,
+    ApiContractPolicy,
+    ApiContractResult,
+    ContractFinding,
+    evaluate_api_contract_cases,
+    validate_api_contract,
+)
 
 __all__ = [
     "Capabilities",
@@ -103,4 +111,10 @@ __all__ = [
     "ContentGuardResult",
     "evaluate_llm_content_cases",
     "guard_llm_content",
+    "ApiContractError",
+    "ApiContractPolicy",
+    "ApiContractResult",
+    "ContractFinding",
+    "evaluate_api_contract_cases",
+    "validate_api_contract",
 ]
