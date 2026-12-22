@@ -1,0 +1,39 @@
+{
+  "pack": "in",
+  "date": "2026-12-22",
+  "changes": [
+    {
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
+      "authority": "Press Information Bureau (Government of India)",
+      "old_hash": "763b9bb423bedaf696ef2de9fdaa3e3bd33f061090dba227e516688392a1da54",
+      "new_hash": "7042e1c29c5a0d13e76a3a6fb980f3dc774d05dce57c527ccd5185e34def6bc2",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -62,6 +62,7 @@",
+        " Factsheets",
+        " FAQ",
+        " Features",
+        "+2026 unWRAPPED",
+        " Independence Day 2026 (RU)",
+        " Budget Series 2026-27",
+        " E-Books",
+        "@@ -120,7 +121,7 @@",
+        " ***",
+        " Dharmendra Tewari\\Navin Sreejith",
+        " (Release ID: 2190014)",
+        "-Visitor Counter : 37629",
+        "+Visitor Counter : 37735",
+        " Read this release in:",
+        " Urdu",
+        " ,",
+        "@@ -220,4 +221,4 @@",
+        " Visitor Counter:",
+        " 56641",
+        " Last Updated On:",
+        "-21 Dec 2026 7:34 PM",
+        "+22 Dec 2026 6:56 PM"
+      ]
+    }
+  ]
+}

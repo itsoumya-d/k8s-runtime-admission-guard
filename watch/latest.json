@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-21",
+  "generated_on": "2026-12-22",
   "packs": {
     "default": {
       "latest_change_date": "2026-12-18",
@@ -32,15 +32,15 @@
       }
     },
     "sg": {
-      "latest_change_date": "2026-12-21",
+      "latest_change_date": "2026-12-22",
       "sources": {
         "https://www.pdpc.gov.sg/required-to-notify-the-pdpc": {
-          "hash": "9369a966d4e7ca57ad6de175470491234b4b3ce3e48dd29514a91631008e4dc3",
-          "last_changed": "2026-12-21"
+          "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "last_changed": "2026-12-22"
         },
         "https://www.csa.gov.sg/legislation/forms/": {
-          "hash": "c1d74b97302a0cca53df6ba320ec811832f6ecf6189532492a32ba5af0e7b28f",
-          "last_changed": "2026-12-18"
+          "hash": "959573127cfd26b5891082deaf145e41cfd4775d7aedd3fc5452307bdefd20a6",
+          "last_changed": "2026-12-22"
         }
       }
     },
@@ -83,7 +83,7 @@
       }
     },
     "in": {
-      "latest_change_date": "2026-12-21",
+      "latest_change_date": "2026-12-22",
       "sources": {
         "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf": {
           "hash": "810196cbe7208f2d85af4856b8a75699a837895c18653494053da0a3829854e3",
@@ -94,8 +94,8 @@
           "last_changed": null
         },
         "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014": {
-          "hash": "763b9bb423bedaf696ef2de9fdaa3e3bd33f061090dba227e516688392a1da54",
-          "last_changed": "2026-12-21"
+          "hash": "7042e1c29c5a0d13e76a3a6fb980f3dc774d05dce57c527ccd5185e34def6bc2",
+          "last_changed": "2026-12-22"
         }
       }
     }

@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-21",
+  "checked_on": "2026-12-22",
   "sources": [
     {
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
@@ -53,17 +53,17 @@
       "url": "https://www.pdpc.gov.sg/required-to-notify-the-pdpc",
       "authority": "Personal Data Protection Commission Singapore (PDPC)",
       "scope": "PDPA Part 6A mandatory 3-calendar-day (72h) data breach notification SLA",
-      "checked_on": "2026-12-21",
+      "checked_on": "2026-12-22",
       "pack": "sg",
-      "hash": "9369a966d4e7ca57ad6de175470491234b4b3ce3e48dd29514a91631008e4dc3"
+      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
     },
     {
       "url": "https://www.csa.gov.sg/legislation/forms/",
       "authority": "Cyber Security Agency of Singapore (CSA)",
       "scope": "Cybersecurity Act 2018 Section 14(1) CII incident reporting (2h initial, 72h supplementary)",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-22",
       "pack": "sg",
-      "hash": "c1d74b97302a0cca53df6ba320ec811832f6ecf6189532492a32ba5af0e7b28f"
+      "hash": "959573127cfd26b5891082deaf145e41cfd4775d7aedd3fc5452307bdefd20a6"
     },
     {
       "url": "https://www.privacy.org.nz/privacy-principles/5/",
@@ -141,9 +141,9 @@
       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
       "authority": "Press Information Bureau (Government of India)",
       "scope": "Official DPDP Rules 2025 notification summary: breach notification, Data Principal rights, and localisation compliance",
-      "checked_on": "2026-12-21",
+      "checked_on": "2026-12-22",
       "pack": "in",
-      "hash": "763b9bb423bedaf696ef2de9fdaa3e3bd33f061090dba227e516688392a1da54"
+      "hash": "7042e1c29c5a0d13e76a3a6fb980f3dc774d05dce57c527ccd5185e34def6bc2"
     }
   ]
 }
