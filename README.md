@@ -208,3 +208,7 @@ Measured across the 6-case suite in `evaluate_api_contract_cases`: route-presenc
 ### Limits
 - Evaluates declared frontend/backend schemas, auth/CORS flags, and latency/payload budgets offline; live HTTP probing and runtime APM tracing remain external.
 
+## Integration: `ui-pattern-indexer`
+
+Together, [`ui-pattern-indexer`](https://github.com/itsoumya-d/ui-pattern-indexer) and `k8s-runtime-admission-guard` validate indexed UI route patterns against backend field schemas, CORS/auth/rate-limit controls, and latency/pagination budgets via `python3 scripts/guard.py contract --file <json>`.
+Run from `ui-pattern-indexer`: `GUARD_REPO_PATH=/path/to/k8s-runtime-admission-guard node integrations/k8s-runtime-admission-guard/example.mjs` (`6 / 6` fixture routes matched: `2` admitted, `4` rejected).
