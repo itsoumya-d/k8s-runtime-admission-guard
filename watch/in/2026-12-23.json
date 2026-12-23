@@ -1,0 +1,50 @@
+{
+  "pack": "in",
+  "date": "2026-12-23",
+  "changes": [
+    {
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
+      "authority": "Press Information Bureau (Government of India)",
+      "old_hash": "7042e1c29c5a0d13e76a3a6fb980f3dc774d05dce57c527ccd5185e34def6bc2",
+      "new_hash": "bb891538ae804e90fb28d4cf2fb39c816a313e76c48f13ee8bbe6bbb9fbdc0bb",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -1,6 +1,7 @@",
+        " Press Release: Press Information Bureau",
+        " Press Release:Press Information Bureau",
+        " Skip to Content",
+        "+Add to favorites",
+        " AccessibilityStatement",
+        " Screen Reader Access",
+        " Region",
+        "@@ -36,6 +37,7 @@",
+        " Language",
+        " \u0939\u093f\u0928\u094d\u0926\u0940",
+        " English",
+        "+Add to favorites",
+        " Search",
+        " Press Information Bureau",
+        " Ministry of Information and Broadcasting, Government of India",
+        "@@ -121,7 +123,7 @@",
+        " ***",
+        " Dharmendra Tewari\\Navin Sreejith",
+        " (Release ID: 2190014)",
+        "-Visitor Counter : 37735",
+        "+Visitor Counter : 37887",
+        " Read this release in:",
+        " Urdu",
+        " ,",
+        "@@ -219,6 +221,6 @@",
+        " The website belongs to Press Information Bureau, Ministry of Information and Broadcasting, Government of India",
+        " Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau \u201cA\u201d wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi \u2013 110001, Phone: 23389338.",
+        " Visitor Counter:",
+        "-56641",
+        "+58738",
+        " Last Updated On:",
+        "-22 Dec 2026 6:56 PM",
+        "+23 Dec 2026 6:33 PM"
+      ]
+    }
+  ]
+}
