@@ -141,9 +141,9 @@
       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
       "authority": "Press Information Bureau (Government of India)",
       "scope": "Official DPDP Rules 2025 notification summary: breach notification, Data Principal rights, and localisation compliance",
-      "checked_on": "2026-12-24",
+      "checked_on": "2026-12-25",
       "pack": "in",
-      "hash": "0cfb80edd6aa323e0fe665fd86bf577766eca93acbdc5565a0375e41eb8f3256"
+      "hash": "eb52d77543246c923716d7ce8eb48943fb9a2567a4f5a2cb7307f48529c2291e"
     },
     {
       "url": "https://www.ncsc.nl/cyberbeveiligingswet-nis2",
@@ -151,7 +151,7 @@
       "scope": "Cyberbeveiligingswet (NIS2): duty of care (zorgplicht) and 24-hour significant incident reporting (meldplicht)",
       "checked_on": "2026-12-25",
       "pack": "nl",
-      "hash": "c6796fdf5d0e340d0c4523a7323a261bb01cdbe0c96517edadf91bbc7ecc0d29"
+      "hash": "b6d8288704a0937dce31f08723787d60949e5672631d69def154d3d82390e5e0"
     },
     {
       "url": "https://www.ncsc.nl/cyberbeveiligingswet-nis2/registreren",
@@ -159,7 +159,7 @@
       "scope": "Cyberbeveiligingswet (Cbw) registration duty (registratieplicht) and AVG storage limitation principle",
       "checked_on": "2026-12-25",
       "pack": "nl",
-      "hash": "80f0633bb68d1f8e91febd89eb74d32266a5616d3141dc3826784d51f653ea01"
+      "hash": "2ae44da776ae7e7027d7f494707389f6b90ebf5a37cb305f55f7cfbda57e0dfb"
     }
   ]
 }

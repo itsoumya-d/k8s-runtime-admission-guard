@@ -1,0 +1,174 @@
+Registreer jouw organisatie voor de Cyberbeveiligingswet | NCSC
+Naar hoofdnavigatie
+Naar hoofdinhoud
+Nationaal Cyber Security Centrum
+Ministerie van Justitie en Veiligheid
+Menu
+Inloggen
+Hoofdnavigatie
+Home
+Actueel
+Kennis en advies
+Dienstverlening
+Over ons
+Zoeken
+Inloggen
+Let op: deze subsidie is gesloten voor aanvragen
+Home
+Cybersecurity thema's
+Cyberbeveiligingswet (NIS2)
+Registreer jouw organisatie voor de Cyberbeveiligingswet
+Cyberbeveiligingswet (NIS2)
+Registreer jouw organisatie voor de Cyberbeveiligingswet
+Artikel
+Leestijd:
+Cyberbeveiligingswet (NIS2)
+Valt jouw organisatie onder de Cyberbeveiligingswet (Cbw)? Registreer je dan in het nationaal entiteitenregister op MijnNCSC. Op deze pagina lees je wat je nodig hebt om te registreren en wat je kunt verwachten.
+Check dit voordat je start
+Valt jouw organisatie onder de Cbw?
+Log dan in op MijnNCSC met eHerkenning of met Single Sign On Rijk (SSOnRijk). Check daarom eerst:
+1. Kun je inloggen?
+Voor eHerkenning heb je betrouwbaarheidsniveau EH2+ nodig én een machtiging om namens jouw organisatie te registreren. Let op: het eHerkenningsmiddel moet gekoppeld zijn aan het KvK-nummer van de organisatie die zich registreert. De eHerkenning-beheerder in jouw organisatie regelt de machtiging. Nog geen eHerkenning? Vraag dit eerst aan via
+eherkenning.nl
+, dit kan enkele dagen duren. Bekijk
+de meestgestelde vragen over eHerkenning
+.
+Werk je bij een aangesloten Rijksoverheidsorganisatie? Dan log je in met SSOnRijk. Dit moet eenmalig vooraf worden toegestaan. Informeer binnen je departement.
+2. Heb je de gegevens bij de hand?
+Je vult organisatie-, contact- en netwerkgegevens in, zoals publieke IP-adressen of IP-reeksen, domeinnamen en AS-nummers (ASN). Deze informatie komt vaak van verschillende collega's, zoals de CISO of de netwerkbeheerder. Verzamel alles vooraf, dan doorloop je de registratie in één keer.
+3. Ben jij de juiste persoon?
+Laat de registratie invullen door iemand met beslissingsbevoegdheid, bij voorkeur met kennis van cybersecurity. Dat kan zijn iemand met inhoudelijke kennis van cybersecurity, zoals: CISO, security expert of anders IT-gerelateerd. In sommige situaties komt de bevoegdheid en kennis samen bij iemand met beslissingsbevoegdheid, zoals een CEO, eigenaar of iemand van compliance.
+Zo werkt registreren op MijnNCSC
+Als je op de knop hieronder klikt, kom je op het inlogscherm van MijnNCSC. Dit scherm toont het logo van de Justitiële Informatiedienst, die de veilige inlogomgeving voor het NCSC verzorgt.
+Na het inloggen via eHerkenning of SSOnRijk (voor aangesloten Rijksoverheidsorganisaties) doorloop je de registratie in 5 stappen:
+1. Organisatiegegevens
+De organisatiegegevens worden automatisch opgehaald. De gegevens van overheidsorganisaties komen uit het Register van Overheidsorganisaties en de gegevens van overige organisaties uit het handelsregister van de Kamer van Koophandel. Controleer de gegevens en pas in de bron aan indien foutief.
+2. Aanvullende organisatiegegevens
+Verplichte gegevens:
+Hoofd- en subsectoren
+De sector(en) is/zijn ingevuld aan de hand van de SBI-codes die bij de KvK geregistreerd zijn. Controleer de geselecteerde sector(en) en pas of vul aan waar nodig. Let op: het gaat hier om de sectoren waarin jouw organisatie zelf actief is. Het gaat niet om de sectoren waaraan jouw organisatie diensten levert. Voorbeeld: jouw organisatie levert clouddiensten aan zorginstellingen. Dan is jouw sector ‘Digitale infrastructuur’ en niet ‘Gezondheidszorg’.
+Dienstverlening
+Wat voor soort dienstverlening biedt de organisatie aan? Maak een keuze uit de dienstverlening behorend bij je sector.
+EU-lidstaten
+In welke EU-lidstaten levert de organisatie diensten? En in welke lidstaat van de EU bevindt zich de hoofdvestiging?
+Type entiteit
+Is de organisatie ‘essentieel’ of ‘belangrijk’ onder de Cbw?
+Cbw-entiteit onder ministerieel besluit
+De meeste organisaties vallen automatisch onder de wet en zijn niet aangewezen. Geef aan als de Cbw-entiteit is aangewezen door besluit van de minister.
+Uitwisselingsregeling
+Selecteer aan welke samenwerkingsverbanden (zoals ISAC’s) jouw organisatie deelneemt. Dit geldt uiteraard niet voor iedere organisatie.
+Optionele gegevens:
+De volgende punten zijn optioneel. De vragen zijn om een indicatie te geven of de organisatie een (belangrijke of essentiële) Cbw-entiteit is.
+Voor overheidsorganisaties, en organisaties die zijn aangewezen, zijn deze vragen niet van toepassing.
+Aantal fulltime medewerkers:
+<50 FTE,
+50-249 FTE,
+250+ FTE
+Jaaromzet voorgaand kalenderjaar:
+< €10 miljoen,
+€10-50 miljoen,
+> €50 miljoen
+Balanstotaal voorgaand kalenderjaar:
+< €10 miljoen,
+€10-43 miljoen,
+>€43 miljoen
+3. Contactgegevens
+Hier deel je informatie over de eerste contactpersoon van de organisatie. Wij adviseren iemand met inhoudelijke kennis over cybersecurity én iemand met hoge beslissingsbevoegdheid. Iemand die bereikbaar is bij incidenten.
+De benodigde gegevens: voor- en achternaam, telefoonnummer, emailadres, functie.
+Wil je als indiener ook benaderd kunnen worden? Geef jezelf dan ook op bij de contactpersonen.
+4. Netwerkgegegevens
+In de laatste stap vul je je alle bij wet verplicht op te geven netwerkgegevens in, zoals (publiek) IP-adres of -reeks, domeinna(a)m(en), AS-nummer (ASN). Dit is niet makkelijk, wel essentieel.
+5. Samenvatting en versturen
+Na het controleren van de gegevens, verklaar je dat het formulier naar waarheid is ingevuld en je eventuele wijzigingen in de toekomst binnen 14 dagen doorvoert. Dat laatste is ook een wettelijke verplichting.
+Na versturen ben je geregistreerd. Verandert er later iets in je gegevens? Geef wijzigingen dan binnen 14 dagen door via MijnNCSC.
+Registreer via mijn.ncsc.nl
+Webinar over registreren
+Kom je er niet uit of heb je nog vragen? Op 25 juni 2026 was er een webinar over de registratie voor de Cyberbeveiligingswet. In deze webinar demonstreert een collega van het NCSC hoe het Cbw-entiteitenregister werkt. Kijk de webinar hieronder terug.
+0:00
+/
+0:00
+Downloads
+Video
+Download in MP4-formaat
+MP4
+| 1,37 GB
+Download in WEBM-formaat
+WEBM
+| 188,89 MB
+Download in MP4-formaat
+MP4
+| 210,62 MB
+Veelgestelde vragen over registreren
+Welke organisaties moeten zich registreren?
+De registratieplicht geldt voor alle organisaties die onder de Cyberbeveiligingswet vallen.
+Lees of jouw organisatie onder de wet valt
+.
+Waarom moet ik mijn organisatie registeren?
+Essentiële en belangrijke entiteiten hebben een wettelijke verplichting om gegevens aan te leveren voor een zogenoemd entiteitenregister. Met dit register vergroot de Europese Unie zicht op de digitale weerbaarheid van belangrijke en essentiële diensten en organisaties. Na registratie kunnen organisaties aansluiten op de dienstverlening van hun betreffende sectorale CSIRT. Daar krijgen zij producten en diensten om de weerbaarheid van de organisatie te vergroten en ondersteuning in geval van een incident.
+Waar moet ik mijn organisatie registreren?
+De registratie van essentiële en belangrijke entiteiten vindt in Nederland plaats bij het Nationaal Cyber Security Centrum (NCSC). Je kunt via eHerkenning of Single Sign On Rijk inloggen op
+mijn.ncsc.nl
+.
+Wanneer kan ik mijn organisatie registreren?
+Op 15 augustus 2026 is de Cyberbeveiligingswet (Cbw) in werking getreden. Vanaf deze datum moeten organisaties die onder de Cbw vallen verplicht geregistreerd zijn op mijn.ncsc.nl.
+Wie van mijn organisatie kan de registratie doen?
+Wij adviseren de registratie te laten doen door:
+Iemand met inhoudelijke kennis van cybersecurity, zoals: CISO, security expert of anders IT-gerelateerd.
+Iemand met hoge beslissingsbevoegdheid, zoals een CEO, eigenaar of iemand van compliance.
+De persoon moet in ieder geval veilig kunnen inloggen via eHerkenning of Single Sign On Rijk.
+Kan ik mijn organisatie in één keer registreren in meerdere EU-lidstaten?
+De richtlijn voorziet er niet in dat organisaties zich in één keer voor alle EU-lidstaten waar zij actief zijn kunnen registeren. Voor de meeste organisaties geldt dat zij in elk land waar zij zijn gevestigd en hun diensten verlenen onder de wetgeving van dat land vallen (hierop zijn slechts drie uitzonderingen: overheidsinstellingen moeten zich registreren in het eigen land. Aanbieders van openbare elektronische communicatiediensten- en netwerken moeten zich registreren in het land waar zij hun diensten aanbieden. Aanbieders van internetdiensten* moeten zich registreren in het land, waar zich de hoofdvestiging** binnen de EU bevindt. Is een organisatie dus bijvoorbeeld zowel in Nederland als in België gevestigd en van daaruit actief, dan geldt de Nederlandse wetgeving voor de vestiging in Nederland én de Belgische wetgeving voor die andere vestiging. Ook zal een significant incident in iedere EU-lidstaat gemeld moeten worden.
+Wel zullen de toezichthoudende instanties onderling afspraken maken om onder meer onevenredig veel toezicht door de verschillende inspectiediensten te voorkomen. Het uitgangspunt is dat de meldplicht op zo’n manier wordt ingericht dat het zo min mogelijk tijd kost. Er wordt naar gestreefd het meldportaal technisch zó in te richten, dat het doen van de melding van een significant incident in Nederland maar één handeling vergt.
+* Internetdiensten moeten hier worden verstaan als DNS-dienstverleners, registers van TLD’s, entiteiten die domeinnaamregistratiediensten verlenen, aanbieders van cloud diensten, datacentra, contentdelivery diensten, MSP’s en MSSP’s, aanbieders van online marktplaatsen, zoekmachines of socialmedia-aanbieders.
+** Hoofdvestiging is die vestiging binnen de EU, waar beslissing over het beheer van cyberveiligheidsmaatregelen in hoofdzaak worden genomen. Kan dit niet worden bepaald, dan wordt als hoofdvestiging beschouwd de plaats waar dergelijke maatregelen worden uitgevoerd. Kan ook dit niet worden bepaald, dan geldt als hoofdvestiging de vestiging waar zich de meeste werknemers zich bevinden.
+Hoe beschermt het NCSC mijn meld- en registratiegegevens?
+Jouw gegevens worden optimaal beschermd om ongeautoriseerde toegang te voorkomen. Wij nemen uitgebreide maatregelen om ervoor te zorgen dat informatie veilig, verantwoord en in overeenstemming met de wet wordt verwerkt.
+Veilige en versleutelde opslag
+Alle aangeleverde gegevens worden als vertrouwelijk behandeld en veilig opgeslagen. Dit betekent dat gegevens niet leesbaar zijn voor onbevoegden, zowel tijdens de opslag als bij verzending. Hiervoor maken wij gebruik van versleuteling, een techniek die informatie beschermt tegen toegang door derden.
+Back-ups en geavanceerde netwerkbescherming
+Daarnaast maken wij regelmatig back-ups die veilig worden opgeslagen. Dit zorgt ervoor dat gegevens hersteld kunnen worden bij een technische storing, menselijke fout of cyberaanval. Onze systemen worden verder beveiligd met geavanceerde netwerkbescherming, zoals firewalls en systemen die verdachte activiteiten detecteren en blokkeren.
+Toegang tot gegevens
+Alleen medewerkers die de gegevens nodig hebben voor hun werk, krijgen toegang. Deze toegang is strikt gereguleerd en beperkt tot wat noodzakelijk is voor hun functie. Om te voorkomen dat toegang onnodig blijft bestaan, worden rechten regelmatig gecontroleerd en aangepast. Wij houden ook een logboek bij van wie toegang heeft gehad tot de gegevens en controleren deze logs om misbruik te voorkomen.
+Beveiligingstests
+Om ervoor te zorgen dat jouw gegevens altijd beschermd blijven, voeren wij regelmatig beveiligingstests uit. Dit omvat onder andere het simuleren van cyberaanvallen en het opsporen van kwetsbaarheden in onze systemen. Dankzij deze tests kunnen we beveiligingsproblemen vroegtijdig signaleren en oplossen, zodat jouw gegevens veilig blijven.
+Bewaartermijn
+Wij bewaren jouw gegevens alleen zolang als nodig is om te voldoen aan wettelijke verplichtingen of voor beveiligingsdoeleinden. Zo worden gegevens die nodig zijn voor een melding volgens de NIS2-richtlijn bewaard zolang de wet dit vereist. De exacte bewaartermijnen worden vastgesteld in de aankomende Cyberbeveiligingswet (Cbw). Totdat deze wetgeving van kracht is, volgen wij de regels van de Algemene Verordening Gegevensbescherming (AVG), die stelt dat gegevens niet langer worden bewaard dan noodzakelijk.
+Samengevat: het proces rondom informatiebeveiliging
+Ontvangst van gegevens:
+direct na aanlevering woren de gegevens versleuteld.
+Gebruik voor wettelijke doeleinden:
+gegevens worden gebruikt en bewaard zolang dit verplicht is.
+Verwijdering van gegevens:
+na afloop van de bewaartermijn worden de gegevens veilig verwijderd.
+Met deze maatregelen zorgt het NCSC ervoor dat jouw gegevens veilig, verantwoord en in overeenstemming met de wetgeving worden behandeld.
+Formulier
+Heeft deze pagina je geholpen?
+Ja
+Nee
+Deel hier geen persoonlijke gegevens.
+0 tekens
+Deel hier geen persoonlijke gegevens, dit is géén contactformulier.
+0 tekens
+Resultaten laden...
+Alles binnen Cyberbeveiligingswet (NIS2)
+Footer
+Het Nationaal Cyber Security Centrum (NCSC)
+Veilig vooruit in een digitaal weerbaar Nederland.
+Over ons
+Wettelijke taken
+Samenwerken met het NCSC
+Werken bij het NCSC
+Internationaal netwerk
+Direct naar
+Contact en melden
+Actuele kwetsbaarheden
+MijnNCSC
+NCSC Community
+RSS
+Privacyverklaring
+Cookies
+Copyright
+Sitemap
+Toegankelijkheid
+Archief
+Terug naar boven

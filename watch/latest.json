@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-24",
+  "generated_on": "2026-12-25",
   "packs": {
     "default": {
       "latest_change_date": "2026-12-18",
@@ -83,7 +83,7 @@
       }
     },
     "in": {
-      "latest_change_date": "2026-12-24",
+      "latest_change_date": "2026-12-25",
       "sources": {
         "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf": {
           "hash": "810196cbe7208f2d85af4856b8a75699a837895c18653494053da0a3829854e3",
@@ -94,8 +94,21 @@
           "last_changed": null
         },
         "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014": {
-          "hash": "0cfb80edd6aa323e0fe665fd86bf577766eca93acbdc5565a0375e41eb8f3256",
-          "last_changed": "2026-12-24"
+          "hash": "eb52d77543246c923716d7ce8eb48943fb9a2567a4f5a2cb7307f48529c2291e",
+          "last_changed": "2026-12-25"
+        }
+      }
+    },
+    "nl": {
+      "latest_change_date": "2026-12-25",
+      "sources": {
+        "https://www.ncsc.nl/cyberbeveiligingswet-nis2": {
+          "hash": "b6d8288704a0937dce31f08723787d60949e5672631d69def154d3d82390e5e0",
+          "last_changed": "2026-12-25"
+        },
+        "https://www.ncsc.nl/cyberbeveiligingswet-nis2/registreren": {
+          "hash": "2ae44da776ae7e7027d7f494707389f6b90ebf5a37cb305f55f7cfbda57e0dfb",
+          "last_changed": "2026-12-25"
         }
       }
     }

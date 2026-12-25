@@ -1,0 +1,104 @@
+Cyberbeveiligingswet (NIS2) | NCSC
+Naar hoofdnavigatie
+Naar hoofdinhoud
+Nationaal Cyber Security Centrum
+Ministerie van Justitie en Veiligheid
+Menu
+Inloggen
+Hoofdnavigatie
+Home
+Actueel
+Kennis en advies
+Dienstverlening
+Over ons
+Zoeken
+Inloggen
+Let op: deze subsidie is gesloten voor aanvragen
+Home
+Cybersecurity thema's
+Cyberbeveiligingswet (NIS2)
+Cybersecurity thema's
+Cyberbeveiligingswet (NIS2)
+Betere digitale en economische weerbaarheid
+De Cyberbeveiligingswet (Cbw) is op 15 augustus 2026 in werking getreden. De wet stelt eisen aan de digitale weerbaarheid van ruim 8.000 organisaties die essentiële of belangrijke diensten verlenen. Valt jouw organisatie onder de Cbw? Dan gelden er nieuwe verplichtingen, waaronder een registratieplicht.
+Registreer jouw organisatie voor de Cbw
+Controleer eerst of
+jouw organisatie onder de Cbw valt
+. Als jouw organisatie onder de Cbw valt dan gelden er nieuwe verplichtingen, waaronder een registratieplicht.
+Registreer jouw organisatie
+Valt jouw organisatie onder de Cbw?
+Controleer eerst of de wet op jouw organisatie van toepassing is.
+Bekijk de uitleg
+0:00
+/
+0:00
+Downloads
+Video
+Download in MP4-formaat
+MP4
+| 114.46 MB
+Uitgeschreven tekst
+Audiodescriptie: Animatie Wet weerbaarheid kritieke entiteiten, de Wwke. Sommige diensten zijn cruciaal voor het goed functioneren van onze maatschappij. Zoals energie, drinkwater en de gezondheidszorg. Organisaties die kritiek zijn voor deze dienstverlening moeten weerbaar zijn tegen uiteenlopende dreigingen en risico’s. Denk aan terrorisme, sabotage, een pandemie of natuurrampen. Daarom heeft de Europese Unie de CER-richtlijn, Critical Entities Resilience, aangenomen. In Nederland zetten we deze richtlijn om in een nationale wet, de Wet weerbaarheid kritieke entiteiten, de Wwke. Kritieke entiteiten zijn organisaties of bedrijven waarbij een incident aanzienlijke verstorende effecten kan hebben op de verlening van de essentiële diensten. Denk bijvoorbeeld aan diensten van zorgaanbieders, luchthavens, kredietinstellingen en energieleveranciers. In eerste instantie vallen elf sectoren onder deze wet. Zoals transport, digitale infrastructuur, en de productie, verwerking en distributie van levensmiddelen. Ministeries kunnen op een later moment ook aanvullende sectoren aanwijzen. Ten minste elke vier jaar worden de volgende stappen doorlopen: Het ministerie van Justitie en Veiligheid stelt samen met de betrokken ministeries een nationale uitvoeringsstrategie op over de weerbaarheid van kritieke entiteiten. Vervolgens voert het verantwoordelijk ministerie een risicobeoordeling voor de sector uit en wijst op basis van criteria uit de wet de ‘kritieke entiteiten’ aan. De resultaten van de risicobeoordeling worden gedeeld met de aangewezen kritieke entiteiten, zodat zij deze kunnen gebruiken bij het uitvoeren van de eigen risicobeoordeling. De kritieke entiteiten worden uiterlijk één maand na de inwerkingtreding van de wet aangewezen. Vervolgens wordt ten minste om de vier jaar gekeken of er aanleiding is om andere entiteiten als kritiek aan te wijzen. Na aanwijzing hebben kritieke entiteiten 10 maanden de tijd om aan de verplichtingen van de wet te voldoen. Een van die verplichtingen is een zorgplicht. Dat betekent dat zij passende maatregelen moeten nemen om verstorende incidenten te voorkomen, de impact te beperken en snel ervan te herstellen. Denk aan plannen maken voor crisisbeheersing of maatregelen nemen voor toegangsbeveiliging. Kritieke entiteiten doen dit op basis van een eigen risicobeoordeling. Daarnaast hebben ze een meldplicht. Een aanzienlijke verstoring van hun essentiële dienst moet door de kritieke entiteit binnen 24 uur gemeld worden in een meldportaal van de overheid. Elk verantwoordelijk ministerie wijst een toezichthouder aan die controleert op de naleving van de verplichtingen die gelden voor kritieke entiteiten. De wet regelt ook dat kritieke entiteiten door de overheid worden ondersteund bij het verhogen van hun weerbaarheid. Die ondersteuning kan bestaan uit informatie-uitwisseling, het bieden van methodieken en weerbaarheid-verhogende instrumenten. Ook kunnen kritieke entiteiten ondersteuning krijgen als er een incident plaatsvindt. Kritieke entiteiten moeten niet alleen weerbaar zijn tegen fysieke dreigingen en risico’s, maar óók beschermd zijn tegen digitale dreigingen en risico’s. Daarom zijn zij verplicht om te voldoen aan de verplichtingen uit de Cyberbeveiligingswet. Zo wordt onze kritieke infrastructuur zo goed mogelijk beschermd. Wil je meer weten over de Wet weerbaarheid kritieke entiteiten? Ga naar www.nctv.nl/wwke
+Registreren
+Organisaties die vallen onder de Cyberbeveiligingswet zijn wettelijk verplicht zich te registreren in het entiteitenregister.
+Maatregelen nemen
+Organisaties zijn verplicht een risicoanalyse uit te voeren, op basis waarvan zij passende en evenredige maatregelen nemen voor de beveiliging van hun netwerk- en informatiesystemen.
+Incidenten melden
+Organisaties moeten incidenten zo snel mogelijk, maar in ieder geval binnen 24 uur, melden bij het Computer Security Incident Response Team (CSIRT) en de toezichthouder.
+Bekijk alle informatie over de Cyberbeveiligingswet (Cbw)
+Webinars over de Cyberbeveiligingswet (Cbw)
+Bekijk de webinars over de Cbw terug en ontdek wat de wet betekent voor jouw organisatie.
+Bekijk de webinars
+Bekijk de webinars
+Bekijk de webinars
+Cyberbeveiliging is ook een bestuurszaak
+Cyberbeveiliging is niet alleen een taak voor techniek en IT. Onder de Cbw zijn zowel een cybersecurity-expert, zoals de CISO, als een bestuurder betrokken. Het bestuur keurt de maatregelen goed en houdt toezicht op de uitvoering. Het is onderdeel van het integrale risicomanagement van je organisatie.
+Wat biedt de Cbw?
+Heb je je geregistreerd, dan sluit je aan op de dienstverlening van het NCSC als jouw sectorale CSIRT. Lees meer.
+Toezicht: hoe zit dat?
+Verschillende instanties hebben een eigen rol: de wet maken en uitleggen, je ondersteunen, en toezicht houden. Lees meer.
+Veelgestelde vragen over de Cbw
+Wat is de Cyberbeveiligingswet?
+De Cyberbeveiligingswet (Cbw) is de Nederlandse implementatie van de Europese NIS2-richtlijn. De wet verplicht organisaties in kritieke sectoren om aan cybersecurityeisen te voldoen, incidenten te melden en zich te registreren bij de toezichthouder. De Cbw geldt sinds 15 augustus 2026.
+Waar vind ik de wettekst van de Cyberbeveiligingswet?
+De wettekst van de Cyberbeveiligingswet met definities, reikwijdte, rechten en verplichtingen en bijlagen vind je in de
+Wettenbank
+.
+Welke organisaties vallen onder de Cyberbeveiligingswet?
+Voor in Nederland gevestigde entiteiten die onder
+het toepassingsbereik van de Cbw
+vallen gelden de verplichtingen vanaf het moment dat de Cbw in werking treedt. De Cbw geldt sinds 15 augustus 2026.
+Wanneer moeten organisaties voldoen aan de Cyberbeveiligingswet?
+Voor in Nederland gevestigde entiteiten die onder het toepassingsbereik van de Cbw vallen, gelden de verplichtingen vanaf het moment dat de Cbw in werking is getreden. De Cbw geldt sinds 15 augustus 2026.
+Waarom heet het soms nog NIS2?
+De Europese Unie maakte de NIS2-richtlijn om de digitale weerbaarheid van alle lidstaten te versterken. Nederland voert die richtlijn in met de Cyberbeveiligingswet. De Cbw vervangt de oude Wet beveiliging netwerk- en informatiesystemen (Wbni).
+Meer veelgestelde vragen
+Formulier
+Heeft deze pagina je geholpen?
+Ja
+Nee
+Deel hier geen persoonlijke gegevens.
+0 tekens
+Deel hier geen persoonlijke gegevens, dit is géén contactformulier.
+0 tekens
+Footer
+Het Nationaal Cyber Security Centrum (NCSC)
+Veilig vooruit in een digitaal weerbaar Nederland.
+Over ons
+Wettelijke taken
+Samenwerken met het NCSC
+Werken bij het NCSC
+Internationaal netwerk
+Direct naar
+Contact en melden
+Actuele kwetsbaarheden
+MijnNCSC
+NCSC Community
+RSS
+Privacyverklaring
+Cookies
+Copyright
+Sitemap
+Toegankelijkheid
+Archief
+Terug naar boven
