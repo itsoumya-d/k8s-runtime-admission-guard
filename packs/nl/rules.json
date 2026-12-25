@@ -1,0 +1,47 @@
+{
+  "country": "nl",
+  "name": "Netherlands (Cyberbeveiligingswet / NIS2 & AVG)",
+  "checked_on": "2026-12-25",
+  "rules": [
+    {
+      "id": "NL-CBW-REP-24H",
+      "what_it_decides": "Enforce maximum 24-hour significant incident reporting SLA to the government reporting portal under the Dutch Cyberbeveiligingswet (NIS2)",
+      "values": {
+        "annotation_key": "nl.cbw/incident-report-hours",
+        "max_hours": 24
+      },
+      "source_url": "https://www.ncsc.nl/cyberbeveiligingswet-nis2",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "id": "NL-CBW-CARE-001",
+      "what_it_decides": "Enforce duty-of-care (zorgplicht) preventive and impact-limiting security controls under the Dutch Cyberbeveiligingswet (NIS2)",
+      "values": {
+        "annotation_key": "nl.cbw/duty-of-care",
+        "allowed_values": ["enforced", "verified"]
+      },
+      "source_url": "https://www.ncsc.nl/cyberbeveiligingswet-nis2",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "id": "NL-CBW-REG-001",
+      "what_it_decides": "Enforce Cyberbeveiligingswet (Cbw) entity registration status (registratieplicht) verified via the Dutch NCSC registration flow",
+      "values": {
+        "annotation_key": "nl.cbw/entity-registered",
+        "required_value": "true"
+      },
+      "source_url": "https://www.ncsc.nl/cyberbeveiligingswet-nis2/registreren",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "id": "NL-AVG-RET-001",
+      "what_it_decides": "Enforce storage-limitation retention enforcement so personal data is not kept longer than necessary under the AVG",
+      "values": {
+        "annotation_key": "nl.avg/retention-limited",
+        "required_value": "true"
+      },
+      "source_url": "https://www.ncsc.nl/cyberbeveiligingswet-nis2/registreren",
+      "checked_on": "2026-12-25"
+    }
+  ]
+}
