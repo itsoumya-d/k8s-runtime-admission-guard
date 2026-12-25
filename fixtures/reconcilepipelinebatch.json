@@ -1,0 +1,511 @@
+{
+  "unit": "reconcilepipelinebatch",
+  "source": "admission_guard/lineage_reconcile.py:reconcile_pipeline_batch",
+  "cases": [
+    {
+      "name": "all_controls_pass",
+      "args": [
+        {
+          "batch_id": "b-001",
+          "source_system": "erp",
+          "target_model": "finance_mart",
+          "lineage_edges": [
+            [
+              "erp",
+              "staging"
+            ],
+            [
+              "staging",
+              "finance_mart"
+            ]
+          ],
+          "source_rows": 1000,
+          "target_rows": 1000,
+          "source_amount_cents": 500000,
+          "target_amount_cents": 500000,
+          "expected_columns": [
+            "id",
+            "amount_cents",
+            "updated_at"
+          ],
+          "actual_columns": [
+            "id",
+            "amount_cents",
+            "updated_at",
+            "extra_col"
+          ],
+          "null_rate": 0.01,
+          "max_null_rate": 0.05
+        }
+      ],
+      "expected": {
+        "batch_id": "b-001",
+        "passed": true,
+        "controls_passed": 5,
+        "controls_total": 5,
+        "lineage_digest": "782743f7a557a828",
+        "violations": []
+      }
+    },
+    {
+      "name": "row_count_mismatch",
+      "args": [
+        {
+          "batch_id": "b-002",
+          "source_system": "crm",
+          "target_model": "sales_mart",
+          "lineage_edges": [
+            [
+              "crm",
+              "sales_mart"
+            ]
+          ],
+          "source_rows": 250,
+          "target_rows": 248,
+          "source_amount_cents": 99000,
+          "target_amount_cents": 99000,
+          "expected_columns": [
+            "account_id",
+            "revenue_cents"
+          ],
+          "actual_columns": [
+            "account_id",
+            "revenue_cents"
+          ]
+        }
+      ],
+      "expected": {
+        "batch_id": "b-002",
+        "passed": false,
+        "controls_passed": 4,
+        "controls_total": 5,
+        "lineage_digest": "2a633c9368f46c9e",
+        "violations": [
+          {
+            "control_id": "CTRL-REC-ROW",
+            "clause": "Source-to-target row reconciliation",
+            "message": "row mismatch: source=250, target=248",
+            "remediation": "Re-run deterministic ingestion batch or inspect dead-letter rows."
+          }
+        ]
+      }
+    },
+    {
+      "name": "amount_and_schema_drift",
+      "args": [
+        {
+          "batch_id": "b-003",
+          "source_system": "billing",
+          "target_model": "ledger_mart",
+          "lineage_edges": [
+            [
+              "billing",
+              "raw"
+            ],
+            [
+              "raw",
+              "ledger_mart"
+            ]
+          ],
+          "source_rows": 100,
+          "target_rows": 100,
+          "source_amount_cents": 120050,
+          "target_amount_cents": 120049,
+          "expected_columns": [
+            "txn_id",
+            "currency",
+            "amount_cents"
+          ],
+          "actual_columns": [
+            "txn_id"
+          ],
+          "null_rate": 0.02,
+          "max_null_rate": 0.05
+        }
+      ],
+      "expected": {
+        "batch_id": "b-003",
+        "passed": false,
+        "controls_passed": 3,
+        "controls_total": 5,
+        "lineage_digest": "594afd551b105493",
+        "violations": [
+          {
+            "control_id": "CTRL-REC-AMT",
+            "clause": "Source-to-target monetary reconciliation",
+            "message": "amount_cents mismatch: source=120050, target=120049",
+            "remediation": "Reconcile ledger sums across staging and semantic tables before BI publish."
+          },
+          {
+            "control_id": "CTRL-SCH-001",
+            "clause": "Semantic schema contract integrity",
+            "message": "missing required columns: amount_cents, currency",
+            "remediation": "Align upstream projection or schema migration before promoting dataset."
+          }
+        ]
+      }
+    },
+    {
+      "name": "cycle_detected_in_lineage",
+      "args": [
+        {
+          "batch_id": "b-004",
+          "source_system": "s1",
+          "target_model": "m1",
+          "lineage_edges": [
+            [
+              "s1",
+              "t1"
+            ],
+            [
+              "t1",
+              "s1"
+            ],
+            [
+              "t1",
+              "m1"
+            ]
+          ],
+          "source_rows": 10,
+          "target_rows": 10,
+          "source_amount_cents": 100,
+          "target_amount_cents": 100,
+          "expected_columns": [
+            "id"
+          ],
+          "actual_columns": [
+            "id"
+          ],
+          "null_rate": 0.0,
+          "max_null_rate": 0.05
+        }
+      ],
+      "expected": {
+        "batch_id": "b-004",
+        "passed": false,
+        "controls_passed": 4,
+        "controls_total": 5,
+        "lineage_digest": "990f306db3ba4a31",
+        "violations": [
+          {
+            "control_id": "CTRL-LIN-001",
+            "clause": "Lineage reachability & DAG acyclicity",
+            "message": "target 'm1' unreachable from 's1' or cycle detected",
+            "remediation": "Repair lineage_edges so a directed acyclic path connects source to semantic target."
+          }
+        ]
+      }
+    },
+    {
+      "name": "unreachable_target_and_high_null_rate",
+      "args": [
+        {
+          "batch_id": "b-005",
+          "source_system": "src_a",
+          "target_model": "dst_b",
+          "lineage_edges": [
+            [
+              "src_a",
+              "mid"
+            ],
+            [
+              "other",
+              "dst_b"
+            ]
+          ],
+          "source_rows": 50,
+          "target_rows": 50,
+          "source_amount_cents": 5000,
+          "target_amount_cents": 5000,
+          "expected_columns": [
+            "id",
+            "status"
+          ],
+          "actual_columns": [
+            "id",
+            "status"
+          ],
+          "null_rate": 0.1234,
+          "max_null_rate": 0.05
+        }
+      ],
+      "expected": {
+        "batch_id": "b-005",
+        "passed": false,
+        "controls_passed": 3,
+        "controls_total": 5,
+        "lineage_digest": "53ac43bda473db18",
+        "violations": [
+          {
+            "control_id": "CTRL-LIN-001",
+            "clause": "Lineage reachability & DAG acyclicity",
+            "message": "target 'dst_b' unreachable from 'src_a' or cycle detected",
+            "remediation": "Repair lineage_edges so a directed acyclic path connects source to semantic target."
+          },
+          {
+            "control_id": "CTRL-QUA-001",
+            "clause": "Null-rate quality ceiling",
+            "message": "null_rate 0.1234 exceeds max_null_rate 0.0500",
+            "remediation": "Quarantine malformed source records and inspect upstream API/SQL extractor."
+          }
+        ]
+      }
+    },
+    {
+      "name": "all_five_controls_fail",
+      "args": [
+        {
+          "batch_id": "b-006",
+          "source_system": "alpha",
+          "target_model": "omega",
+          "lineage_edges": [
+            [
+              "alpha",
+              "beta"
+            ]
+          ],
+          "source_rows": 40,
+          "target_rows": 35,
+          "source_amount_cents": 4000,
+          "target_amount_cents": 3500,
+          "expected_columns": [
+            "a",
+            "b"
+          ],
+          "actual_columns": [],
+          "null_rate": 0.5,
+          "max_null_rate": 0.1
+        }
+      ],
+      "expected": {
+        "batch_id": "b-006",
+        "passed": false,
+        "controls_passed": 0,
+        "controls_total": 5,
+        "lineage_digest": "6c72e1fbecd59aed",
+        "violations": [
+          {
+            "control_id": "CTRL-LIN-001",
+            "clause": "Lineage reachability & DAG acyclicity",
+            "message": "target 'omega' unreachable from 'alpha' or cycle detected",
+            "remediation": "Repair lineage_edges so a directed acyclic path connects source to semantic target."
+          },
+          {
+            "control_id": "CTRL-REC-ROW",
+            "clause": "Source-to-target row reconciliation",
+            "message": "row mismatch: source=40, target=35",
+            "remediation": "Re-run deterministic ingestion batch or inspect dead-letter rows."
+          },
+          {
+            "control_id": "CTRL-REC-AMT",
+            "clause": "Source-to-target monetary reconciliation",
+            "message": "amount_cents mismatch: source=4000, target=3500",
+            "remediation": "Reconcile ledger sums across staging and semantic tables before BI publish."
+          },
+          {
+            "control_id": "CTRL-SCH-001",
+            "clause": "Semantic schema contract integrity",
+            "message": "missing required columns: a, b",
+            "remediation": "Align upstream projection or schema migration before promoting dataset."
+          },
+          {
+            "control_id": "CTRL-QUA-001",
+            "clause": "Null-rate quality ceiling",
+            "message": "null_rate 0.5000 exceeds max_null_rate 0.1000",
+            "remediation": "Quarantine malformed source records and inspect upstream API/SQL extractor."
+          }
+        ]
+      }
+    },
+    {
+      "name": "empty_payload",
+      "args": [
+        {}
+      ],
+      "error": "ValueError"
+    },
+    {
+      "name": "zero_rows_amounts_and_null_rate",
+      "args": [
+        {
+          "batch_id": "b-zero",
+          "source_system": "src",
+          "target_model": "dst",
+          "lineage_edges": [
+            [
+              "src",
+              "dst"
+            ]
+          ],
+          "source_rows": 0,
+          "target_rows": 0,
+          "source_amount_cents": 0,
+          "target_amount_cents": 0,
+          "expected_columns": [
+            "id"
+          ],
+          "actual_columns": [
+            "id"
+          ],
+          "null_rate": 0.0,
+          "max_null_rate": 0.0
+        }
+      ],
+      "expected": {
+        "batch_id": "b-zero",
+        "passed": true,
+        "controls_passed": 5,
+        "controls_total": 5,
+        "lineage_digest": "2a775df208c7e49b",
+        "violations": []
+      }
+    },
+    {
+      "name": "limit_exact_max_null_rate_boundary",
+      "args": [
+        {
+          "batch_id": "b-limit",
+          "source_system": "src",
+          "target_model": "dst",
+          "lineage_edges": [
+            [
+              "src",
+              "dst"
+            ]
+          ],
+          "source_rows": 999999999,
+          "target_rows": 999999999,
+          "source_amount_cents": 9007199254740991,
+          "target_amount_cents": 9007199254740991,
+          "expected_columns": [
+            "col_a",
+            "col_b"
+          ],
+          "actual_columns": [
+            "col_a",
+            "col_b"
+          ],
+          "null_rate": 1.0,
+          "max_null_rate": 1.0
+        }
+      ],
+      "expected": {
+        "batch_id": "b-limit",
+        "passed": true,
+        "controls_passed": 5,
+        "controls_total": 5,
+        "lineage_digest": "02c6c58697914225",
+        "violations": []
+      }
+    },
+    {
+      "name": "negative_source_rows",
+      "args": [
+        {
+          "batch_id": "b-neg",
+          "source_system": "src",
+          "target_model": "dst",
+          "lineage_edges": [
+            [
+              "src",
+              "dst"
+            ]
+          ],
+          "source_rows": -1,
+          "target_rows": 0,
+          "source_amount_cents": 0,
+          "target_amount_cents": 0,
+          "expected_columns": [
+            "id"
+          ],
+          "actual_columns": [
+            "id"
+          ]
+        }
+      ],
+      "error": "ValueError"
+    },
+    {
+      "name": "unicode_identifiers_trimmed",
+      "args": [
+        {
+          "batch_id": "  batch-tāmaki-日本語  ",
+          "source_system": "  src-λ  ",
+          "target_model": "  mart-Ω  ",
+          "lineage_edges": [
+            [
+              " src-λ ",
+              " mart-Ω "
+            ]
+          ],
+          "source_rows": 12,
+          "target_rows": 12,
+          "source_amount_cents": 1200,
+          "target_amount_cents": 1200,
+          "expected_columns": [
+            " id ",
+            " café "
+          ],
+          "actual_columns": [
+            "id",
+            "café"
+          ],
+          "null_rate": 0.0,
+          "max_null_rate": 0.05
+        }
+      ],
+      "expected": {
+        "batch_id": "batch-tāmaki-日本語",
+        "passed": true,
+        "controls_passed": 5,
+        "controls_total": 5,
+        "lineage_digest": "e25b2b353bc1c0b8",
+        "violations": []
+      }
+    },
+    {
+      "name": "duplicate_edges_and_columns",
+      "args": [
+        {
+          "batch_id": "b-dup",
+          "source_system": "src",
+          "target_model": "dst",
+          "lineage_edges": [
+            [
+              "src",
+              "dst"
+            ],
+            [
+              "src",
+              "dst"
+            ]
+          ],
+          "source_rows": 5,
+          "target_rows": 5,
+          "source_amount_cents": 500,
+          "target_amount_cents": 500,
+          "expected_columns": [
+            "id",
+            "id",
+            "name"
+          ],
+          "actual_columns": [
+            "id",
+            "name",
+            "name"
+          ],
+          "null_rate": 0.01,
+          "max_null_rate": 0.05
+        }
+      ],
+      "expected": {
+        "batch_id": "b-dup",
+        "passed": true,
+        "controls_passed": 5,
+        "controls_total": 5,
+        "lineage_digest": "fc362e2c995c1974",
+        "violations": []
+      }
+    }
+  ]
+}

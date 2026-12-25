@@ -231,3 +231,13 @@ Measured on 500 synthetic records (with 100 low-SNR defects): **no QC gate (`500
 
 ### Limits
 - Operates on structured manifest metadata and text transcripts offline; acoustic SNR estimation, raw waveform decoding, and distributed Spark/Ray scheduling remain external.
+
+## Native core (Go)
+
+`go/reconcilepipelinebatch` is the Go version of `reconcile_pipeline_batch` in `admission_guard/lineage_reconcile.py`. It validates pipeline lineage DAG reachability and acyclicity, row and monetary reconciliation, required schema columns, and null-rate ceilings with matching canonical SHA-256 digests.
+
+Why native: It runs with only the Go standard library without a Python runtime, rejects missing or malformed fields explicitly with sentinel errors, and keeps byte-for-byte digest parity with Python.
+
+Run its tests: `cd go && go test -race ./...`
+
+Parity: the Go code and the original give the same answer on all 12 cases of `fixtures/reconcilepipelinebatch.json`, which `scripts/native_fixtures.py` writes by running the original.

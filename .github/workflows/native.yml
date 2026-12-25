@@ -1,0 +1,33 @@
+name: native
+
+on:
+  pull_request:
+    paths: ["go/**", "fixtures/**"]
+  push:
+    branches: [main, master]
+    paths: ["go/**", "fixtures/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: go
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22.3"
+          cache: false
+      - name: format
+        run: |
+          out="$(gofmt -l .)"
+          echo "$out"
+          test -z "$out"
+      - name: lint
+        run: go vet ./...
+      - name: test
+        run: go test -race ./...
