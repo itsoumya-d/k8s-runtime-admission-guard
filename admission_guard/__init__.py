@@ -63,6 +63,16 @@ from .api_contract_guard import (
     evaluate_api_contract_cases,
     validate_api_contract,
 )
+from .speech_dataset_qc import (
+    DatasetFinding,
+    DatasetQcError,
+    DatasetQcPolicy,
+    DatasetQcReport,
+    DatasetRecordResult,
+    evaluate_audio_dataset,
+    load_domain_lexicon,
+    normalize_transcript,
+)
 
 __all__ = [
     "Capabilities",
@@ -117,4 +127,12 @@ __all__ = [
     "ContractFinding",
     "evaluate_api_contract_cases",
     "validate_api_contract",
+    "DatasetFinding",
+    "DatasetQcError",
+    "DatasetQcPolicy",
+    "DatasetQcReport",
+    "DatasetRecordResult",
+    "evaluate_audio_dataset",
+    "load_domain_lexicon",
+    "normalize_transcript",
 ]
