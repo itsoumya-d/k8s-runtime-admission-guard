@@ -241,3 +241,11 @@ Why native: It runs with only the Go standard library without a Python runtime, 
 Run its tests: `cd go && go test -race ./...`
 
 Parity: the Go code and the original give the same answer on all 12 cases of `fixtures/reconcilepipelinebatch.json`, which `scripts/native_fixtures.py` writes by running the original.
+
+## Isolated Signing Workload Guard (`signing_workload_guard`)
+
+`admission_guard.signing_workload_guard` (`SigningWorkloadPolicy`, `SigningGuardResult`, `SigningWorkloadError`, `evaluate_signing_workload`, `run_signing_eval_suite`) checks Kubernetes key-signing and custody pod specs for namespace isolation, `hostNetwork`/`hostPID`/`hostIPC` and `hostPath` bans, `@sha256` image-digest pinning on allowlisted registries, non-root read-only container hardening with `capabilities.drop=["ALL"]`, plaintext key env-var bans, distinct multi-party approvals, KMS/enclave attestation (with optional injected `kms_checker`), and cold-tier egress airgap rules.
+
+Run: `python3 -m admission_guard.signing_workload_guard` and `python3 -m pytest tests/test_signing_workload_guard.py -v` (`7 / 7` passing in `0.84 s`).
+
+Measured on the 12-case deterministic suite (`run_signing_eval_suite`): naive namespace-and-container baseline `2 / 12` -> hardened guard **`12 / 12`**. Limits: validates declarative specs and injected KMS checks offline; does not talk to live Kubernetes API servers, HSM devices, or AWS KMS endpoints.

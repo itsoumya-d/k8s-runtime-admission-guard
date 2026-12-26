@@ -73,6 +73,14 @@ from .speech_dataset_qc import (
     load_domain_lexicon,
     normalize_transcript,
 )
+from .signing_workload_guard import (
+    SigningGuardFinding,
+    SigningGuardResult,
+    SigningWorkloadError,
+    SigningWorkloadPolicy,
+    evaluate_signing_workload,
+    run_signing_eval_suite,
+)
 
 __all__ = [
     "Capabilities",
@@ -135,4 +143,10 @@ __all__ = [
     "evaluate_audio_dataset",
     "load_domain_lexicon",
     "normalize_transcript",
+    "SigningGuardFinding",
+    "SigningGuardResult",
+    "SigningWorkloadError",
+    "SigningWorkloadPolicy",
+    "evaluate_signing_workload",
+    "run_signing_eval_suite",
 ]
