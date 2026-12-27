@@ -1,0 +1,31 @@
+{
+  "pack": "in",
+  "date": "2026-12-27",
+  "changes": [
+    {
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
+      "authority": "Press Information Bureau (Government of India)",
+      "old_hash": "0fc0854c708ed8caefa4cc8d95f10af16e2f5a0fca7654b31938e71316e36b6f",
+      "new_hash": "d417dd4071039be42937cb7136792e1bda5dd0b4fa8c39ef8f8f5339b9e2e446",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -123,7 +123,7 @@",
+        " ***",
+        " Dharmendra Tewari\\Navin Sreejith",
+        " (Release ID: 2190014)",
+        "-Visitor Counter : 38289",
+        "+Visitor Counter : 38387",
+        " Read this release in:",
+        " Urdu",
+        " ,",
+        "@@ -223,4 +223,4 @@",
+        " Visitor Counter:",
+        " 56641",
+        " Last Updated On:",
+        "-26 Dec 2026 5:39 PM",
+        "+27 Dec 2026 4:49 PM"
+      ]
+    }
+  ]
+}

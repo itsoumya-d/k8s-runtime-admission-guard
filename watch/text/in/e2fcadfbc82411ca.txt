@@ -123,7 +123,7 @@ https://www.meity.gov.in/
 ***
 Dharmendra Tewari\Navin Sreejith
 (Release ID: 2190014)
-Visitor Counter : 38289
+Visitor Counter : 38387
 Read this release in:
 Urdu
 ,
@@ -223,4 +223,4 @@ Site is hosted by National Informatics Centre (NIC). Information is provided and
 Visitor Counter:
 56641
 Last Updated On:
-26 Dec 2026 5:39 PM
+27 Dec 2026 4:49 PM
