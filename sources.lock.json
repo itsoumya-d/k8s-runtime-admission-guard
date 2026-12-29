@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-28",
+  "checked_on": "2026-12-29",
   "sources": [
     {
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
@@ -53,9 +53,9 @@
       "url": "https://www.pdpc.gov.sg/required-to-notify-the-pdpc",
       "authority": "Personal Data Protection Commission Singapore (PDPC)",
       "scope": "PDPA Part 6A mandatory 3-calendar-day (72h) data breach notification SLA",
-      "checked_on": "2026-12-28",
+      "checked_on": "2026-12-29",
       "pack": "sg",
-      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      "hash": "f4e8fa94b6a8b3f8b4298c4f62e65c688a545588ca41f57baf4110092e3a04bb"
     },
     {
       "url": "https://www.csa.gov.sg/legislation/forms/",
@@ -141,25 +141,25 @@
       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
       "authority": "Press Information Bureau (Government of India)",
       "scope": "Official DPDP Rules 2025 notification summary: breach notification, Data Principal rights, and localisation compliance",
-      "checked_on": "2026-12-28",
+      "checked_on": "2026-12-29",
       "pack": "in",
-      "hash": "b68ce2232d060b3db1e432a55b7b818ef21ea17fb6ea8731d6ff158833ca4870"
+      "hash": "5cf1e392a38ed804458cb8247e7eabe7335fd6e092585aaf123a617551b075ab"
     },
     {
       "url": "https://www.ncsc.nl/cyberbeveiligingswet-nis2",
       "authority": "National Cyber Security Centre Netherlands (NCSC-NL, Ministry of Justice and Security)",
       "scope": "Cyberbeveiligingswet (NIS2): duty of care (zorgplicht) and 24-hour significant incident reporting (meldplicht)",
-      "checked_on": "2026-12-25",
+      "checked_on": "2026-12-29",
       "pack": "nl",
-      "hash": "b6d8288704a0937dce31f08723787d60949e5672631d69def154d3d82390e5e0"
+      "hash": "2299f461bf03a8e346e4cce2c09a192d55d9fd7de8b842ea9e88da29de414012"
     },
     {
       "url": "https://www.ncsc.nl/cyberbeveiligingswet-nis2/registreren",
       "authority": "National Cyber Security Centre Netherlands (NCSC-NL, Ministry of Justice and Security)",
       "scope": "Cyberbeveiligingswet (Cbw) registration duty (registratieplicht) and AVG storage limitation principle",
-      "checked_on": "2026-12-25",
+      "checked_on": "2026-12-29",
       "pack": "nl",
-      "hash": "2ae44da776ae7e7027d7f494707389f6b90ebf5a37cb305f55f7cfbda57e0dfb"
+      "hash": "518d79eb059556d3ea1a722f1e5ee8a3c0bf9f6cc6649df3f9db9b0b43ed91c2"
     }
   ]
 }

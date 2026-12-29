@@ -1,0 +1,42 @@
+{
+  "pack": "nl",
+  "date": "2026-12-29",
+  "changes": [
+    {
+      "url": "https://www.ncsc.nl/cyberbeveiligingswet-nis2",
+      "authority": "National Cyber Security Centre Netherlands (NCSC-NL, Ministry of Justice and Security)",
+      "old_hash": "b6d8288704a0937dce31f08723787d60949e5672631d69def154d3d82390e5e0",
+      "new_hash": "2299f461bf03a8e346e4cce2c09a192d55d9fd7de8b842ea9e88da29de414012",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -13,7 +13,6 @@",
+        " Over ons",
+        " Zoeken",
+        " Inloggen",
+        "-Let op: deze subsidie is gesloten voor aanvragen",
+        " Home",
+        " Cybersecurity thema's",
+        " Cyberbeveiligingswet (NIS2)"
+      ]
+    },
+    {
+      "url": "https://www.ncsc.nl/cyberbeveiligingswet-nis2/registreren",
+      "authority": "National Cyber Security Centre Netherlands (NCSC-NL, Ministry of Justice and Security)",
+      "old_hash": "2ae44da776ae7e7027d7f494707389f6b90ebf5a37cb305f55f7cfbda57e0dfb",
+      "new_hash": "518d79eb059556d3ea1a722f1e5ee8a3c0bf9f6cc6649df3f9db9b0b43ed91c2",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -13,7 +13,6 @@",
+        " Over ons",
+        " Zoeken",
+        " Inloggen",
+        "-Let op: deze subsidie is gesloten voor aanvragen",
+        " Home",
+        " Cybersecurity thema's",
+        " Cyberbeveiligingswet (NIS2)"
+      ]
+    }
+  ]
+}
