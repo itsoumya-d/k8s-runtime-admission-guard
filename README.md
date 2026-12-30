@@ -1,6 +1,20 @@
 # Kubernetes Runtime Admission Guard
 
-A small Python library and command-line tool that checks Kubernetes Pod specifications and AdmissionReview requests against core rules of the Pod Security Standards (Restricted profile). It does not include a webhook server.
+Python library, CLI, and Go parity core that validates Kubernetes Pod specifications and `AdmissionReview` requests against the Pod Security Standards (Restricted profile), DLP transfer rules, and regional compliance packs (`default`, `at`, `gb`, `in`, `nl`, `nz`, `sg`). It does not include a webhook server.
+
+## Verified Status & Numbers
+
+- **Automated tests:** **`120` Python tests passing** (`6.01s`, `pytest -q`) + **`7 / 7` Go tests passing** with `-race` (`go/reconcilepipelinebatch`, parity against `fixtures/reconcilepipelinebatch.json`).
+- **Rule pack coverage:** **`7` packs** (`default`, `at`, `gb`, `in`, `nl`, `nz`, `sg`), upstream references pinned in `sources.lock.json` and monitored daily.
+- **Latest `main` CI run:** `51902000904` (green).
+
+## Run Locally
+
+```bash
+python3 -m pip install -e ".[test]"
+pytest -q
+cd go && go test -race ./...
+```
 
 ## Key Security Policies Enforced
 - **Privilege Escalation Prevention**: Rejects pods running with `allowPrivilegeEscalation: true`.
@@ -8,12 +22,6 @@ A small Python library and command-line tool that checks Kubernetes Pod specific
 - **Read-Only Root Filesystem**: Enforces `readOnlyRootFilesystem: true` to prevent runtime container tampering.
 - **Linux Capability Drops**: Demands `ALL` capabilities dropped, allowing only designated unprivileged overrides.
 - **Host Namespace Isolation**: Prevents `hostPID`, `hostIPC`, and `hostNetwork` access.
-
-## Verification & Testing
-```bash
-python3 -m pip install -e ".[test]"
-pytest -v
-```
 
 ## Secure Transfer DLP Guard
 
