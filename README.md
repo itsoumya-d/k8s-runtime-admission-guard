@@ -4,15 +4,17 @@ Python library, CLI, and Go parity core that validates Kubernetes Pod specificat
 
 ## Verified Status & Numbers
 
-- **Automated tests:** **`120` Python tests passing** (`6.01s`, `pytest -q`) + **`7 / 7` Go tests passing** with `-race` (`go/reconcilepipelinebatch`, parity against `fixtures/reconcilepipelinebatch.json`).
+- **Verify-and-repair admission loop (`admission_guard.verify_repair`):** **`4 / 12`** (verify-only baseline) -> **`12 / 12`** cases passed (`python3 -c "from admission_guard.verify_repair import run_verify_repair_eval; print(run_verify_repair_eval())"`)
+- **Automated tests:** **`120` Python tests passing** (`6.84s`, `pytest -q`) + **`7 / 7` Go tests passing** with `-race` (`go/reconcilepipelinebatch`, parity against `fixtures/reconcilepipelinebatch.json`).
 - **Rule pack coverage:** **`7` packs** (`default`, `at`, `gb`, `in`, `nl`, `nz`, `sg`), upstream references pinned in `sources.lock.json` and monitored daily.
-- **Latest `main` CI run:** `51902000904` (green).
+- **Latest `main` CI run:** [`52653651661`](https://github.com/itsoumya-d/k8s-runtime-admission-guard/actions/runs/52653651661) (green).
 
 ## Run Locally
 
 ```bash
 python3 -m pip install -e ".[test]"
 pytest -q
+python3 -c "from admission_guard.verify_repair import run_verify_repair_eval; print(run_verify_repair_eval())"
 cd go && go test -race ./...
 ```
 
