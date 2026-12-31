@@ -1,0 +1,25 @@
+{
+  "pack": "sg",
+  "date": "2026-12-31",
+  "changes": [
+    {
+      "url": "https://www.csa.gov.sg/legislation/forms/",
+      "authority": "Cyber Security Agency of Singapore (CSA)",
+      "old_hash": "1519346cd29b8399ea64424c0280a94a192c2624d8c9bd769186528d3405d382",
+      "new_hash": "ff01bfb8bdb71346db98a4a746ea21a34063548ab8695d6890e098d4acf9a60d",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -111,7 +111,7 @@",
+        " Contact",
+        " Feedback",
+        " (opens in new tab)",
+        "-\u00a9 2026 Government of Singapore, last updated on 30 December 2026",
+        "+\u00a9 2026 Government of Singapore, last updated on 31 December 2026",
+        " Report Vulnerability",
+        " (opens in new tab)",
+        " Privacy Statement"
+      ]
+    }
+  ]
+}

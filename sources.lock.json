@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-30",
+  "checked_on": "2026-12-31",
   "sources": [
     {
       "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
@@ -61,9 +61,9 @@
       "url": "https://www.csa.gov.sg/legislation/forms/",
       "authority": "Cyber Security Agency of Singapore (CSA)",
       "scope": "Cybersecurity Act 2018 Section 14(1) CII incident reporting (2h initial, 72h supplementary)",
-      "checked_on": "2026-12-30",
+      "checked_on": "2026-12-31",
       "pack": "sg",
-      "hash": "1519346cd29b8399ea64424c0280a94a192c2624d8c9bd769186528d3405d382"
+      "hash": "ff01bfb8bdb71346db98a4a746ea21a34063548ab8695d6890e098d4acf9a60d"
     },
     {
       "url": "https://www.privacy.org.nz/privacy-principles/5/",
@@ -141,9 +141,9 @@
       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
       "authority": "Press Information Bureau (Government of India)",
       "scope": "Official DPDP Rules 2025 notification summary: breach notification, Data Principal rights, and localisation compliance",
-      "checked_on": "2026-12-30",
+      "checked_on": "2026-12-31",
       "pack": "in",
-      "hash": "21952dd3d38c03c5829eece0f8d53395a5e82acab86102644c6b47677434b633"
+      "hash": "e9dba66716cc7b0e6cef24fcd008ae34e7af31f87482e2328d587f21e5dc0238"
     },
     {
       "url": "https://www.ncsc.nl/cyberbeveiligingswet-nis2",
