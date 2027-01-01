@@ -81,6 +81,14 @@ from .signing_workload_guard import (
     evaluate_signing_workload,
     run_signing_eval_suite,
 )
+from .release_gate import (
+    GateFinding,
+    ReleaseGateError,
+    ReleaseGatePolicy,
+    ReleaseGateResult,
+    evaluate_release_increment,
+    evaluate_release_increments,
+)
 
 __all__ = [
     "Capabilities",
@@ -149,4 +157,10 @@ __all__ = [
     "SigningWorkloadPolicy",
     "evaluate_signing_workload",
     "run_signing_eval_suite",
+    "GateFinding",
+    "ReleaseGateError",
+    "ReleaseGatePolicy",
+    "ReleaseGateResult",
+    "evaluate_release_increment",
+    "evaluate_release_increments",
 ]
