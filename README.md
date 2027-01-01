@@ -259,3 +259,9 @@ Parity: the Go code and the original give the same answer on all 12 cases of `fi
 Run: `python3 -m admission_guard.signing_workload_guard` and `python3 -m pytest tests/test_signing_workload_guard.py -v` (`7 / 7` passing in `0.84 s`).
 
 Measured on the 12-case deterministic suite (`run_signing_eval_suite`): naive namespace-and-container baseline `2 / 12` -> hardened guard **`12 / 12`**. Limits: validates declarative specs and injected KMS checks offline; does not talk to live Kubernetes API servers, HSM devices, or AWS KMS endpoints.
+
+## Incremental Change Review & Release Gate (`release_gate`)
+
+`admission_guard.release_gate` (`evaluate_release_increment`, `evaluate_release_increments`, `ReleaseGatePolicy`, `ReleaseGateError`) evaluates each release increment across `9` deterministic gates covering performance (`p95_latency_ms`, `bundle_kb`), accessibility (`a11y_violations`, WCAG `min_contrast_ratio >= 4.5`), security (`high_vulns`, `secrets_found`), reliability/testing (`test_coverage_pct`, `rollback_ready`), and code-review approvals (`code_review_approvals`), with exact conservation (`checks_total == checks_passed + checks_failed`) and a canonical 16-char SHA-256 `decision_digest`.
+
+Run: `pytest -v tests/test_release_gate.py` (`0/7` checks before -> `7/7` passing; on a 6-increment batch with 5 defects, `1` allowed / `5` blocked). Limits: evaluates declared metrics and optional `evidence_loader` callbacks offline rather than polling live CI/APM servers directly.
