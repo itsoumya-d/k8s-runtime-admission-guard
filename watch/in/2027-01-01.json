@@ -1,0 +1,43 @@
+{
+  "pack": "in",
+  "date": "2027-01-01",
+  "changes": [
+    {
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014",
+      "authority": "Press Information Bureau (Government of India)",
+      "old_hash": "e9dba66716cc7b0e6cef24fcd008ae34e7af31f87482e2328d587f21e5dc0238",
+      "new_hash": "1f0647f44052742ad92a0b0baf7f17849d8605b72e09286e988b642a639cb63f",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -60,10 +60,7 @@",
+        " All Events",
+        " YEAR END REVIEW - 2026",
+        " Research Unit",
+        "-Backgrounder",
+        "-Factsheets",
+        "-FAQ",
+        "-Features",
+        "+All Documents",
+        " 2026 unWRAPPED",
+        " Independence Day 2026 (RU)",
+        " Budget Series 2026-27",
+        "@@ -123,7 +120,7 @@",
+        " ***",
+        " Dharmendra Tewari\\Navin Sreejith",
+        " (Release ID: 2190014)",
+        "-Visitor Counter : 38895",
+        "+Visitor Counter : 39030",
+        " Read this release in:",
+        " Urdu",
+        " ,",
+        "@@ -223,4 +220,4 @@",
+        " Visitor Counter:",
+        " 7611",
+        " Last Updated On:",
+        "-31 Dec 2026 7:22 PM",
+        "+01 Jan 2027 7:45 PM"
+      ]
+    }
+  ]
+}

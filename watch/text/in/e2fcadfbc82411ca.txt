@@ -60,10 +60,7 @@ Webcast Videos
 All Events
 YEAR END REVIEW - 2026
 Research Unit
-Backgrounder
-Factsheets
-FAQ
-Features
+All Documents
 2026 unWRAPPED
 Independence Day 2026 (RU)
 Budget Series 2026-27
@@ -123,7 +120,7 @@ https://www.meity.gov.in/
 ***
 Dharmendra Tewari\Navin Sreejith
 (Release ID: 2190014)
-Visitor Counter : 38895
+Visitor Counter : 39030
 Read this release in:
 Urdu
 ,
@@ -223,4 +220,4 @@ Site is hosted by National Informatics Centre (NIC). Information is provided and
 Visitor Counter:
 7611
 Last Updated On:
-31 Dec 2026 7:22 PM
+01 Jan 2027 7:45 PM

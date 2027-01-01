@@ -1,0 +1,27 @@
+{
+  "pack": "default",
+  "date": "2027-01-01",
+  "changes": [
+    {
+      "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+      "authority": "Kubernetes Official Documentation",
+      "old_hash": "7d29a7c22de2eb839802ff0cd0bc38c463b7123afebc9ca54829cdce09b3b410",
+      "new_hash": "5e8182589f584321dbf9ac01a5ae49f6894499dd674e058b095d560f213f8245",
+      "changed_lines": [
+        "--- previous",
+        "+++ current",
+        "@@ -1394,8 +1394,8 @@",
+        " You should read the",
+        " content guide",
+        " before proposing a change that adds an extra third-party link.",
+        "-\u00a9 2026 The Kubernetes Authors | Documentation Distributed under",
+        "+\u00a9 2027 The Kubernetes Authors | Documentation Distributed under",
+        " CC BY 4.0",
+        "-\u00a9 2026 Copyright \u00a9 Kubernetes a Series of LF Projects, LLC. For website terms of use, trademark policy and other project policies please see",
+        "+\u00a9 2027 Copyright \u00a9 Kubernetes a Series of LF Projects, LLC. For website terms of use, trademark policy and other project policies please see",
+        " https://lfprojects.org/policies/",
+        " ICP license: \u4eacICP\u590717074266\u53f7-3"
+      ]
+    }
+  ]
+}
