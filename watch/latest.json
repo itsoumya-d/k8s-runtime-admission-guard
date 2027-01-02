@@ -1,5 +1,5 @@
 {
-  "generated_on": "2027-01-01",
+  "generated_on": "2027-01-02",
   "packs": {
     "default": {
       "latest_change_date": "2027-01-01",
@@ -11,23 +11,23 @@
       }
     },
     "at": {
-      "latest_change_date": "2026-12-18",
+      "latest_change_date": "2027-01-02",
       "sources": {
         "https://www.data-protection-authority.gv.at/data-protection-laws/relevant-data-protection-laws": {
           "hash": "7bf54993bc7c9b9e80c83c07865bb40b6eb1f900d0d82a678e10a4590e77f021",
           "last_changed": null
         },
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679": {
-          "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-          "last_changed": "2026-12-15"
+          "hash": "aad11b6abe05d3c0ccd513aa7d0f855c1c24cd56331b412777dec4a20ed36cc8",
+          "last_changed": "2027-01-02"
         },
         "https://www.nis.gv.at/": {
           "hash": "0915bd4b62de5443cf341bf2b91b7a1272feda36f84b4cacea63837a790b8bd7",
           "last_changed": "2026-12-18"
         },
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555": {
-          "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-          "last_changed": "2026-12-15"
+          "hash": "ceee4be1e5762d2faab72bfa5384e913e4aafe35b4859d2b091406883bf62902",
+          "last_changed": "2027-01-02"
         }
       }
     },
@@ -83,7 +83,7 @@
       }
     },
     "in": {
-      "latest_change_date": "2027-01-01",
+      "latest_change_date": "2027-01-02",
       "sources": {
         "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf": {
           "hash": "810196cbe7208f2d85af4856b8a75699a837895c18653494053da0a3829854e3",
@@ -94,8 +94,8 @@
           "last_changed": null
         },
         "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2190014": {
-          "hash": "1f0647f44052742ad92a0b0baf7f17849d8605b72e09286e988b642a639cb63f",
-          "last_changed": "2027-01-01"
+          "hash": "00b6c2600eb7ff9471f0195c6016ea19055e2723bdddec8b3336f1c870bc792c",
+          "last_changed": "2027-01-02"
         }
       }
     },
